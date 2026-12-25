@@ -1,6 +1,6 @@
 # Power BI Analytics Portfolio
 
-Eleven Power BI reports built on public data by Devang Raval. Each one starts from the raw files and ends with a report someone can use to make a decision: cleaned data, a star schema, DAX measures, a forecast, and pages that say what the numbers mean.
+Power BI reports built on public data by Devang Raval. Each one starts from the raw files and ends with a report someone can use to make a decision: cleaned data, a star schema, DAX measures, a forecast, and pages that say what the numbers mean.
 
 Each project folder has the `.pbix` file, the Power Query and DAX code, the Python that prepares the data, and a written summary of what I found. The Rossmann project has no `.pbix` or data tables, because its data comes from a Kaggle competition.
 
