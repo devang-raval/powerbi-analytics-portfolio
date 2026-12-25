@@ -1,0 +1,843 @@
+seller_id,mql_id,won_date,sr,sdr,business_segment,lead_type,value_tier,has_full_window,observed_days,first_sale,days_to_first_sale,gmv_90d,orders_90d,gmv_total,orders_total
+2c43fb513632d29b3b58df74816f1b06,5420aad7fec3549a85876ba1c529bd84,2018-02-26,SR-01,SDR-05,Pet,Online Medium,Dormant,True,185,2018-06-20,114,0.0,0,858.0,3
+bbb7d7893a450660432ea6652310ebb7,a555fb36b9368110ede0f043dfc3b9a0,2018-05-08,SR-02,SDR-09,Car Accessories,Industry,Dormant,True,114,,,0.0,0,0.0,0
+612170e34b97004b3ba37eae81836b4c,327174d3648a2d047e8940d7d15204ca,2018-06-05,SR-03,SDR-13,Home Appliances,Online Big,Too new to rate,False,86,2018-06-11,5,23065.02,107,23065.02,107
+21e1781e36faf92725dde4730a88ca0f,f5fee8f7da74f4887f5bcae2bafb6dd6,2018-01-17,SR-02,SDR-03,Food Drink,Online Small,Dormant,True,225,,,0.0,0,0.0,0
+ed8cb7b190ceb6067227478e48cf8dde,ffe640179b554e295c167a2f6be528e0,2018-07-03,SR-02,SDR-01,Home Appliances,Industry,Too new to rate,False,58,2018-07-19,15,573.5,15,573.5,15
+1c742ac33582852aaf3bcfbf5893abcf,b94fba7670eeb44dce2a0d8eb790e9f5,2018-02-07,SR-05,SDR-12,Health Beauty,Online Medium,Dormant,True,204,2018-06-22,134,0.0,0,97.9,1
+92d7568ad0c5c76fd7d341b2d46f24d6,c3e30ed7ac989117c7e1e719b4ac128f,2018-04-16,SR-04,SDR-01,Computers,Online Medium,Dormant,True,136,,,0.0,0,0.0,0
+44ed138eca6214d572ce1d813fb0049b,b02c89251106e1fdd9d92744be9f94f2,2018-04-17,SR-01,SDR-11,Health Beauty,Offline,Dormant,True,135,2018-08-08,112,0.0,0,129.79,2
+0b28859cd04d23edefee9c591fb03cd8,a90a37898cc5f2718385a2fb981caaff,2018-05-14,SR-03,SDR-10,Household Utilities,Offline,Dormant,True,108,,,0.0,0,0.0,0
+87d73636a3acf123e842bb890a4db036,0173e8d8b1d94a355b440fb67388f532,2018-04-24,SR-14,SDR-04,Household Utilities,Online Medium,Dormant,True,128,2018-07-25,92,0.0,0,269.9,1
+f7a0d94e966c5665355a182d5b199fcf,4e4e70d504b4c0006c8287dedc99d0fc,2018-02-28,SR-01,SDR-12,Construction Tools House Garden,Online Medium,Dormant,True,183,,,0.0,0,0.0,0
+b566ab0ef88016e00422755e305103c6,408a9c4a79800232ac656249af3162eb,2018-02-23,SR-02,SDR-07,Construction Tools House Garden,Online Big,Mid,True,188,2018-03-11,15,938.0,3,1208.0,5
+2d2322d842118867781fc737e96d59a1,c556184b3fe2087834850b68fa435cee,2018-05-22,SR-06,SDR-09,Household Utilities,Online Medium,Low,True,100,2018-06-08,16,174.2,7,176.4,8
+e7012030d0fdd1d3ca504f6de7909c35,67455a0673f5cf26deae5b270c003e83,2018-06-14,SR-09,SDR-01,Toys,Online Big,Too new to rate,False,77,,,0.0,0,0.0,0
+9e7c5f4d7770eab65738cca38f9efccf,ab11f58a6bf7036a656364b0ba68fb74,2018-04-10,SR-08,SDR-02,Sports Leisure,Online Medium,Low,True,142,2018-06-01,52,99.9,1,184.8,2
+6a6b1614baaaf766293c17d8cb8c5a9d,bae38661a27f6228ba38c36e766ed769,2018-09-10,SR-05,SDR-10,Stationery,Industry,Too new to rate,False,-11,,,0.0,0,0.0,0
+df91910b6a03bb2e3358fa6a35e32f6f,450b97a48568c3118ff397f73abe4e4a,2018-04-10,SR-11,SDR-09,Food Drink,Online Medium,Mid,True,142,2018-06-24,74,511.8,3,2312.1,14
+92d46311e4fa7583d14c351fdc881af6,9878253904482726e741460a99adba86,2018-01-26,SR-01,SDR-07,Food Supplement,Industry,Dormant,True,216,,,0.0,0,0.0,0
+249f0e9905a6e06ad6c6bea7547ab9f6,ed3d878bf23177e7075ce07578841047,2018-05-11,SR-07,SDR-04,Home Decor,Online Medium,Mid,True,111,2018-06-25,44,347.95,3,347.95,3
+b494891378bd8f4560abe576c52deacd,119ce5d79e3c006a9e46967bff271cb2,2018-06-19,SR-01,SDR-13,Health Beauty,Online Top,Too new to rate,False,72,2018-06-28,9,2958.9,20,2958.9,20
+8c45b4bc4b5c1e2a4e789b4466a39b77,1f4e960dc47c49ab5c2a495e00055f64,2018-02-07,SR-10,SDR-03,Bed Bath Table,Offline,Dormant,True,204,,,0.0,0,0.0,0
+49f6ca9231352dedda1ad1176ce70531,05d287893f5f083739da863da2c4b6f8,2018-04-16,SR-11,SDR-06,Health Beauty,Online Small,Dormant,True,136,,,0.0,0,0.0,0
+7d13fca15225358621be4086e1eb0964,0b97be8b4b408a3a0780a32e0a143a7f,2018-02-08,SR-09,SDR-03,Watches,Online Big,High,True,203,2018-02-14,6,78283.52,391,113628.97,565
+efa89b428cbc422ba9313b4fc6feafc7,2552a7b886c1710f36be92ac29b1362d,2018-02-16,SR-02,SDR-03,Fashion Accessories,Online Beginner,Dormant,True,195,,,0.0,0,0.0,0
+cb3666965a560e723403683bd378a5f7,59c0665c39a2bb9c8776d66f4e8b8f66,2018-02-22,SR-01,SDR-12,Jewelry,Online Medium,Dormant,True,189,,,0.0,0,0.0,0
+e819bcfade7b5d88a27325eb6cfd62c5,4151b0029636a1c55afcce9283ac7902,2018-02-12,SR-09,SDR-02,Home Decor,Industry,Dormant,True,199,2018-07-20,158,0.0,0,202.9,5
+70c27847eca8195c983ed7e798c56743,fc4166d1b1e192f650ee2d807b54c943,2018-02-08,SR-01,SDR-12,Pet,Online Small,High,True,203,2018-04-03,53,2854.55,17,12077.52,77
+556a6409838156ea299c9d1f9e2dde43,85e43237b3fb87d881c757f44f1b0357,2018-04-06,SR-07,SDR-01,Household Utilities,Industry,Mid,True,146,2018-06-19,73,898.0,1,1362.8,4
+a4fc6eadaff1576af888509a53420f6a,9ce2e101957dc53e3e89cc8e1599aa60,2018-04-13,SR-03,SDR-09,Computers,Online Beginner,Low,True,139,2018-05-22,39,100.86,1,100.86,1
+0975b0dd18febd1008391fa53dff0891,9a6b65aedf8177783035f3a53ca21ed1,2018-04-18,SR-04,SDR-08,Party,Online Medium,Dormant,True,134,,,0.0,0,0.0,0
+4fae87d32467e18eb46e4a76a0a0b9ce,4bb1ec1ff58ad39558e8468054bfc469,2018-07-19,SR-13,SDR-04,Small Appliances,Online Medium,Too new to rate,False,42,2018-08-17,29,100.9,1,100.9,1
+3525be8392a4fa3274c459bcfee41eef,c34eb63cd098bf4be03d53462d7ecba2,2018-07-04,SR-08,SDR-01,Food Supplement,Online Small,Too new to rate,False,57,,,0.0,0,0.0,0
+8b181ee5518df84f18f4e1a43fe07923,e428d5580f729d23e6070e43c492e424,2018-04-25,SR-08,SDR-09,Health Beauty,Online Medium,Low,True,127,2018-05-30,35,27.9,1,27.9,1
+d594982fd877af63ace38ea1fca27c76,e3c91316d8f28b18d96869aebbb7c3ec,2018-06-05,SR-07,SDR-09,Audio Video Electronics,Industry,Too new to rate,False,86,2018-06-29,24,217.04,7,217.04,7
+2f1e89e231b096f4ff1f55dfe8607a7b,72e81de94dfc0373b006ca75e9c851a1,2018-10-31,SR-12,SDR-15,Computers,Online Medium,Too new to rate,False,-62,,,0.0,0,0.0,0
+90269579385b838ce9bd577dcec278a4,1cbfa9c878ef8692c1ae21e4cfa11000,2018-05-30,SR-04,SDR-11,Pet,Industry,Dormant,True,92,,,0.0,0,0.0,0
+398cb257329ef7af7f1943a8974a3cbc,b055fc7de322786cd9ddc996cb6e72ff,2018-03-06,SR-09,SDR-05,Food Drink,Online Medium,Dormant,True,177,2018-07-20,135,0.0,0,145.9,1
+d65f74c704563bcb8baa915fbf8cfa1e,a8d2884db49e0769ad4a0b8dce2e143c,2018-09-27,SR-08,SDR-23,Health Beauty,Online Medium,Too new to rate,False,-28,,,0.0,0,0.0,0
+26e2c91ef821e1ff8985f408788fe35b,d955b97b28c2966211c9de2fe22fefbd,2018-02-06,SR-03,SDR-01,Bed Bath Table,Online Beginner,Mid,True,205,2018-02-20,13,849.6,8,1649.4,12
+dedcab67899479e4ea5dcc4eba47f587,1d7cc0f1d0b54eac3609c5222246595b,2018-05-15,SR-02,SDR-03,Car Accessories,Online Medium,Low,True,107,2018-06-10,26,42.0,1,84.0,2
+ca4b77513ac2040591b0d8fae6958380,78f9eb91b8c7b3b3967fab18283ec614,2018-06-11,SR-13,SDR-08,Health Beauty,Online Medium,Too new to rate,False,80,2018-07-15,34,1772.45,14,1772.45,14
+cee3c487c56d29554a22d112af618301,20fcec0873b39b4df3df34140d77d6e7,2018-11-14,SR-20,SDR-25,Other,Other,Too new to rate,False,-76,,,0.0,0,0.0,0
+ae9d6bb89361dff26edbccc7e1c2911d,0a1643cb73c25878cc845d5594059afe,2018-04-27,SR-06,SDR-02,Fashion Accessories,Online Beginner,Dormant,True,125,,,0.0,0,0.0,0
+da3eab58892c04039f4cd5ecb09ae260,92c7eacf759c266a7663d63876d84223,2018-03-27,SR-10,SDR-04,Home Decor,Offline,Dormant,True,156,,,0.0,0,0.0,0
+6e4a902d1054e4e17aa6eab87fac1c75,f72a53e19c3310188cedd074226312c9,2018-06-18,SR-06,SDR-11,Audio Video Electronics,Offline,Too new to rate,False,73,2018-08-06,49,586.57,7,586.57,7
+2d42ebcda99fd55f6f4bc2f1ca035d50,d25814a309be54d1d2279a4ff921ea28,2018-04-11,SR-14,SDR-01,Home Decor,Online Big,Mid,True,141,2018-06-24,74,445.0,4,921.5,10
+04843805947f0fc584fc1969b6e50fe7,e3ed7cb7b47e4079cb9fef895846b3e2,2018-04-18,SR-07,SDR-04,Home Decor,Online Big,Dormant,True,134,2018-08-05,108,0.0,0,1400.0,1
+d9d057968270cdb30c14cba606d5dc90,413e4eb37de01f40522e28ecdc268639,2018-03-29,SR-05,SDR-01,Car Accessories,Online Medium,Dormant,True,154,,,0.0,0,0.0,0
+d4dcd3a31f5f19aea2f258a568517a4f,c1e598764329cc9c377ef1d029be8ceb,2018-02-22,SR-11,SDR-12,Food Drink,Industry,Dormant,True,189,,,0.0,0,0.0,0
+28760737b4b82d4479ddff8db5e9f71f,9cca8d684240e24dd459f2d439fae30c,2018-02-27,SR-01,SDR-06,Pet,Online Medium,Dormant,True,184,,,0.0,0,0.0,0
+0dccb6973ef48a00fbcccfe907181ab0,0d99b130d767e50e22b528261ffe5550,2018-06-11,SR-13,SDR-11,Food Supplement,Online Beginner,Too new to rate,False,80,,,0.0,0,0.0,0
+751e274377499a8503fd6243ad9c56f6,7c9ac4388867d4cc3f1cf9c05ad7e944,2018-07-30,SR-01,SDR-17,Audio Video Electronics,Online Big,Too new to rate,False,31,2018-08-20,21,218.0,1,218.0,1
+93a55b2252867fd7df54c78cbd5c6d95,2c5d0b35798bffadf8f67ef0af84d183,2018-04-02,SR-07,SDR-03,Construction Tools House Garden,Offline,Dormant,True,150,,,0.0,0,0.0,0
+1185ae3e5ac0463c854dad54fc8fc9e1,e5860ae00103b3869a25d940345bf0fd,2018-04-13,SR-05,SDR-11,Bags Backpacks,Industry,Dormant,True,139,,,0.0,0,0.0,0
+2646baaf662d4d92ac48f047e35db92d,014c073ef65e4a7ef73acd61cf606164,2018-03-23,SR-01,SDR-04,Construction Tools House Garden,Online Medium,Mid,True,160,2018-04-29,37,569.0,7,1263.05,15
+e433f5fd4050e3352b5d83522b7fe24b,3a91a097116d6c8b32d41e0c81dd1e9c,2018-04-26,SR-14,SDR-05,Construction Tools House Garden,Online Medium,Dormant,True,126,2018-08-23,119,0.0,0,548.06,1
+5cc5fe3c6e303fb7656ee7b0ca21ed58,1030d227d3fe9ed0555666c4ffd14ab1,2018-03-12,SR-03,SDR-06,Jewelry,Online Small,Dormant,True,171,,,0.0,0,0.0,0
+dc64d75cc406bb0697be983831430e60,1c69de363482d0cbc9b6da97cb49757a,2018-04-30,SR-04,SDR-10,Audio Video Electronics,Online Small,Mid,True,122,2018-05-22,21,390.0,2,813.0,4
+08d1c9478fb0d7d7fcac9c0da4e82fc7,415ae4e297c08fd8790a5b1e1ba8482e,2018-04-27,SR-08,SDR-01,Home Decor,Online Medium,Mid,True,125,2018-06-12,45,538.0,1,538.0,1
+5181ea7b0d346ed14c5c07f0ff22b2b4,a55b94066766f2d29fc22a3bb52d78f6,2018-09-04,SR-01,SDR-12,Toys,Online Big,Too new to rate,False,-5,,,0.0,0,0.0,0
+ee2fbacc2fc3794e656cc4d933d59ce7,f5da97d441cd42b0b26c10145b71a923,2018-05-18,SR-07,SDR-04,Small Appliances,Online Big,Mid,True,104,2018-08-07,80,299.98,1,464.97,2
+7fc87cc3e89b3d1d5cabdca32f8485aa,682e8ae60182137d74d90ada9e0947d8,2018-02-27,SR-01,SDR-05,Home Office Furniture,Offline,Mid,True,184,2018-05-02,63,597.9,4,2153.9,14
+eba08391609dfda5c016fdd264f9383b,77abef21c838da55e14ffc88016ce91f,2018-01-12,SR-03,SDR-02,Home Decor,Online Medium,Dormant,True,230,,,0.0,0,0.0,0
+8b3317388df29d5fa94360a486ad3356,46d9834fa62209a6504b2aabe46d7bfb,2018-02-26,SR-03,SDR-03,Car Accessories,Online Medium,Dormant,True,185,,,0.0,0,0.0,0
+134285d1f41da5c13a756ee8142c8a4e,009ff90f082aaa9fcd6e14caf65c7cc6,2018-04-03,SR-14,SDR-05,Car Accessories,Online Big,High,True,149,2018-06-10,68,1073.8,2,1572.6999999999998,3
+e9e446d01bd10a97a8ffcfc4a3a20cb2,29b97ecc5839e61efb7bdc25e979d8c6,2018-04-27,SR-02,SDR-09,Health Beauty,Online Medium,Low,True,125,2018-06-05,39,60.05,4,60.05,4
+6061155addc1e54b4cfb51c1c2a32ad8,8d6be534a8bdd08e11efe57c6ce3dd21,2018-04-27,SR-06,SDR-05,Pet,Online Small,High,True,125,2018-06-01,34,3474.9,9,15633.4,28
+bba8d0c234a52b87b3957037a215d1a4,4979feabd6097fb6100fd36c3c32aae0,2018-02-22,SR-10,SDR-03,Home Decor,Online Small,Low,True,189,2018-05-04,70,120.0,1,120.0,1
+044668ccd5316b12a7cf0d54a156e3e9,5985e72b3752e4749926885db1b45be4,2018-01-31,SR-01,SDR-03,Food Drink,Offline,Dormant,True,211,2018-08-08,188,0.0,0,137.8,3
+fc813dd7e04b8a1c9c10e8e9c10cd5f9,048bb2f901e2c6f99bc9d26b78b47129,2018-06-25,SR-01,SDR-14,Music Instruments,Industry,Too new to rate,False,66,,,0.0,0,0.0,0
+922f6795c9e65f2485d4e63af76586ff,58caf27a48e7930aefd5437298d64a70,2018-09-21,SR-16,SDR-16,Bed Bath Table,Online Medium,Too new to rate,False,-22,,,0.0,0,0.0,0
+224167f6e956da2f71c0e8dbdaa8bbf0,2b094148a9d10109b903715267c4dd14,2018-03-12,SR-01,SDR-03,Computers,Offline,Dormant,True,171,,,0.0,0,0.0,0
+30a81d8cf85fb2ada1b1b094c9583a95,e5f15cc640c8a7408103dd190ced966c,2018-01-19,SR-01,SDR-02,Pet,Online Top,Low,True,223,2018-02-22,33,213.87,4,1245.42,17
+7e417525a6ce49b708fd384e580fe3c4,a15880813bd2f137e9f6922cbb7255bf,2018-04-03,SR-03,SDR-05,Home Decor,Online Medium,Dormant,True,149,,,0.0,0,0.0,0
+b6cac2bb2d83cae903e336e6a993c795,3bcc8997df233ab581f30dd65f14698c,2018-04-23,SR-08,SDR-11,Car Accessories,Online Big,Dormant,True,129,,,0.0,0,0.0,0
+0ddefe3c7a032b91f4e25b9c3a08fca1,afac78e614dac1a1470030ea55c08eef,2018-02-09,SR-03,SDR-07,Household Utilities,Online Small,Low,True,202,2018-04-12,61,137.5,3,402.9,9
+45dfe11016c782d99a19f93dd34c300d,d0b2ef3bdc9ed0fce3d672ec52dc9c00,2018-03-16,SR-11,SDR-05,Car Accessories,Online Medium,Dormant,True,167,,,0.0,0,0.0,0
+6f835fd4be26989b1b064399da346143,496515dec2a1c280f145f6ccb34851fb,2018-04-27,SR-02,SDR-09,Audio Video Electronics,Online Medium,Low,True,125,2018-05-26,28,197.8,2,197.8,2
+3e35a8bb43569389d3cebef0ce820f69,17c77fd570aa86b74387fae66d9d4edd,2018-01-18,SR-01,SDR-07,Food Drink,Industry,Low,True,224,2018-04-12,84,55.8,1,55.8,1
+a7d0f8dd44f57ef6de7f7f02e3d82630,cc4ec90b270b9f1de8dc2d8864425252,2018-04-27,SR-04,SDR-13,Health Beauty,Online Medium,Low,True,125,2018-06-25,58,29.89,1,73.78999999999999,2
+a663d9c3797e90eac99ff60939416a56,f0b314f185b80cf35d986e298db53fe3,2018-04-27,SR-11,SDR-11,Computers,Online Beginner,Low,True,125,2018-05-16,18,235.0,1,235.0,1
+2aef4c8187ab057d6f1b7e0e636aa481,902a621ebb8a96c516d34a58334eb0ee,2018-08-28,SR-13,SDR-15,Construction Tools House Garden,Online Beginner,Too new to rate,False,2,,,0.0,0,0.0,0
+8e3338430e8b66d28aa88fa892a00063,a1ad46372861ecf61fdab04c7bf5082e,2018-02-26,SR-07,SDR-06,Home Decor,Online Small,Dormant,True,185,,,0.0,0,0.0,0
+3084dcdea01fe4f2d556540e6b2e873d,7893b5468710641ad87f8b4aa1b8777d,2018-04-03,SR-11,SDR-02,Construction Tools House Garden,Industry,Dormant,True,149,,,0.0,0,0.0,0
+a213f1bd6458f4a158f3746cb2514559,a82596c6fd3ed643b18a2a942eb6ddc9,2018-04-26,SR-02,SDR-07,Computers,Online Beginner,Low,True,126,2018-05-30,34,41.52,1,41.52,1
+a56e351445e5863fc8960640ba9190c7,36f6d5bde803873f6bffe9949f258935,2018-02-26,SR-05,SDR-06,Home Decor,Online Small,Mid,True,185,2018-04-06,39,760.9200000000001,3,760.9200000000001,3
+9d590e1df0faffd9ceaa1f0f0ea9af2f,4ddc45a9de1065695a90e87be37471c0,2018-09-21,SR-06,SDR-15,Audio Video Electronics,Online Medium,Too new to rate,False,-22,,,0.0,0,0.0,0
+f49987b20beada69981c57899ffd1095,d2c1295f655a2d436edda96084211820,2018-08-03,SR-15,SDR-04,Home Office Furniture,Online Medium,Too new to rate,False,27,,,0.0,0,0.0,0
+5cb4a72356883c59790dc8309cddea2f,1cfef7cfd8d26b1ecb8b0eccca6366ca,2018-01-30,SR-09,SDR-02,Home Decor,Online Medium,Dormant,True,212,,,0.0,0,0.0,0
+fcdd820084f17e9982427971e4e9d47f,2708ccf204c47df56b5469327e900581,2018-02-15,SR-01,SDR-07,Household Utilities,Online Big,High,True,196,2018-03-07,19,2425.0,12,4783.99,16
+131fcb0a0c9a47bba4474aacff0f14b7,44ebc4e28c99d8aeaead73b4b70cc5e9,2018-04-20,SR-14,SDR-08,Home Appliances,Online Medium,Low,True,132,2018-06-03,44,218.9,2,369.8,4
+3d5d0dc7073a299e31fa718ce1bc00b6,62e44187d92348c552952aa4bf152e90,2018-05-07,SR-01,SDR-09,Health Beauty,Online Medium,Mid,True,115,2018-06-13,36,690.7,21,702.7,22
+0db0dce302e414422ed38aabd133ae04,5931bbfb35cc483290f5dd6a9fda8ee5,2018-06-18,SR-06,SDR-01,Food Supplement,Industry,Too new to rate,False,73,,,0.0,0,0.0,0
+3492e68f37fd1df87f4f2f2ea247f445,0f2ad81c100f7a6c7475bd26ceb76cbf,2018-02-12,SR-03,SDR-06,Car Accessories,Online Medium,Low,True,199,2018-05-09,86,39.99,1,787.86,8
+ba143b05f0110f0dc71ad71b4466ce92,cfccca319397a5ea2bb11bd90b0d925d,2018-04-17,SR-14,SDR-08,Books,Online Big,High,True,135,2018-04-24,6,5009.19,71,6110.58,85
+309405cfad0d11cd1ec6bb5d02c70c6b,7281f75a3496aa1e3643f44cd5773a65,2018-05-29,SR-05,SDR-01,Construction Tools House Garden,Online Big,Dormant,True,93,,,0.0,0,0.0,0
+e52d2f15bba4aff8a1e2bd12b40fdfbc,1fcceea4a8f4e128f39d1fe92d66a0d9,2018-06-15,SR-01,SDR-10,Household Utilities,Unknown,Too new to rate,False,76,,,0.0,0,0.0,0
+f4009c6b30765309a251c26bc458e0e5,1e2a84cd1c6fcd7b7a07f49f1cf7f6cc,2018-08-07,SR-09,SDR-15,Stationery,Industry,Too new to rate,False,23,,,0.0,0,0.0,0
+11fb6f6d341adbe19e81733701704635,1ab8d42d9e4a6b86010ac0a10c58fa86,2018-06-15,SR-09,SDR-10,Home Decor,Online Medium,Too new to rate,False,76,2018-08-07,52,1197.0,3,1197.0,3
+42fac6337d0f14ecdc18a82bfe6dd076,b5372c821691eff5fb470f33af079a64,2018-01-26,SR-07,SDR-01,Household Utilities,Industry,Dormant,True,216,,,0.0,0,0.0,0
+e0cfd7ece071eb006b1670ea64d0904e,165d6a6256273a3430fa4891413ac2f0,2018-09-25,SR-19,SDR-10,Construction Tools House Garden,Offline,Too new to rate,False,-26,,,0.0,0,0.0,0
+841fba8f46ab4edd1bb086f53735000e,de1dbe3b8d524c96d50c30f2467c4bc6,2018-04-06,SR-04,SDR-01,Car Accessories,Online Top,Dormant,True,146,,,0.0,0,0.0,0
+a333655afd62d4ef51f55ac7c58abb34,4e6e15ac583426150b75fc9b2951c7b1,2018-07-12,SR-17,SDR-01,Car Accessories,Online Big,Too new to rate,False,49,,,0.0,0,0.0,0
+ade45994b717ccee333492330fbf037b,080261e4427a081fc6e637b654f590ee,2018-03-14,SR-04,SDR-02,Audio Video Electronics,Online Big,High,True,169,2018-06-09,87,2233.0,3,7196.0,10
+784fca1939f4ad6c73be249a80b17d18,f9c43d70a22ac65ce5fa816a4c34f8f0,2018-03-28,SR-04,SDR-06,Baby,Online Small,Dormant,True,155,,,0.0,0,0.0,0
+da6a60cc8cc724fe51be021ff8be779c,42e452a93e736373dd9281c113eff2b7,2018-05-14,SR-05,SDR-14,Books,Online Big,Mid,True,108,2018-05-21,7,683.89,11,728.79,12
+6e985a12b7b98f0a15b7bf90cc882f61,67c34b9630469b3c13b7982316ffe7a1,2018-01-22,SR-10,SDR-03,Home Office Furniture,Industry,Dormant,True,220,,,0.0,0,0.0,0
+a69aa24cec11168e7e39a3fbc727e925,bde34e7721e5a33091503ba45b3f8ea5,2018-04-30,SR-05,SDR-01,Health Beauty,Online Big,Low,True,122,2018-06-13,44,105.97,3,105.97,3
+faf3ee2764599d114d7e8f25d4c19845,1124225a47b3f07185073f3df3b449bf,2018-09-11,SR-06,SDR-17,Home Decor,Online Big,Too new to rate,False,-12,,,0.0,0,0.0,0
+6025c79c035c3d772133b8b8238463b2,ac68bc93ecc07d7daec8ce924ca09b0c,2018-05-10,SR-15,SDR-13,Car Accessories,Online Medium,Mid,True,112,2018-07-18,68,989.74,2,989.74,2
+e1643dff33666ca629e3644c02738179,cd46a0224c83d17b825ebc226df3479c,2018-03-13,SR-09,SDR-06,Household Utilities,Offline,Low,True,170,2018-05-11,58,170.0,3,170.0,3
+cc63f0dd2acba93ffed4fe9f8e0321fa,3cc3bc10218cf509ba24613cda41d940,2018-04-24,SR-14,SDR-14,Home Office Furniture,Online Beginner,High,True,128,2018-05-10,16,2491.84,20,7096.71,55
+bb2afe2061d53c6968aa0cffa233a8ec,b223756da60ed5012d1d302bc9f50f6e,2018-04-06,SR-04,SDR-06,Sports Leisure,Online Medium,Mid,True,146,2018-05-09,32,323.6,3,549.4,5
+ba56ae8ab7eb61b0c3f064f9661eb15c,4144092976e61a9c32e1c7b205d85452,2018-02-01,SR-09,SDR-01,Books,Online Medium,Dormant,True,210,,,0.0,0,0.0,0
+c8cc60ffd415254af5d9b9f34f32c369,b30be338efa14f74a40949dbafd02b57,2018-04-30,SR-07,SDR-02,Pet,Online Medium,Mid,True,122,2018-06-05,35,318.6,4,722.2,8
+6267923376872bb45a1c804aed0f1e73,7c68935a1dfb1fc8fb714797e7cbf805,2018-03-28,SR-10,SDR-03,Household Utilities,Industry,Dormant,True,155,,,0.0,0,0.0,0
+c1849d4d32d7a6cecd5aa471809d3135,8551ef0d517bfc756cb31e0477ac4adc,2018-05-18,SR-01,SDR-13,Party,Offline,Mid,True,104,2018-08-04,78,378.99,2,388.98,3
+90c523952c5622d268addb6d93a7212f,fc0a87e43ede1f423412583293815598,2018-08-20,SR-02,SDR-10,Audio Video Electronics,Online Beginner,Too new to rate,False,10,,,0.0,0,0.0,0
+0ab97fdbae52ec0e877efdf9b310528e,57648ec099f2451be828fb2e27d8f46a,2018-04-13,SR-01,SDR-08,Food Drink,Online Medium,Dormant,True,139,,,0.0,0,0.0,0
+f233b575e585413f12fe2f847d922447,d768d7e09a6f9ff4146a1659635cf304,2018-10-30,SR-02,SDR-26,Household Utilities,Online Big,Too new to rate,False,-61,,,0.0,0,0.0,0
+7d2af2d0dc5a86742cda2e5da38c1ac7,cdb36ea731ecf2d69881eaff7220b10e,2018-03-19,SR-10,SDR-06,Audio Video Electronics,Online Medium,Dormant,True,164,,,0.0,0,0.0,0
+71729348559edea55a3e7a2bc2a2986d,06bc22c1b089be523e97524b67084ca0,2018-06-06,SR-07,SDR-01,Health Beauty,Online Medium,Too new to rate,False,85,,,0.0,0,0.0,0
+4125d9385a25e82d2f72d3a0fd55bc3f,d6e0ddfc5b05597877a7d5036789a3a1,2018-04-05,SR-14,SDR-05,Home Decor,Online Medium,Dormant,True,147,2018-08-01,118,0.0,0,42.9,1
+5f5a58930c3c35f3b5af264f34fb8c85,66744053f818d4032f5ba881340db020,2018-02-26,SR-05,SDR-01,Air Conditioning,Online Medium,Dormant,True,185,2018-06-25,118,0.0,0,560.0,3
+94eead2f1cdacbf7ba5c5a0bdbe4cf1f,6dcca2f79e4a4672f7c91f58385b4582,2018-04-27,SR-08,SDR-10,Household Utilities,Offline,Dormant,True,125,,,0.0,0,0.0,0
+facd538cb53fa082bffaeee65521020a,e73083572cc595460842f5090da94662,2018-09-17,SR-16,SDR-08,Car Accessories,Offline,Too new to rate,False,-18,,,0.0,0,0.0,0
+09c34a8e333be37851747c27525a4e53,6fba9ab96aa12c4c9d01e74b66a74485,2018-05-15,SR-12,SDR-04,Pet,Online Small,Dormant,True,107,,,0.0,0,0.0,0
+8fbd63429be6d3e5e6d1a709b6464802,fa027edbceb48e6657770c2985172201,2018-01-23,SR-09,SDR-12,Car Accessories,Industry,Mid,True,219,2018-04-18,84,600.0,2,1061.4,6
+a28120fc27b206d3bc355b57040baf7a,83d5aac46c097426773520489cda201c,2018-04-30,SR-14,SDR-05,Audio Video Electronics,Industry,Dormant,True,122,,,0.0,0,0.0,0
+b16d3dadc47d4eb18be3d88bad0775ce,a562fd35af2738ce6d88f785ef4eb134,2018-03-28,SR-07,SDR-05,Sports Leisure,Online Medium,Mid,True,155,2018-05-29,62,492.7,4,722.1,10
+a8fee0ab6206634206f782c32e41a2a4,288ba9abad93ef50e6a76089ae84aab3,2018-08-23,SR-17,SDR-15,Health Beauty,Online Medium,Too new to rate,False,7,,,0.0,0,0.0,0
+dd5450b022b2d00a2145a66331e1aef6,ab1417ecaf41d8fb741fade9be0b8ab1,2018-02-19,SR-05,SDR-06,Household Utilities,Online Medium,Dormant,True,192,2018-06-29,129,0.0,0,59.0,1
+f887581ec486ee8eec9ed933310848e0,d6137197f40a5b7916e5e9cbbbab739e,2018-05-31,SR-08,SDR-09,Car Accessories,Online Medium,Dormant,True,91,,,0.0,0,0.0,0
+f89e46b812b06f22508f89873565ce6c,bd0027406f48f714d12dc1de747133cf,2018-04-30,SR-15,SDR-03,Food Supplement,Offline,Dormant,True,122,,,0.0,0,0.0,0
+845e8036c3f7bf62099352f5ed910240,9b6edcffd428da99ae60cc01049a8403,2018-05-03,SR-01,SDR-11,Bed Bath Table,Online Big,High,True,119,2018-05-25,22,1168.4,14,1584.6,21
+ce9d7ae0d0fe0a747bc46cf3f089cfaa,d6140c51d9f0507b9a747e63e335be7d,2018-06-20,SR-05,SDR-14,Audio Video Electronics,Industry,Too new to rate,False,71,,,0.0,0,0.0,0
+f049a72cf58fd31b11f8919cade515e7,7f12bc8cffb170e083ea5c5296272b97,2018-05-24,SR-06,SDR-01,Audio Video Electronics,Online Beginner,Low,True,98,2018-07-25,61,138.75,3,138.75,3
+117cfc326c6d50da67ca858ff5c0c852,d9734d3817f40bb704b7cc4984ec39b0,2018-03-29,SR-02,SDR-01,Household Utilities,Online Medium,Mid,True,154,2018-05-02,33,454.6,5,454.6,5
+c6d5704d1ed91beed0114bcd9d3367bb,8f24f9bb371471be344cdb6fbcd99688,2018-03-05,SR-02,SDR-07,Home Decor,Online Beginner,Dormant,True,178,,,0.0,0,0.0,0
+049197f741ca0cde891420fc72fba3e5,1bd7d4eac464cde6f86349cbe0d61385,2018-04-19,SR-06,SDR-03,Pet,Offline,Dormant,True,133,,,0.0,0,0.0,0
+116e5ef667d05e59c8b95acd02670ff3,a85d745228d0257adc11fd790a31cee5,2018-03-20,SR-01,SDR-12,Health Beauty,Online Small,Dormant,True,163,,,0.0,0,0.0,0
+f1fdf2d13186575751aa25876536d85c,bc18cd01dacdd62719e6b4d59248c5e1,2018-03-22,SR-06,SDR-06,Sports Leisure,Online Big,Low,True,161,2018-03-29,7,26.3,1,26.3,1
+b64d51f0435e884e8de603b1655155ae,d1d35acfd20d413bbda1eae8e208f0b5,2018-02-15,SR-09,SDR-02,Household Utilities,Online Medium,Low,True,196,2018-04-07,50,37.09,2,416.18,17
+56e361f411e38dcef17cdc2a3d99628b,48a8b46e7ea342b913b50c7087f78162,2018-05-10,SR-01,SDR-04,Audio Video Electronics,Industry,High,True,112,2018-07-02,52,1236.0,4,1298.0,5
+cac876b37d3abcd6bd76caca30277996,30c5ba4650eee4a5550cdfa16fb4f195,2018-01-29,SR-02,SDR-07,Home Decor,Online Big,Mid,True,213,2018-02-13,14,882.27,13,2229.77,27
+a414555ce331b8c8aea4a9cb8395194d,60a7799873854c9ccd549ec39c8efddf,2018-01-29,SR-06,SDR-01,Home Appliances,Online Medium,High,True,213,2018-03-10,39,1015.95,6,1450.95,7
+c54679b132454625907c773d273d4126,428a96d781ccb96d757bbf82f8242d95,2018-01-08,SR-01,SDR-02,Health Beauty,Online Medium,Low,True,234,2018-03-27,77,69.0,1,1032.0,7
+4a82168aaef173cbb6e46ae88728f919,21c55cb2ff8f7ce34b89f7cc8cf71d9f,2018-05-02,SR-13,SDR-04,Health Beauty,Online Big,Mid,True,120,2018-07-13,71,363.0,3,512.0,4
+41b9c7bfadf5f42b93b7bfbae1b84494,4952d2ac78b534c78d7a21c60a236e4c,2018-01-15,SR-07,SDR-03,Audio Video Electronics,Online Small,Dormant,True,227,,,0.0,0,0.0,0
+d8d9567d0bfb0bc7eb845a205ba42657,d90b1c32b55f731e8a2072bfad782fdd,2018-02-09,SR-02,SDR-01,Books,Online Medium,Low,True,202,2018-03-28,47,34.8,2,74.6,4
+3ab971ce71839580d2ae5b4e40fe8044,6dfdc6a7e91f5d20a16c956c33974ca5,2018-04-27,SR-06,SDR-05,Home Decor,Online Big,High,True,125,2018-06-03,37,3569.3,26,5002.900000000001,36
+02f623a8eb246f3c5f7c2f96462654e6,ffdd99e05df27c02a2fb1669d49e0c76,2018-04-18,SR-15,SDR-08,Sports Leisure,Online Medium,High,True,134,2018-04-25,6,2835.0,21,6378.0,44
+11a559e252a8d167a8ccea7abcf357f3,e73b38ff519142fdc3723ddf4a3a5825,2018-01-19,SR-07,SDR-12,Construction Tools House Garden,Online Medium,Dormant,True,223,,,0.0,0,0.0,0
+cec13d4723ba59aae2a6663b99129a49,eea8870139b7780b13870d4299006da2,2018-04-04,SR-03,SDR-09,Car Accessories,Online Medium,Dormant,True,148,,,0.0,0,0.0,0
+0ca9bd8db4679bc89692acdfcd96b6c4,271a299f0893b2173e77162c5c768b89,2018-05-23,SR-08,SDR-01,Health Beauty,Online Big,Dormant,True,99,,,0.0,0,0.0,0
+351cc0833086e30c04f3b0a15dbc3e93,1b061b1cec6b5898e5326992d9461610,2018-09-03,SR-08,SDR-04,Household Utilities,Online Big,Too new to rate,False,-4,,,0.0,0,0.0,0
+6aa3928696eab49a19a466e665a649fd,c028b7dd285d13e19ff7a4cabf8bf700,2018-02-07,SR-09,SDR-02,Health Beauty,Online Medium,Mid,True,204,2018-03-10,30,816.0,8,2075.0,18
+539ed9e19811677513447759be5eccfc,90513943523077ad07582e989457ccec,2018-05-15,SR-12,SDR-11,Home Decor,Industry,Low,True,107,2018-06-16,32,14.2,1,32.83,2
+d7827b2af99326a03b0ed9c7a24db0d3,080cc5a4ec71a747e260e274bdb13b64,2018-03-29,SR-03,SDR-06,Construction Tools House Garden,Online Big,High,True,154,2018-04-12,14,1455.0,1,1455.0,1
+6c6d00f0561125a66cffac53cfe3f913,3f2a136272ab1bc4ee09e0695becffd1,2018-07-31,SR-04,SDR-10,Food Drink,Online Beginner,Too new to rate,False,30,,,0.0,0,0.0,0
+bd4431c1a8dfa744b59e1e2a8bc99b9e,a4fa73f413400524fef474c93faa5e02,2018-01-26,SR-05,SDR-03,Health Beauty,Offline,Mid,True,216,2018-04-05,69,424.8,3,809.5,7
+4a1917ef994878940e1fb03eeb787ad7,bd503b6e91ef50d1c4c169476158e8eb,2018-04-09,SR-01,SDR-04,Phone Mobile,Industry,Mid,True,143,2018-06-19,70,538.0,1,768.0,2
+c0aff2da32c17759d30b22fb0af6649d,f6127362ba4727c54d742b7ab1ae7c1c,2018-04-20,SR-03,SDR-01,Music Instruments,Online Medium,Low,True,132,2018-06-11,51,173.8,3,188.8,4
+cb6c9f5888a7a090c75beaf615925792,2448225d3dfa0dc52632c746aa76b66e,2018-04-20,SR-01,SDR-05,Construction Tools House Garden,Online Medium,Mid,True,132,2018-04-30,9,336.62,6,779.8900000000001,11
+f212a20c700f5a7c3d4de5ef38e02c42,f49a02e0f135ae9f2bcf60f55bcd0174,2018-08-10,SR-02,SDR-08,Audio Video Electronics,Online Medium,Too new to rate,False,20,,,0.0,0,0.0,0
+59cea8e446d3834393058e7e0666b6fb,c36d210f50e7ef3103da68ab61efd093,2018-05-08,SR-02,SDR-04,Small Appliances,Online Big,Mid,True,114,2018-06-16,39,612.2,8,696.6,10
+2cb98e27ce1c18abdb42209b34c382a7,384b5bdbe32117213b87f8f5e0604be4,2018-02-28,SR-09,SDR-05,Car Accessories,Online Beginner,Dormant,True,183,2018-06-19,111,0.0,0,62.49,1
+3289d8c3eef4873f91ce0b1343c0dd58,6c465ed53d17739467c95fe414d8e056,2018-04-26,SR-01,SDR-05,Sports Leisure,Online Small,Low,True,126,2018-05-25,28,199.99,1,199.99,1
+55c26bcb609f480eb7868594245febb5,f74b25a7dc1504cf5a3b964a990266ff,2018-03-01,SR-02,SDR-03,Baby,Online Big,Mid,True,182,2018-04-09,38,574.5,5,664.4000000000001,6
+5c3460cd3e8a984382ae254e7dd20d9f,57e65b6fc1f2e47c402deeee25bba1aa,2018-01-10,SR-05,SDR-18,Baby,Online Small,Low,True,232,2018-02-23,44,186.45,2,775.76,9
+e979bb42fb660609fe056a6bea03761f,107fce5988735e531cae0da812db9a62,2018-04-27,SR-02,SDR-09,Jewelry,Online Small,Dormant,True,125,,,0.0,0,0.0,0
+bcafb8538edd43b166274b25c60b7458,e903c166f2335f821f495e4419b4821b,2018-06-26,SR-05,SDR-11,Audio Video Electronics,Online Big,Too new to rate,False,65,,,0.0,0,0.0,0
+0e72c1a751b496722a6cb1f10653b62a,e430deb739cc669ad740c421931bc8f8,2018-03-12,SR-10,SDR-01,Books,Industry,Low,True,171,2018-05-11,59,45.9,1,140.8,3
+abcb0f101902cd0ca5bfddc35ddab560,2b736f73615495dbfc8c911ef6378747,2018-07-11,SR-12,SDR-04,Home Decor,Online Medium,Too new to rate,False,50,,,0.0,0,0.0,0
+ae7ab174effdead6c241e547e4ca13f0,cd9e8a4a222eb86428130d42fc684ca5,2018-04-04,SR-03,SDR-01,Household Utilities,Online Medium,Mid,True,148,2018-06-11,67,349.9,1,2778.6,6
+f85612e1b253b37d88329fdc16e8f32f,d8de81eff6dfe582a05bc6981879f01a,2018-04-03,SR-05,SDR-04,Pet,Online Big,Dormant,True,149,,,0.0,0,0.0,0
+1d953075c2f0dd990bacf27b83b330f1,aadd608980d2f5f7ee3942cc912eef00,2018-06-20,SR-01,SDR-01,Computers,Online Medium,Too new to rate,False,71,2018-08-13,53,59.0,1,59.0,1
+9261d76c62caaf0b24677c2ceb7f8f20,d88a45e680327e0b22a34020d8f78252,2018-05-22,SR-08,SDR-14,Household Utilities,Industry,Mid,True,100,2018-07-05,43,968.7,6,968.7,6
+def312fb44a52de894acf688498ce1fc,a552e1db6a1c7dbac243c72a8d3140bb,2018-01-31,SR-09,SDR-03,Home Decor,Online Medium,Dormant,True,211,,,0.0,0,0.0,0
+160851d3ece7aa1a510f8d1a4bb8a8af,e2e57ded5b59a2058dd5855564c6b5ea,2018-07-18,SR-17,SDR-13,Construction Tools House Garden,Industry,Too new to rate,False,43,2018-07-29,10,102.05,2,102.05,2
+c004e5ea15737026cecaee0447e00b75,098d6dd896e6740f88282b48495d47ef,2018-03-26,SR-04,SDR-06,Construction Tools House Garden,Offline,Dormant,True,157,2018-08-10,136,0.0,0,2350.0,1
+7ff588a03c2aeae4fbd23f9ae64b760d,d0b16c2b9e945575082a7e81f6f933b0,2018-05-21,SR-08,SDR-08,Car Accessories,Online Big,High,True,101,2018-06-06,15,1143.53,13,1182.2,14
+880ce4951cf857ab1d9e0b75c1d856f4,512182619d12ae0863827b7e5ab97f19,2018-01-31,SR-09,SDR-07,Car Accessories,Industry,Low,True,211,2018-02-13,13,178.9,1,178.9,1
+9e6967d3cf386d284251784b18ccb485,0951c34dc17cf35be31bb59fa96435df,2018-04-13,SR-15,SDR-05,Construction Tools House Garden,Online Big,Low,True,139,2018-06-12,60,220.38,4,517.67,9
+e9c2dc0dd4ac38448289be644ac94f42,8292c2c5afbab7549123a2640e22044a,2018-06-20,SR-08,SDR-14,Sports Leisure,Online Medium,Too new to rate,False,71,2018-07-03,13,118.39,3,118.39,3
+964ff64dc05b13811c6d0f41e0aa5f6b,7270ec1d67725ee992193adf9e9f2637,2018-04-11,SR-04,SDR-01,Home Decor,Online Big,Dormant,True,141,2018-07-18,98,0.0,0,180.0,1
+ec5b3cd9d6bf0a880edfda73562a7cea,a93dc621a446eb77129989e557dd50d0,2018-06-11,SR-06,SDR-04,Unknown,Industry,Too new to rate,False,80,,,0.0,0,0.0,0
+1997c740529040d6a2244d2e818acb50,e911087c91c63c9d3e7ee83e372d10f7,2018-02-26,SR-09,SDR-01,Audio Video Electronics,Online Big,Dormant,True,185,,,0.0,0,0.0,0
+6fcc97197c64771f3c18aea3aa9d3913,6a10f542e6f79265c34a405dbc928e37,2018-10-24,SR-01,SDR-19,Construction Tools House Garden,Industry,Too new to rate,False,-55,,,0.0,0,0.0,0
+1cbdc7cf130a41fd13a3c2a7d2fcfda7,4de20dd98d2ca78fd643bdc4f0a6359b,2018-03-16,SR-03,SDR-06,Bed Bath Table,Offline,Low,True,167,2018-05-06,50,82.9,1,165.8,2
+75fe775fe1a7ad296e77ea7e66b35ac3,4a907eba6a8d0223e39ee7d45672e26b,2018-07-13,SR-15,SDR-04,Home Decor,Offline,Too new to rate,False,48,,,0.0,0,0.0,0
+9e545d0501bd685bba148d9f631093f1,1e8e96e5a2857a7645534e99f20928b7,2018-02-22,SR-11,SDR-07,Construction Tools House Garden,Online Big,Dormant,True,189,,,0.0,0,0.0,0
+40105cb0aec41563d24ccc7b90ae7083,8cfebc3e119ed2fe0dd172eb59b0a595,2018-08-30,SR-04,SDR-08,Home Decor,Industry,Too new to rate,False,0,,,0.0,0,0.0,0
+b1116e9a35b2fa91eb4a0af8e73cdc3a,bf3e0df27b04abb4c107ab4df9955b29,2018-06-14,SR-02,SDR-04,Small Appliances,Industry,Too new to rate,False,77,,,0.0,0,0.0,0
+17595577347283c0140226df762e2e6b,853beae72ddb4f7a9b8c7c50dc0127e2,2018-07-03,SR-12,SDR-04,Bed Bath Table,Online Medium,Too new to rate,False,58,,,0.0,0,0.0,0
+271b8923c6a549e02d3c9fd1f8c0422b,3c803c1d8fef5385ca87aa1f8952338e,2018-06-01,SR-04,SDR-10,Household Utilities,Offline,Low,True,90,2018-07-30,59,105.19,1,105.19,1
+d7cb3f744255259a4ded02cb354f5bcf,3b9c2023b5da0ffe9aa0a39285c836c6,2018-02-26,SR-09,SDR-07,Home Decor,Online Medium,Dormant,True,185,,,0.0,0,0.0,0
+618b0524377e106190c0c91cacdb4b78,fe1fa775d818957a76304c35e1939355,2018-05-11,SR-06,SDR-09,Car Accessories,Online Medium,Dormant,True,111,,,0.0,0,0.0,0
+231e2c768bf979ec59ff743f16a442ce,5641240ccf2611004c76234f4afb8f90,2018-05-15,SR-09,SDR-12,Audio Video Electronics,Industry,Dormant,True,107,,,0.0,0,0.0,0
+44717f64ec2a457979cf83c429077666,3cab34e6c6a51d1f2ca8e76908c62368,2018-04-05,SR-06,SDR-05,Handcrafted,Online Medium,Dormant,True,147,2018-08-01,117,0.0,0,107.0,2
+b0289c0c1f9f84008e7b4dbf795c4676,bfaf03e3d41e25b94457fadfbc4521eb,2018-01-12,SR-07,SDR-03,Music Instruments,Online Small,Dormant,True,230,,,0.0,0,0.0,0
+31be790e64fc99f8ff48ec2bd18a3104,e2e3fb19cb1f4edf8c601bab9adbad86,2018-06-29,SR-13,SDR-09,Household Utilities,Online Beginner,Too new to rate,False,62,2018-07-29,30,241.4,6,241.4,6
+b0ec35adb04cfa85d3e0ff3f79c186a3,9675f0018d103531e073a3da2945df41,2018-05-17,SR-01,SDR-01,Home Office Furniture,Industry,Dormant,True,105,,,0.0,0,0.0,0
+fa7cc273072520346449b9e89329768a,3172362312fcf09d96f02125f66b74f5,2018-08-10,SR-16,SDR-14,Audio Video Electronics,Online Beginner,Too new to rate,False,20,,,0.0,0,0.0,0
+120476eb7a04c149d14772edaf5d9bf2,0de705dc7d8026cc9b2128b775e4c35e,2018-06-25,SR-04,SDR-13,Construction Tools House Garden,Online Big,Too new to rate,False,66,2018-07-14,18,2368.8,4,2368.8,4
+7df961ce758538004de6db0f5b9d7b6f,1accc1c92278a9bc2bbc6a8002026b25,2018-04-17,SR-06,SDR-05,Home Decor,Online Small,Dormant,True,135,,,0.0,0,0.0,0
+cee4320453079d554562dee0753d7d43,0e327f32dbb22d433600688b7e9af0db,2018-08-21,SR-12,SDR-20,Health Beauty,Online Medium,Too new to rate,False,9,,,0.0,0,0.0,0
+21f3118106d69d16dfe7d5aaf37cb242,3db893ff5d6c0e9dccfed451a741853f,2018-07-30,SR-01,SDR-17,Car Accessories,Online Big,Too new to rate,False,31,,,0.0,0,0.0,0
+94d76e96eedd976258cd3278ce56d5f2,8f118ab2a5c0d99362fb67e29856acab,2018-02-07,SR-01,SDR-03,Construction Tools House Garden,Online Big,Mid,True,204,2018-05-09,90,385.61,1,385.61,1
+b5e7d871b063f34de611e8b448e63f2e,626dc1c3716c817b064632fded168e35,2018-02-26,SR-03,SDR-03,Health Beauty,Offline,Dormant,True,185,,,0.0,0,0.0,0
+04ed0495537199603d4930fc5c0dd026,4433c8475916d6e6ebb8cf4994d2f1d1,2018-04-27,SR-15,SDR-09,Audio Video Electronics,Offline,Dormant,True,125,,,0.0,0,0.0,0
+96c1c7f1f24470915da80563cd1202ea,667f061b738858573caad66f5cc56b32,2018-08-08,SR-02,SDR-15,Audio Video Electronics,Online Medium,Too new to rate,False,22,,,0.0,0,0.0,0
+1f74801bb8b05750ce5e7597b685bd13,843966e79e757cf797b7dfe514e30af1,2018-06-18,SR-06,SDR-11,Food Supplement,Offline,Too new to rate,False,73,,,0.0,0,0.0,0
+bed6d1f6c4664ab8cf3abf3821727756,cf8f0678e67cb002c2b68f9f68629885,2018-03-22,SR-04,SDR-02,Construction Tools House Garden,Industry,Dormant,True,161,,,0.0,0,0.0,0
+377bc18334c78dd2f1535ef22a3ad225,299d8968ef74c5086cb3ee21f13ed27a,2018-03-07,SR-04,SDR-03,Car Accessories,Online Big,Dormant,True,176,2018-08-18,163,0.0,0,135.98,1
+51fdd5d43db628fada4588f89aba3e8e,e9dcae4d924ac8fff2334db6e5b99482,2018-04-11,SR-08,SDR-04,Car Accessories,Offline,Dormant,True,141,,,0.0,0,0.0,0
+58f1a6197ed863543e0136bdedb3fce2,081c243a74472af67b65145cff5221c7,2018-02-27,SR-10,SDR-01,Fashion Accessories,Online Medium,Mid,True,184,2018-05-10,72,507.0,3,6833.0,44
+65febd49fd28ec955651299159b1f527,39ecc5282d4511dca4c757113e1312d1,2018-03-19,SR-02,SDR-05,Household Utilities,Online Big,High,True,164,2018-04-17,28,1655.84,15,4319.7,35
+9b1585752613ec342d03bbab9997ec48,02c1f06978b821b2996ec257932f2947,2018-05-11,SR-08,SDR-10,Car Accessories,Offline,Mid,True,111,2018-08-07,87,749.0,1,4248.98,3
+cbf09e831b0c11f6f23ffb51004db972,072446c6aa02c85a9a91d6a75116def5,2018-04-10,SR-08,SDR-02,Household Utilities,Online Top,Mid,True,142,2018-05-03,22,778.5,6,1535.2,10
+4f0d637c1197fd65405ebd755ac9f86b,0d8b45d95dc4bd9712dc67f87db79a8e,2018-03-12,SR-08,SDR-03,Health Beauty,Online Medium,Low,True,171,2018-05-30,79,89.9,1,199.8,2
+026c6180cd86d6069dad573ce69b465e,f88920d4589dae7abec2eb05fca153e3,2018-10-03,SR-12,SDR-04,Household Utilities,Online Small,Too new to rate,False,-34,,,0.0,0,0.0,0
+0691fc6052b1918d775ac6ff8275eb01,10b83e434ddcd9c79ad2b9be2fd0aa84,2018-01-12,SR-07,SDR-12,Home Decor,Online Medium,Dormant,True,230,,,0.0,0,0.0,0
+d50f6d198921d51b24544738b29d2b0e,dcebacc996ed40656c7097704c600386,2018-06-04,SR-04,SDR-09,Food Drink,Industry,Too new to rate,False,87,,,0.0,0,0.0,0
+9485222b0bad29d3b0e860fa5ec1fdd4,e4dcab5f7c33b62eb67f0a87c1b7f162,2018-09-13,SR-18,SDR-01,Construction Tools House Garden,Industry,Too new to rate,False,-14,,,0.0,0,0.0,0
+28fadc495e06e64b5d15d54959f2cee1,9f73f765160d33280216b73b6378c068,2018-01-31,SR-10,SDR-02,Watches,Online Top,Dormant,True,211,,,0.0,0,0.0,0
+dbdd0ec73a4817971d962698f2fea022,fe75268bb28b40ef89979d0ec2c54497,2018-02-02,SR-07,SDR-02,Health Beauty,Online Big,Mid,True,209,2018-04-30,86,399.0,1,6384.0,16
+2aeedd049dc20e7171f43110fd0d6821,bd0c413c4350a9a29fb9bec5de64e2a6,2018-06-13,SR-05,SDR-04,Construction Tools House Garden,Industry,Too new to rate,False,78,,,0.0,0,0.0,0
+6a60bd6a4afd5fc86b75b47ec502df7b,409b474080e928bbb5664659407b5947,2018-05-16,SR-08,SDR-11,Health Beauty,Online Small,Dormant,True,106,,,0.0,0,0.0,0
+46bec94e1e0fc413b6adb1d1bd175477,2b73fd917ee9cc38ec528df06d5b8561,2018-05-25,SR-04,SDR-13,Food Supplement,Online Small,Dormant,True,97,,,0.0,0,0.0,0
+73df8d9e8f8c54d0d42feb9bf58c718c,06f38e7909709a72b521a4a9d1c05841,2018-06-05,SR-02,SDR-07,Home Office Furniture,Online Medium,Too new to rate,False,86,,,0.0,0,0.0,0
+dd22fbe4df5d84be25176054640b696d,8928ccba6d94d5f1481c1065330c6066,2018-06-11,SR-07,SDR-10,Food Drink,Industry,Too new to rate,False,80,,,0.0,0,0.0,0
+2aa8585964d74f71e334a6c3de2ddc27,58b26e6eaeb6ed078b51e6cde7925d71,2018-02-05,SR-01,SDR-01,Fashion Accessories,Online Small,Dormant,True,206,,,0.0,0,0.0,0
+6cd5309bfee39493f71de0350e837b3d,15992174039ff729f588d6c82cf022c1,2018-02-15,SR-10,SDR-07,Car Accessories,Offline,Dormant,True,196,,,0.0,0,0.0,0
+caa9bc43a9fe8cf9c564ddd8a03cc4a6,239ce949b3bcb25a0c47779fe37c80e0,2018-03-28,SR-01,SDR-04,Toys,Online Medium,Mid,True,155,2018-04-16,18,664.9,9,803.87,13
+fe87f472055fbcf1d7e691c00b1560dc,b8bb2a1d59f4ecae0646fc039b75391e,2018-01-23,SR-05,SDR-03,Home Decor,Online Medium,Dormant,True,219,2018-05-07,104,0.0,0,1085.8,6
+366b6b05f39997f102dc5179de14d43c,6d78dcbeb39103c047f486abd2519ee4,2018-10-01,SR-18,SDR-15,Health Beauty,Online Small,Too new to rate,False,-32,,,0.0,0,0.0,0
+9169e322ad3419286d1e5ee8f1c3b3f0,4fbe9e8a0ace3a44f0a9e1d7fe41da02,2018-11-01,SR-16,SDR-15,Perfume,Online Medium,Too new to rate,False,-63,,,0.0,0,0.0,0
+da4d149c0ddbac90557103ac0a0ec356,6c6094f256f51e83fe02bce6091163e7,2018-01-11,SR-03,SDR-02,Sports Leisure,Online Medium,Dormant,True,231,2018-08-20,220,0.0,0,730.0,1
+4dd7866cf496e0c2fcfc93a4589dc1be,0b32d6a87c09c32b3cd90dfd5ef5699f,2018-04-27,SR-06,SDR-05,Fashion Accessories,Online Medium,Dormant,True,125,,,0.0,0,0.0,0
+bc2579cde838eb0fa8477f7efb1298d1,f63f7107398c54c17b5d14eadfa76842,2018-05-10,SR-12,SDR-11,Household Utilities,Offline,Dormant,True,112,,,0.0,0,0.0,0
+693660429f9dc4ff704eb3d88dad54d7,10fa97233fb64af4b6ce8316d0bc2eca,2018-05-25,SR-03,SDR-01,Audio Video Electronics,Online Medium,Low,True,97,2018-07-22,57,124.0,2,124.0,2
+7d7866a99a8656a42c7ff6352a433410,cdd41e8e7e609526df11a959b953cc0d,2018-05-30,SR-12,SDR-11,Household Utilities,Offline,Low,True,92,2018-07-03,34,147.89,5,147.89,5
+657969cca82e884d272385ec0ef06edd,3c13b54db21952663b5775d142be0ed2,2018-02-08,SR-11,SDR-12,Fashion Accessories,Industry,Low,True,203,2018-05-01,81,69.9,1,139.70000000000002,3
+b7140ce94c4514bf136a2c3f98e0476c,a0604c9d9ef23fbf7cb7be5091201041,2018-07-31,SR-02,SDR-13,Audio Video Electronics,Online Small,Too new to rate,False,30,,,0.0,0,0.0,0
+a50397ac35dc51ce40c4c3117828e4ec,88e3fa7a7462c4ce017655ee2ea2ad46,2018-03-28,SR-07,SDR-01,Audio Video Electronics,Industry,Dormant,True,155,,,0.0,0,0.0,0
+d65d93b215feab3f997441e1e0a98ca5,867b587b7c0da5f1af73b47803e60859,2018-05-14,SR-12,SDR-05,Computers,Offline,Dormant,True,108,,,0.0,0,0.0,0
+dda37071807e404c5bb2a1590c66326f,5bee2861956d76fe35e91c33bc4a81b3,2018-03-26,SR-01,SDR-01,Bags Backpacks,Online Small,Low,True,157,2018-04-24,28,199.99,1,199.99,1
+85be0b7181c48c393007b0002fdec79c,1e2001dab6238763e58c775cba225a16,2018-04-30,SR-03,SDR-24,Construction Tools House Garden,Online Medium,Dormant,True,122,,,0.0,0,0.0,0
+671585f5a2af58b6e276bc01003c0d2b,37d92d59a2b02e0256aa1d2bddcfa50d,2018-06-19,SR-01,SDR-01,Household Utilities,Online Medium,Too new to rate,False,72,2018-07-27,38,1244.0,27,1244.0,27
+4a1f694197d05fe70026b016a7316b41,503831c6265361a08aa4113b4d867178,2018-02-02,SR-01,SDR-07,Home Decor,Online Medium,Low,True,209,2018-02-17,14,196.96,2,907.77,14
+3d3ccf2b2f8134b10dce9dd446f0e075,bc55d3363ee659d6ab6c908b932c7705,2018-04-25,SR-06,SDR-10,Home Decor,Online Medium,Low,True,127,2018-06-20,56,176.3,2,608.6,3
+2cb6eb1b7185064167657fa09f541105,1b34d47c57a081fbfeec93a1065e69bd,2018-01-15,SR-07,SDR-02,Home Decor,Online Medium,Mid,True,227,2018-02-20,36,713.3000000000001,3,1217.9,6
+0fe3372ef9bebf177e6cb95fa0340fb6,fef0383cea937628ff95eb48ba1ffd17,2018-08-20,SR-06,SDR-01,Construction Tools House Garden,Offline,Too new to rate,False,10,,,0.0,0,0.0,0
+964cb238d75d1e6c6e1f88adcdf14f42,f89b10e626692ac7a87c19d69f261db2,2018-03-07,SR-11,SDR-05,Construction Tools House Garden,Online Medium,Dormant,True,176,,,0.0,0,0.0,0
+167bde8a09cb3196874f3f7e2753a98d,1d0949fd6674f963b44662838ef3ae09,2018-01-29,SR-09,SDR-12,Toys,Industry,Dormant,True,213,,,0.0,0,0.0,0
+c84592044b180dec206770c38603814b,a463cac2327534f6f02563ffbdf92918,2018-01-30,SR-01,SDR-12,Audio Video Electronics,Online Medium,Mid,True,212,2018-02-28,28,253.96,10,491.94000000000005,14
+c3e1abd72a42fe690fcd89cf5720fe29,4b4234f02431d2179f5d18fd1db0ef8e,2018-04-27,SR-02,SDR-04,Pet,Online Big,High,True,125,2018-05-22,25,1560.67,11,1798.61,13
+4d0041cdbe51b4617d95c70b19decc74,05ede5cedad6c61ef99376296b0699ef,2018-04-20,SR-04,SDR-02,Car Accessories,Industry,High,True,132,2018-05-10,20,4905.400000000001,6,5235.200000000001,8
+4e0bb097aa0fb4e2f9a146b77698427a,8aa7c17161d6a6270218e8a7b0806263,2018-01-19,SR-05,SDR-01,Car Accessories,Offline,Dormant,True,223,,,0.0,0,0.0,0
+77e81c45f03c23a7b43dbb0bdd905dff,90d2301e323b1809708324229782def2,2018-01-12,SR-07,SDR-07,Health Beauty,Online Small,Dormant,True,230,,,0.0,0,0.0,0
+2fa13c8bd5705d279f7ed5cc9ec61c68,e5d0a99e3684733914f594116839e0c2,2018-01-18,SR-07,SDR-12,Health Beauty,Online Medium,Dormant,True,224,2018-04-20,92,0.0,0,87.4,2
+9e54d45e5f30ed4f296bd25d4edada20,790d8fa56e05ff05080e6e66fae0272a,2018-04-04,SR-01,SDR-01,Music Instruments,Online Small,Dormant,True,148,,,0.0,0,0.0,0
+596d3b6f78d5a703bfce24b801d2fbdb,0c117e6a0b3f700bd997a11500a5c2e2,2018-06-26,SR-08,SDR-01,Health Beauty,Industry,Too new to rate,False,65,,,0.0,0,0.0,0
+18e694e0e48ed6f7aa3f24aade5fd697,3461d99a30c72933c66cac4f1c02bd14,2018-03-27,SR-02,SDR-01,Computers,Online Medium,Low,True,156,2018-06-05,70,117.39,6,701.54,31
+667ee4b0aece58908fae3fd1649b7e6c,0338bf13624f52beaca91ec4a23c860c,2018-04-30,SR-05,SDR-04,Handcrafted,Online Medium,Dormant,True,122,,,0.0,0,0.0,0
+fd435faa3c0422b60440ea3480d0e77c,245e57794c369c8617378e285ee9755c,2018-07-26,SR-02,SDR-17,Music Instruments,Online Big,Too new to rate,False,35,2018-08-20,24,749.0,1,749.0,1
+7816cd9c5b1238e320545f5bf7eb80e8,b9ed46d1ff01c4fb8e3f2453091804d0,2018-05-14,SR-01,SDR-13,Construction Tools House Garden,Online Big,Mid,True,108,2018-05-24,10,489.0,1,489.0,1
+713a71465d58d5315a36788861dfec4a,38427015e9934ea855bd9adcdf32055f,2018-01-22,SR-05,SDR-12,Stationery,Industry,Dormant,True,220,,,0.0,0,0.0,0
+4d54524ebf3e26769edc397a2eb26462,c3daacb733cbbe636db5b70ace98d520,2018-05-18,SR-01,SDR-01,Computers,Online Top,Dormant,True,104,,,0.0,0,0.0,0
+8dc50970bc5ef0bf96e6dc401caf0c1c,593f4a8705fd0d72d47efb651bdfb135,2018-05-23,SR-01,SDR-04,Home Office Furniture,Online Medium,Dormant,True,99,,,0.0,0,0.0,0
+c963a25b8671419c6ce9eebe8fd03218,be8eca3856293b0591f6240af2b62091,2018-03-13,SR-10,SDR-24,Home Decor,Online Medium,Low,True,170,2018-05-01,48,49.0,1,49.0,1
+2aafae69bf4c41fbd94053d9413e87ee,42e63e1b4d6aa921fd566bdef26e5ef4,2018-04-19,SR-07,SDR-02,Stationery,Online Medium,Low,True,133,2018-05-24,35,59.0,1,94.0,2
+3c6b1149911003e599410f60c7735bc6,d57b5430f8c6a9fa9d91cb60bd237336,2018-02-28,SR-01,SDR-06,Audio Video Electronics,Online Medium,Dormant,True,183,,,0.0,0,0.0,0
+9ebf0ac03992f6240c8339820ed03581,3505514e9f9ba3724fc51cb3278e0e67,2018-08-02,SR-06,SDR-13,Small Appliances,Online Big,Too new to rate,False,28,,,0.0,0,0.0,0
+65d5e688c5bba88c62953b3a97264d54,fdd68c10c38eb2811cbf1e13bc95b5a1,2018-04-18,SR-02,SDR-04,Home Office Furniture,Offline,Dormant,True,134,,,0.0,0,0.0,0
+013d100f608a64ec8275c038aedeb064,f7066703eb3987f21f0d102ea8caaeb5,2018-04-06,SR-05,SDR-05,Food Supplement,Online Top,Dormant,True,146,,,0.0,0,0.0,0
+d66c11a9572221d92fbb8c4897db5f9b,8423896e04d8cc356ddbb29d4cc9288d,2018-04-14,SR-01,SDR-05,Household Utilities,Industry,Low,True,138,2018-06-23,70,198.92,5,776.56,16
+7d91f9d655df761fd0cf119733a61e74,54007efbb2ae51f02c995466f0738caa,2018-08-14,SR-19,SDR-13,Perfume,Online Medium,Too new to rate,False,16,,,0.0,0,0.0,0
+77d0bfeb12a6711682cc61a508f87313,1991b2c8479598ad84ed59f5446bb589,2018-05-23,SR-04,SDR-10,Health Beauty,Online Beginner,Dormant,True,99,,,0.0,0,0.0,0
+01fd077212124329bac32490e8ef80d9,180d9ac0990bb42907fe9cc7aa3eb5a1,2018-03-28,SR-04,SDR-09,Household Utilities,Online Medium,Mid,True,155,2018-04-16,18,437.0,13,1208.0,31
+c0199604c0ca0863cd20b95aadd24427,0c28423a88b5dbffd0d1ee2aec41efd0,2018-04-06,SR-04,SDR-01,Phone Mobile,Online Medium,Dormant,True,146,,,0.0,0,0.0,0
+7461606ae81596a71b8a98fd0f2460b2,af1ea7c59c7e37f0b95b48bc972ceb67,2018-05-25,SR-15,SDR-04,Home Office Furniture,Offline,Dormant,True,97,,,0.0,0,0.0,0
+9d213f303afae4983637247556438ede,cb92c899ab0e2c0fcf4d4e11e9930f6a,2018-05-11,SR-13,SDR-11,Bed Bath Table,Online Big,Low,True,111,2018-07-14,63,47.7,2,47.7,2
+76bf0e3e7d311d9069d4512cc1a232d7,6bdffb19c15963b8e630b6a1861b477f,2018-04-24,SR-14,SDR-11,Home Decor,Online Small,Dormant,True,128,,,0.0,0,0.0,0
+4ff8d644ff76721b86fdc7c75c48d4a6,834e43588167648b6f83961cf22f940e,2018-05-11,SR-13,SDR-01,Car Accessories,Online Medium,Dormant,True,111,,,0.0,0,0.0,0
+59ddca14932ec5557c099a51c4d5a58e,688026f6edb29cc7c96b287b186b03c9,2018-04-27,SR-08,SDR-14,Food Supplement,Online Small,Dormant,True,125,,,0.0,0,0.0,0
+8c9348f33ae3dada25c99c99ade2af78,439c56de17208ac25a2abee9beca46f7,2018-04-25,SR-15,SDR-05,Construction Tools House Garden,Online Small,Low,True,127,2018-06-19,54,82.99,1,312.99,2
+89c4c1dfaab405a37514bda5243b0206,ed1f42da2c5662307df13fe5648b05bf,2018-08-24,SR-13,SDR-11,Sports Leisure,Online Small,Too new to rate,False,6,,,0.0,0,0.0,0
+f1b854361f4e15d5851b494df66f22b2,9577014358ebabb5010e7513a7439a82,2018-04-11,SR-04,SDR-08,Pet,Online Big,Mid,True,141,2018-04-15,4,899.3499999999999,2,1168.8,3
+c8665a4dd081a2c436b1cd921079d0d9,c6c02ef92aa0dcb6c333a27cfb22d47c,2018-05-10,SR-03,SDR-01,Car Accessories,Online Medium,Low,True,112,2018-06-18,38,79.39,1,79.39,1
+138dbe45fc62f1e244378131a6801526,22c0b2a19a05fff19e92fab5a0b7728b,2018-04-25,SR-14,SDR-04,Household Utilities,Online Medium,Mid,True,127,2018-05-07,11,684.1,35,1125.56,49
+b25ec1aff84400104d63eadc3b3052fa,41fb0fd43593de7d24448de9f5aea38e,2018-03-19,SR-06,SDR-06,Audio Video Electronics,Offline,Dormant,True,164,,,0.0,0,0.0,0
+3917f19baf48b61b7c9a106ea10ad953,7b27ab2fbcbe3b67935da0694742ed0e,2018-02-16,SR-03,SDR-07,Small Appliances,Online Big,Dormant,True,195,,,0.0,0,0.0,0
+eb72802c83dc7547529c9546d1a9b8ef,bea6f48261d29b0dba555367e277f670,2018-04-30,SR-03,SDR-01,Health Beauty,Online Medium,High,True,122,2018-05-07,7,1063.92,8,1063.92,8
+b67d6c666e8dce1d078c882825e12704,84ca5950143557353793f24e65e1af22,2018-04-20,SR-03,SDR-14,Sports Leisure,Online Medium,Low,True,132,2018-07-06,76,212.14,2,352.84,7
+980640c45d7a4635885491d077167e4d,68482ad368c7b9779cf50a7164815379,2018-05-24,SR-08,SDR-01,Bags Backpacks,Online Medium,High,True,98,2018-07-01,37,1004.29,14,1004.29,14
+d84ecc09e7c9517825a219be37aca08b,70699f79c6aeddeb2d322d7074c2f366,2018-04-18,SR-06,SDR-10,Car Accessories,Offline,Dormant,True,134,,,0.0,0,0.0,0
+dc7192adf8ba09569261f4a8d576afe0,29ed0987440c24898ae109b05a1d3f8e,2018-05-11,SR-01,SDR-13,Household Utilities,Online Medium,Low,True,111,2018-07-22,71,161.0,2,917.0,7
+43037711a5c131786d1633e96185d278,85fb7822c0e202d4b3bb8c1ad5e0280c,2018-03-15,SR-10,SDR-05,Pet,Online Big,Dormant,True,168,,,0.0,0,0.0,0
+3b2386b23bc4807a467c2ea5770cdd80,99bc9f7d864b6291861728d671d61890,2018-04-24,SR-05,SDR-05,Household Utilities,Online Medium,Dormant,True,128,,,0.0,0,0.0,0
+c30eb4a935f1ea375393aa691a69b19c,0c1a046883bb8a4141228501feece7c1,2018-02-21,SR-06,SDR-01,Audio Video Electronics,Online Medium,Dormant,True,190,,,0.0,0,0.0,0
+ffad1e7127fb622cb64a900751590acd,ab65e1a4d850fa15d38469a1ad02ce90,2018-02-02,SR-09,SDR-03,Home Decor,Online Medium,Low,True,209,2018-03-13,38,235.6,2,884.3,10
+7b98de631987e26dd6d803490c43a13c,2f45fb6d3d46af0423ad2813249ac4a2,2018-05-08,SR-15,SDR-03,Construction Tools House Garden,Industry,Mid,True,114,2018-05-22,13,634.2,8,634.2,8
+77d81755dbf8e62faa0fb683e1a802c6,c733f4f772bfa7b8702ccb81887f8333,2018-04-28,SR-14,SDR-02,Home Appliances,Online Top,Dormant,True,124,,,0.0,0,0.0,0
+70bf57d811208f8923b41bbd499a67a4,a06df17094fd9599cad32555b897a0d3,2018-06-08,SR-01,SDR-10,Small Appliances,Online Medium,Too new to rate,False,83,2018-06-26,18,780.8000000000001,7,780.8000000000001,7
+4018093c0809ddcb1f633ed5cc3f5eb2,a7949e3bfe0d90df9ba1700365ac42c9,2018-03-09,SR-05,SDR-03,Home Decor,Online Medium,Dormant,True,174,,,0.0,0,0.0,0
+4de7a9f2b6acffd74c9f148f8902b854,c2bb2199cb1cff125e02122597fbfb29,2018-10-01,SR-06,SDR-10,Watches,Online Medium,Too new to rate,False,-32,,,0.0,0,0.0,0
+bc8c8d665ec4664d286be0d521722b19,5f7526ec1bdd6eebdf4f7d0054cfe163,2018-04-17,SR-03,SDR-01,Food Drink,Online Medium,Dormant,True,135,2018-08-06,110,0.0,0,22.5,1
+a63bfbaa882c8f4542891b4e2246cc7f,1024cf4dc7f44bc2296769309fcfb4e5,2018-05-24,SR-01,SDR-11,Health Beauty,Online Big,High,True,98,2018-06-11,18,6224.0,6,6772.0,7
+33d677f27a69b84051204ee4ae76eaca,352409af828b39fe2353dfbe5e813752,2018-01-10,SR-09,SDR-12,Food Drink,Offline,Low,True,232,2018-03-17,65,29.8,2,165.0,9
+92887d76687f9477f1c7f759bc4a225b,b1e32544dc409b126235d7b5bc98246e,2018-03-07,SR-02,SDR-05,Home Office Furniture,Online Beginner,Dormant,True,176,,,0.0,0,0.0,0
+8a8835a43bda99fd37310ad76c457510,bf5b131e6aee15fa373fb4d113b4a65c,2018-05-17,SR-07,SDR-11,Car Accessories,Online Big,Low,True,105,2018-07-16,60,224.34,2,224.34,2
+0873d9f8f36123f8d910f4760e788cfb,ee488918cd8d11b893067864f9dabddb,2018-03-27,SR-11,SDR-02,Audio Video Electronics,Online Medium,High,True,156,2018-05-07,41,2526.4300000000003,2,7265.59,6
+59bbc819b99a733f02f0d6b49d1c253d,145bce9926e5e1adbddd13d9ee519c3e,2018-02-06,SR-06,SDR-02,Car Accessories,Online Medium,Dormant,True,205,2018-05-08,91,0.0,0,139.8,2
+61b18775be84fb700a6b2d0ba097bf66,aa65c38536b38e859fdecdcea7335154,2018-02-27,SR-10,SDR-06,Pet,Industry,Low,True,184,2018-04-16,48,179.8,1,334.5,4
+761681a821d8275bc79f552116d06869,24227051b98de30e484412134e0d0e49,2018-01-16,SR-05,SDR-02,Home Decor,Online Big,Dormant,True,226,2018-04-23,97,0.0,0,354.92,3
+1a8e2d9c38b84a9702ac7922924b0573,e29db7c8b090e8df0246f5a54cd72799,2018-01-22,SR-01,SDR-07,Household Utilities,Industry,Low,True,220,2018-02-06,14,80.0,1,80.0,1
+ab2a1539d7cdbddcfb6b568447ed767d,5290b66ff9e0c1115614365d8e20f10c,2018-08-17,SR-05,SDR-17,Party,Online Medium,Too new to rate,False,13,,,0.0,0,0.0,0
+a66aed6f85eb3f719792329338875b72,b145d383541b505a53c5715a21385f80,2018-04-20,SR-08,SDR-11,Food Supplement,Offline,Dormant,True,132,,,0.0,0,0.0,0
+c32fc744b9160ac853450488e3cfea93,a58f8a3280b2dd6440d88af9decb9b1f,2018-03-05,SR-04,SDR-06,Food Supplement,Online Medium,Low,True,178,2018-03-19,13,149.8,2,185.7,3
+08083b94b3c7e0847502a026125dbfbd,4c898465f7e0becf53dd933ab2a1b6f9,2018-06-04,SR-07,SDR-01,Construction Tools House Garden,Online Top,Too new to rate,False,87,,,0.0,0,0.0,0
+165b1235e9e9942cb5fae67103576fb0,3469f647707d7517364600b07bd45816,2018-04-30,SR-05,SDR-02,Home Decor,Online Big,Mid,True,122,2018-05-20,19,982.7,5,2085.15,11
+13a6bea45beacabbd2d7551940020653,19c777b5bed02ee09375ce374cf653f1,2018-04-18,SR-03,SDR-09,Construction Tools House Garden,Online Medium,Dormant,True,134,,,0.0,0,0.0,0
+9803a40e82e45418ab7fb84091af5231,fc723a87e241c9b3c2e5fd4df4ff8e9d,2018-03-09,SR-10,SDR-01,Audio Video Electronics,Online Big,High,True,174,2018-05-19,70,3190.0,3,4278.75,11
+ec8463980a4e0ea9f8517aea1ed0c419,a7a8f7739ddc1abdd3bf7d4f9d8a911f,2018-04-09,SR-14,SDR-01,Home Decor,Online Medium,Dormant,True,143,2018-07-16,97,0.0,0,239.2,2
+80b2f7568a7016771f58c5b981da3ae3,9e7f111f15db1aa3830cd806660d7b97,2018-05-21,SR-02,SDR-08,Health Beauty,Industry,Dormant,True,101,,,0.0,0,0.0,0
+e52a436a49da33527c29e1b5fbd09317,768a02c350549c32585575742d6c29da,2018-05-14,SR-06,SDR-11,Food Drink,Industry,Dormant,True,108,,,0.0,0,0.0,0
+f9eda05b67bef472deaddbba84aca289,647715020a35f278c5ff9de26e2a4f9b,2018-03-07,SR-01,SDR-03,Watches,Offline,Low,True,176,2018-06-05,90,185.0,1,185.0,1
+ffa6adafb71b807dc13159e26431354c,a0a7ffa593070c447c15f66e0aab9785,2018-02-20,SR-03,SDR-06,Car Accessories,Online Big,High,True,191,2018-03-16,23,1696.0,12,2669.9,18
+14c9e2cbff9aaf67afd967798a651733,55dbee9943100076f718829ec0359185,2018-03-23,SR-03,SDR-03,Food Supplement,Online Big,Dormant,True,160,,,0.0,0,0.0,0
+447d377bdb757058acb569025ee18a93,4fdeceef54c4e757fdbf8ea9132b22c9,2018-01-26,SR-07,SDR-01,Toys,Online Medium,Low,True,216,2018-02-02,7,64.99,1,64.99,1
+f0533bc9cc3111a0b2f8198157a34571,d348734a9ee240ebc4c0937a6e755621,2018-02-07,SR-11,SDR-03,Health Beauty,Online Medium,Dormant,True,204,,,0.0,0,0.0,0
+1f7dfad2cb384ea4d2d7e1ffbd78c407,0f7a3e9f4a5a415ee8d01aa7ad65ab7a,2018-04-20,SR-14,SDR-11,Toys,Industry,Low,True,132,2018-05-05,15,49.0,1,49.0,1
+8de8fe3af4449ed695d2434c933ed73e,04921466d09d50f6541fdd33b322c876,2018-06-08,SR-15,SDR-01,Air Conditioning,Online Medium,Too new to rate,False,83,2018-08-04,56,2090.0,1,2090.0,1
+ceb123995e945aab9f7c259819f70a2e,9b6e0fb52eba76006d3d11ead82fad4d,2018-10-10,SR-18,SDR-16,Construction Tools House Garden,Online Medium,Too new to rate,False,-41,,,0.0,0,0.0,0
+db2956745b3a8e9f3785c99f34b5d25e,e84d3444422cda735543114cf5df6b95,2018-03-22,SR-08,SDR-04,Audio Video Electronics,Online Medium,High,True,161,2018-04-14,22,4631.0,26,8599.0,47
+c5f7e746b7e6d07def6c0dae9903279b,70e177868d7bc383ce3ea10b6f976ada,2018-03-01,SR-02,SDR-03,Pet,Industry,Mid,True,182,2018-04-15,45,319.0,1,1429.0,10
+bf28429c4b2c63d4a66f2a1ef89e7cfa,cdca41db5ada4bf3e8e608a495066165,2018-02-16,SR-02,SDR-12,Computers,Online Medium,Dormant,True,195,,,0.0,0,0.0,0
+684ffe8bd167b50565e8546d7a99ec63,479f751686a3b7f1783994dd56619558,2018-04-17,SR-06,SDR-04,Home Decor,Online Medium,Dormant,True,135,,,0.0,0,0.0,0
+0fca1de8751a104ca87890f19f363d4d,b43f5f80ddc7bcfebd6cd94e13554e4a,2018-03-16,SR-08,SDR-03,Bags Backpacks,Online Small,Dormant,True,167,,,0.0,0,0.0,0
+4bfc7a4a1cf8d4d2121c27422d9e50b5,860e39bc33e7c4ca4c26ec67979cc290,2018-03-08,SR-06,SDR-05,Home Decor,Online Big,High,True,175,2018-03-25,17,2772.2,12,8124.4,26
+98d634015211a1cd9b861e59b6d1b79b,03ba283fed2772f4e477eea4f0f236b8,2018-03-16,SR-07,SDR-01,Food Drink,Online Medium,Dormant,True,167,,,0.0,0,0.0,0
+6267b2cd3c8d9bfa2cc778c11d54e76c,9f11e692a2a53a8382be86ee9713763c,2018-03-15,SR-03,SDR-12,Jewelry,Industry,Dormant,True,168,,,0.0,0,0.0,0
+f093be9f8ecb3904adb95cbe76434e1c,f613b01d52b86da04ae810f173d5aaef,2018-10-25,SR-06,SDR-08,Music Instruments,Online Beginner,Too new to rate,False,-56,,,0.0,0,0.0,0
+6e1706430e9dda78c8d2d5dd1f36d545,a045219c760c6f765dfb3c5a6abf54c0,2018-04-30,SR-03,SDR-01,Food Supplement,Industry,Dormant,True,122,,,0.0,0,0.0,0
+bec568278124768c474ee90971ca94d1,ba7fb7aa93b1203a1f5e19b0857870e3,2018-06-05,SR-06,SDR-01,Home Decor,Online Beginner,Too new to rate,False,86,2018-06-17,12,219.9,2,219.9,2
+762fafdaa57a532ee0119731697579dd,d2108470e2824da1f619e91a0e4784d0,2018-02-28,SR-02,SDR-02,Toys,Online Beginner,Dormant,True,183,2018-06-08,99,0.0,0,206.7,5
+d263fa444c1504a75cbca5cc465f592a,d8da124409cad437d5d2c35b101e3b91,2018-03-29,SR-03,SDR-03,Gifts,Offline,Dormant,True,154,2018-07-24,116,0.0,0,399.0,1
+cb9942fc1981289d7e809573bc69c7db,37e3398f030e206491f4a61b69d39faa,2018-01-22,SR-03,SDR-27,Books,Online Small,Dormant,True,220,,,0.0,0,0.0,0
+2cadea330183af560c84a87409e5c0e0,b5d3329593899c7a29511c6110bdc575,2018-03-19,SR-10,SDR-06,Car Accessories,Online Medium,Dormant,True,164,,,0.0,0,0.0,0
+1f080fb8ad65b21e195b903bd366ae68,56e421575126bfe4c0592353bab5cfe6,2018-06-07,SR-15,SDR-08,Pet,Online Medium,Too new to rate,False,84,,,0.0,0,0.0,0
+95081451c156a9d11136ecfc5422a20f,50cd562760a5819b07a9da2239046ef0,2018-04-24,SR-03,SDR-02,Car Accessories,Online Medium,Dormant,True,128,,,0.0,0,0.0,0
+b30aab8e0bdb2b3876d33df69222cc5b,888a8ba5a910f3b25c9b95dedfdc04b2,2018-09-03,SR-18,SDR-10,Household Utilities,Offline,Too new to rate,False,-4,,,0.0,0,0.0,0
+bd57c88dfa162e7a0f5284a25935af65,1160b456c2b0d88893e20daf51f80f39,2018-06-15,SR-03,SDR-01,Home Decor,Industry,Too new to rate,False,76,,,0.0,0,0.0,0
+b03a9c9814f98280b6d91cb560eeda5b,da96552c519b38a0d1b5dabc42e6be00,2018-06-12,SR-03,SDR-14,Car Accessories,Industry,Too new to rate,False,79,,,0.0,0,0.0,0
+6514418ce691fad2663207c14a1fc1f4,3fc2d2c3597b3e7b87c17651f98f6c22,2018-08-28,SR-09,SDR-13,Food Drink,Industry,Too new to rate,False,2,,,0.0,0,0.0,0
+3f9be91358837bff69df67edfa3e42e8,70217dd96da535e0b862ae12245c8906,2018-03-01,SR-05,SDR-06,Pet,Online Medium,Mid,True,182,2018-03-30,28,569.7,7,569.7,7
+c1319b7d63c25ad7838d268fec93d0fa,e633a3d4fb3db2c7665c170c80db6717,2018-04-30,SR-08,SDR-03,Audio Video Electronics,Online Big,Dormant,True,122,,,0.0,0,0.0,0
+b6a59a960c14aab3c683a673d03ca2ab,29237848f862237c97d24f2cd71f89c9,2018-01-23,SR-01,SDR-03,Health Beauty,Offline,Dormant,True,219,,,0.0,0,0.0,0
+871708b5b0c28260241a7ddbcec894c3,a4caf71cf38708eaf17117f78fa61c9f,2018-04-19,SR-11,SDR-02,Toys,Online Medium,Dormant,True,133,,,0.0,0,0.0,0
+4867209cb29b56b92893d7bde3ce8012,3d98ceed3d2937a5e819cd5b239220a3,2018-01-29,SR-01,SDR-07,Health Beauty,Online Small,Dormant,True,213,2018-06-16,138,0.0,0,150.0,1
+e9179018f5d095c744e8a333264f99d1,e9356c402558dcf285db53208880d47e,2018-03-05,SR-11,SDR-06,Construction Tools House Garden,Industry,Dormant,True,178,,,0.0,0,0.0,0
+5e8fbfbb0b53e303caf57d7408627b73,5c490b208aeecdb2af2f4b6fb696a6fe,2018-03-23,SR-08,SDR-04,Home Decor,Online Small,Dormant,True,160,,,0.0,0,0.0,0
+946a07c34ff7e9eafa2d0ad6c45340ec,a397cbaf77babef6e8fbbe9b72c7bee7,2018-03-16,SR-02,SDR-01,Construction Tools House Garden,Online Medium,Dormant,True,167,,,0.0,0,0.0,0
+d4ffeb15b67e81ff9af2b4252d99fb7e,518f741fa426a51c73533c621e5c8107,2018-04-04,SR-08,SDR-02,Bags Backpacks,Online Medium,High,True,148,2018-04-26,21,1242.5,10,1400.4,11
+5e9f5bd34e0830569f05c9d4f56e04a8,7c01802bb3674e5af58547b0395bcb2d,2018-03-28,SR-07,SDR-06,Bags Backpacks,Online Medium,Dormant,True,155,2018-07-12,106,0.0,0,239.98,2
+b3a449163f5fe8657f2f0c83f41e7a5a,abcb67d98a01dcf18478fd47823a8dad,2018-05-21,SR-08,SDR-01,Toys,Online Medium,Dormant,True,101,,,0.0,0,0.0,0
+c03fd7fd50f9f421847d970502fe5d26,8f8161d3a6bdf6a3ba5b28fd35725356,2018-04-11,SR-01,SDR-08,Fashion Accessories,Online Beginner,Dormant,True,141,,,0.0,0,0.0,0
+d8bf0fc082fd4a77fc2e5679b6c00133,6e4e57e5aacf1a8feffa258c2c6ff947,2018-04-06,SR-02,SDR-09,Construction Tools House Garden,Online Medium,Dormant,True,146,2018-07-20,105,0.0,0,139.9,1
+8a432f4e5b471f8da497d7dc517666e2,384008daaa0f14b58912d8648101fdd0,2018-03-12,SR-10,SDR-06,Bed Bath Table,Online Big,High,True,171,2018-04-05,23,3243.0,40,7555.0,95
+108ca0788dee2b34051cd325dd9eafed,2b9eb12abdcf58e92fcf797a1eb2983d,2018-04-03,SR-06,SDR-01,Bed Bath Table,Online Medium,Dormant,True,149,,,0.0,0,0.0,0
+03a2a6dcbe45d639c4dc2a0d24769c40,586e57a7ef16035bd85e2dcf44248130,2018-02-09,SR-01,SDR-07,Construction Tools House Garden,Online Beginner,Mid,True,202,2018-03-13,31,575.77,4,1078.41,9
+6a38087bc8ad4f89ff453561005f6dea,99fc32e3c05e03597a692c4fd9a9d162,2018-05-11,SR-01,SDR-13,Computers,Online Big,High,True,111,2018-05-18,6,1356.73,12,1833.43,15
+d9a84e1403de8da0c3aa531d6d108ba6,e866f5b284008f65db1641dae437f9c2,2018-01-30,SR-01,SDR-01,Toys,Online Medium,Mid,True,212,2018-02-22,23,776.9,24,1425.2,54
+f12d3c2a14729ae461b920c11fe20fdc,e5c8f30b30415b1fc94d820ba9d4d08c,2018-02-02,SR-07,SDR-12,Home Decor,Online Big,Low,True,209,2018-05-03,90,19.5,1,364.45,9
+cdb142290473bb9442f55741e430682e,fa5e2d8f160a9160ba19cf589cdc017b,2018-04-11,SR-01,SDR-02,Home Decor,Online Medium,Dormant,True,141,,,0.0,0,0.0,0
+a8739afb32aaa45e01815ca76f76f54b,3efcf88e3453fc6d9ce464e51d3a81d4,2018-02-28,SR-05,SDR-06,Car Accessories,Online Big,Dormant,True,183,2018-06-07,99,0.0,0,298.83,13
+12e6ecc830aa50dcace131431d90f426,1360d3a80eca6292f33a04f7aebb5fee,2018-07-02,SR-09,SDR-16,Home Decor,Industry,Too new to rate,False,59,,,0.0,0,0.0,0
+a6a52627793bc24c517d364354c20f6f,9375fea0a120ddcc052f02b81cde38fe,2018-05-18,SR-06,SDR-11,Home Decor,Online Small,Dormant,True,104,,,0.0,0,0.0,0
+5bf397d04035b5f45cc41e82ec106803,3da19335c0dfd2c484d977ca16bfebd2,2018-03-13,SR-06,SDR-02,Household Utilities,Offline,High,True,170,2018-05-08,56,1270.0,2,1525.0,3
+bbe9a13ea83539951c8edfc200565bad,7318634fbf3172a58af7c638ddc76184,2018-04-26,SR-02,SDR-09,Home Decor,Online Big,Dormant,True,126,,,0.0,0,0.0,0
+e00c0a3af0718a2ecf6618c84cd1b1ff,963637be23e343ea96024053fdecd723,2018-11-01,SR-18,SDR-09,Fashion Accessories,Industry,Too new to rate,False,-63,,,0.0,0,0.0,0
+8bee95b757e33c86511de3f9311100b9,9b4e84017d08b6576f1282367901c964,2018-02-27,SR-03,SDR-12,Car Accessories,Online Medium,Dormant,True,184,,,0.0,0,0.0,0
+d1ef48b38baca7e831711c4a0aeb398f,4dcfeaf97d0aec9f35e384d9c3624b39,2018-02-15,SR-06,SDR-02,Construction Tools House Garden,Online Medium,Mid,True,196,2018-02-23,7,717.98,17,1469.12,29
+e5cbe890e679490127e9a390b46bbd20,a6807243689c76d0e34230e8e6ce5ca9,2018-04-25,SR-06,SDR-10,Food Supplement,Online Top,Mid,True,127,2018-06-11,47,329.99,1,908.99,2
+e6bb1e7ea5580c5b9f0970407b3f8c7b,0d7c4c62f923a1527f1e9e5bb30e5d60,2018-03-29,SR-09,SDR-02,Construction Tools House Garden,Online Medium,Dormant,True,154,,,0.0,0,0.0,0
+0b0c50f6ddac7e6e7ed9d513ec122c74,24b23168fdaa0d98e9119081cd4fdd3e,2018-06-06,SR-06,SDR-09,Household Utilities,Online Small,Too new to rate,False,85,,,0.0,0,0.0,0
+723cd880edaacdb998898b67c8f9da30,4e92cdeada5b8e753d95bc8c5c219f6d,2018-03-09,SR-04,SDR-02,Bed Bath Table,Online Medium,High,True,174,2018-03-27,17,1148.58,4,2136.53,11
+a2fbfee48b1a9b455b126c70e421ec91,c263e540e76c57607b5e1b613fbc8732,2018-04-25,SR-04,SDR-05,Gifts,Online Beginner,Dormant,True,127,,,0.0,0,0.0,0
+7020bbe82544a814b5665a2887119267,3c0e7686e6e39489f6a45f6c7ec0dddb,2018-05-25,SR-13,SDR-04,Health Beauty,Online Medium,Dormant,True,97,,,0.0,0,0.0,0
+36f98ad67cc981f50ce8aed093d5783c,18f5d73a3c6b68160f6aa7fd089423b3,2018-05-16,SR-09,SDR-10,Audio Video Electronics,Online Small,Low,True,106,2018-07-25,69,119.4,2,119.4,2
+8c6d188ef073e289887bc52bc37f3e61,010ed37e44e2fdc175b4c5c6c930805a,2018-09-14,SR-18,SDR-02,Audio Video Electronics,Online Medium,Too new to rate,False,-15,,,0.0,0,0.0,0
+99a6380f4dd5ed504cd8003d94d0be25,b83a52c035258ed43d787106b1765e35,2018-08-08,SR-09,SDR-13,Home Decor,Unknown,Too new to rate,False,22,,,0.0,0,0.0,0
+83c465a786b06574376909b35ef6752a,0d6080ffaadf8f8fd9648afb791c29c2,2018-04-23,SR-02,SDR-09,Handcrafted,Offline,Low,True,129,2018-06-25,63,187.6,2,281.4,3
+6c99c983ce3b6ba0ab813e6790e81691,973f72ab89f64e22470778a9bd1ea10f,2018-04-16,SR-02,SDR-02,Toys,Online Small,Mid,True,136,2018-05-31,45,401.78,6,546.75,9
+5e105f5c9f63f5f1fd75d6cb942e55b1,bb221b9bbbf25cc108cffe12fe10fbc2,2018-01-30,SR-03,SDR-02,Home Decor,Online Medium,Dormant,True,212,2018-05-20,109,0.0,0,1471.9,8
+bdae679a9b282249bc23b9b69dae9a99,fff8db9478d2fd72df65a67ee6b62f67,2018-01-24,SR-03,SDR-01,Construction Tools House Garden,Online Medium,Low,True,218,2018-02-14,20,59.99,1,663.15,6
+3387acafd8bea46d73fc50cc9f7e2a9a,d2ac71782272659e7171150d20d59158,2018-05-15,SR-06,SDR-11,Computers,Online Big,Dormant,True,107,,,0.0,0,0.0,0
+52a50b42accf164f9f019941e5759d9b,085df4d5a370218b679cfab2121cd194,2018-05-04,SR-13,SDR-14,Food Drink,Online Small,Low,True,118,2018-08-02,90,39.99,1,139.96,4
+45f04cd6eccb0a2ab2ed62d4939ca2d2,b68eec99f3b66e98022e60843901fe3e,2018-03-16,SR-04,SDR-01,Household Utilities,Online Top,Dormant,True,167,,,0.0,0,0.0,0
+da7039f29f90ce5b4846ffc0fcc93beb,cbcb32994827a5c4ef1b8a630a4fa66e,2018-02-27,SR-01,SDR-03,Audio Video Electronics,Online Medium,Mid,True,184,2018-04-20,51,547.8,10,1259.1,17
+59055625da956ae84296c08491141984,3ce39e5e8a82aa26e73fb52221089d5e,2018-04-30,SR-07,SDR-01,Construction Tools House Garden,Online Medium,Dormant,True,122,,,0.0,0,0.0,0
+47ff0b75e3609b6b80fbd1450384a623,614a4db226bdaf4ffdbf60e37eda9213,2018-05-04,SR-04,SDR-10,Home Decor,Industry,Dormant,True,118,,,0.0,0,0.0,0
+f22a247b79dd22ecd91dc8e3b2a1b07c,3de2f5d6b216073b662a9e202fb4b556,2018-04-18,SR-01,SDR-05,Health Beauty,Online Medium,Low,True,134,2018-05-02,14,208.98,3,439.94,8
+87193a47e93a5c1912254392431f524d,b53cbe6da81db747a73e52a5a48d2703,2018-02-15,SR-10,SDR-03,Health Beauty,Online Small,Dormant,True,196,,,0.0,0,0.0,0
+b12cce16926aca79e4dc5483947792cc,a02248212328cdea5940d1c050f6c6e1,2018-04-27,SR-01,SDR-09,Car Accessories,Online Medium,Dormant,True,125,,,0.0,0,0.0,0
+98932494b926a74eda339b76ce0b4bc0,de615d957b9c5f4b8fd48893f7267a15,2018-05-25,SR-04,SDR-08,Sports Leisure,Online Big,Dormant,True,97,,,0.0,0,0.0,0
+9966324e28b7fa38165d2d3d12d53b7f,50523d9bd9d5d9a44bbc2f778954c5ae,2018-09-24,SR-08,SDR-15,Phone Mobile,Online Big,Too new to rate,False,-25,,,0.0,0,0.0,0
+7cae39bbb9e55772693688c5afd957e6,08a7223e876a045d511074e8c9c8e937,2018-03-07,SR-09,SDR-05,Bags Backpacks,Online Medium,Dormant,True,176,,,0.0,0,0.0,0
+bb7ad8a45c027be8ab075b8e465f8ca0,47a752e75a196b3b4edd825252ccf97f,2018-05-21,SR-13,SDR-02,Household Utilities,Industry,Low,True,101,2018-07-22,62,19.98,2,19.98,2
+3b945b144f631e998d7e484cc48b3783,f1a425f699458e09372b5da49c06fd33,2018-08-20,SR-12,SDR-03,Computers,Online Small,Too new to rate,False,10,,,0.0,0,0.0,0
+1cbd32d00d01bb8087a5eb088612fd9c,450b9ff6579ee8138f673984554e8a93,2018-05-02,SR-02,SDR-01,Health Beauty,Online Big,Mid,True,120,2018-05-10,8,792.24,7,1045.47,11
+28d365edb9c888771df5915b575f8f34,e3c586bec59ecb0430e34fb6bc37fb8d,2018-05-24,SR-04,SDR-11,Home Decor,Online Beginner,Dormant,True,98,,,0.0,0,0.0,0
+67edf85a314145ec81e546794dbc31cc,c2174952a0255de7fb31b91a037f1e16,2018-01-18,SR-02,SDR-07,Construction Tools House Garden,Online Big,Dormant,True,224,,,0.0,0,0.0,0
+4f6bf26bd1ecc9aa855e9cce6869b566,6c5532cd89a43796f19e4ac21f3b8c72,2018-05-11,SR-05,SDR-01,Audio Video Electronics,Online Medium,Dormant,True,111,,,0.0,0,0.0,0
+ffc470761de7d0232558ba5e786e57b7,115f08592f4c2bb29013efbbc46608fc,2018-02-14,SR-01,SDR-01,Construction Tools House Garden,Online Big,Mid,True,197,2018-02-20,6,868.03,13,1649.01,28
+07de60b03d150fb3ea09eab5da5e4c8b,ff89e8ee1db049c810a2da86c84c6bd5,2018-01-24,SR-02,SDR-07,Bed Bath Table,Industry,Low,True,218,2018-01-31,7,179.8,2,719.1,9
+86ff3eaef0267069cc891a2ed9d10a17,2b9b8e32584fe9897d8aedde5bc04ed7,2018-03-29,SR-11,SDR-02,Sports Leisure,Online Medium,Mid,True,154,2018-04-17,18,364.76,6,409.75,7
+299c89a525fee36c567f4fe72f038100,bb10ba1898d78d59bb76db2493ca511c,2018-02-28,SR-05,SDR-02,Audio Video Electronics,Online Big,Dormant,True,183,2018-07-01,123,0.0,0,658.0,2
+fc7adf89a5d4fb88c007094fdae351c4,d94101ad400cbaf86b951c78f8172039,2018-02-27,SR-02,SDR-02,Handcrafted,Online Big,Dormant,True,184,,,0.0,0,0.0,0
+f66425655311542de5db64f27d0d5651,f5f0711534e0b5d69c8e4206dd17cd88,2018-03-19,SR-01,SDR-01,Car Accessories,Online Medium,Dormant,True,164,,,0.0,0,0.0,0
+3ea08c48e851106d2f584349daba335f,04f8b803895d585e29bf21162e49cc84,2018-04-19,SR-01,SDR-02,Baby,Online Medium,Low,True,133,2018-06-13,55,170.0,1,170.0,1
+bea51724befa11664f1d44a92ba8f4c3,57a80e778f3d755b4f2166e6a60826fd,2018-04-18,SR-02,SDR-07,Jewelry,Online Beginner,Dormant,True,134,,,0.0,0,0.0,0
+528f22dfa20a3de9375b2b38e49cc617,5c3fd6f239bbbd47b94fb424c8827b2e,2018-05-04,SR-08,SDR-02,Home Decor,Online Beginner,Dormant,True,118,,,0.0,0,0.0,0
+2d34636518ba88f5349b732fcf8ba2e4,099c0eddd44f937ac2facf3a72263b7f,2018-02-19,SR-03,SDR-07,Computers,Industry,Low,True,192,2018-04-30,70,150.0,1,150.0,1
+e6cf587c2552879f7471e7e8c993ea1c,644b522e92999426ab230d94a4bb4512,2018-05-07,SR-04,SDR-01,Car Accessories,Online Medium,Dormant,True,115,,,0.0,0,0.0,0
+503ad3c3811010c6ba4577f411724b13,d2e8ac40dc18011d5ecd890846f36ec1,2018-04-27,SR-01,SDR-04,Food Drink,Offline,Dormant,True,125,,,0.0,0,0.0,0
+e8dba4d70f7f2b20e775d09cae01142d,ee7230dec6c5cf2229f0a706a265ca49,2018-05-14,SR-13,SDR-11,Bags Backpacks,Online Big,Mid,True,108,2018-05-29,15,618.94,6,855.91,9
+bbe87dce25ba8b38bb61cc7210a3f10b,05b99715f32c973f929cd22735389966,2018-03-22,SR-04,SDR-06,Construction Tools House Garden,Online Big,Low,True,161,2018-05-11,49,68.0,1,287.0,2
+9e3f08af3b6caa76962b05087eed5425,f9cb3124b5a22b133f21273ef2cb0695,2018-04-16,SR-07,SDR-09,Construction Tools House Garden,Online Medium,Dormant,True,136,,,0.0,0,0.0,0
+94165aea8a35c3c21499cbcae239b16c,2a0433fde38b262e5db7db757057c7c0,2018-03-16,SR-01,SDR-03,Car Accessories,Online Medium,Low,True,167,2018-06-07,83,180.0,1,180.0,1
+43ac443db8d4fbfb1454aa1364404264,a244f80bac3293a03b71b032e0e09ce5,2018-04-06,SR-03,SDR-04,Car Accessories,Online Medium,Dormant,True,146,,,0.0,0,0.0,0
+54212aa507a8696b0766046bd3aecdc3,dca7085d5af68e91d19ed7cb75e1dd86,2018-03-15,SR-03,SDR-01,Jewelry,Industry,Dormant,True,168,,,0.0,0,0.0,0
+267116eae2e631a965ef86be260f9278,3efcdd8c4998017c9578b28a059f72e4,2018-03-07,SR-05,SDR-03,Fashion Accessories,Online Small,Dormant,True,176,,,0.0,0,0.0,0
+3d2531eccfbde1d7c8db7a3a12fb267a,53be01f4f05aebe9d0c69268ac1999ce,2018-03-09,SR-06,SDR-06,Music Instruments,Online Medium,Mid,True,174,2018-04-24,45,499.95,5,1999.54,10
+770145ac7913d8d3ace8aa83a1304938,501f06dacc74edd54022151f71c8960b,2018-03-26,SR-01,SDR-04,Bed Bath Table,Online Medium,Dormant,True,157,,,0.0,0,0.0,0
+cf8ca2db83470a73b7cebdd86ea96fb9,c07c69d716213f5eb297e2721115daca,2018-03-21,SR-09,SDR-03,Phone Mobile,Industry,Dormant,True,162,,,0.0,0,0.0,0
+b6584a94139a5dd427c5b2d918116197,9c6dc3ff593093879a0eaf172f13589a,2018-03-12,SR-02,SDR-01,Bags Backpacks,Online Small,Dormant,True,171,,,0.0,0,0.0,0
+89d394e1e062b0c231c559196aa7e18c,7375737cbc45eaf7c478be2858e294ca,2018-05-02,SR-08,SDR-11,Computers,Offline,Dormant,True,120,,,0.0,0,0.0,0
+2f7c0e24a8a8fa5c807b59f66c2e9637,e3ad7bdd4df4a7d9653820d9d67d4e49,2018-07-09,SR-17,SDR-01,Sports Leisure,Online Medium,Too new to rate,False,52,,,0.0,0,0.0,0
+81cce42d33ddf3d4f89f1d476b5e35e7,ed68030ad096167305ee933b382d92f4,2018-05-30,SR-05,SDR-14,Health Beauty,Industry,Dormant,True,92,,,0.0,0,0.0,0
+68c701b433babf6e12018f1a674d3228,d238f0c1fbf6fccb32a3f8efcf03e3b8,2018-05-09,SR-06,SDR-10,Home Decor,Offline,Dormant,True,113,,,0.0,0,0.0,0
+184725737946a1a938bbbd1a9e978103,35dae000552fd88cce58a6571998738c,2018-04-20,SR-14,SDR-08,Fashion Accessories,Online Big,Dormant,True,132,2018-08-12,114,0.0,0,359.70000000000005,3
+528e4514f9339c1c3dd7535fd1a2d8cb,012fa44d6752ee07c167165cb8c6f11c,2018-03-08,SR-01,SDR-06,Home Decor,Online Small,Dormant,True,175,,,0.0,0,0.0,0
+2ba91c7ad80ff88b23b7db823b43c233,d73084414361442cb1fd4d659b395c38,2018-01-18,SR-05,SDR-02,Pet,Unknown,Mid,True,224,2018-04-04,76,316.0,2,740.4,6
+bf0d50a6410d487dc97d2baac0a8c0be,fb24fdefb6d2dd80651f6c1a87bc0d7f,2018-04-09,SR-06,SDR-03,Home Decor,Online Medium,Dormant,True,143,,,0.0,0,0.0,0
+18d5b01a5ca858cf540df954e063978d,ab712090eb9a27881b63080c859147de,2018-02-02,SR-09,SDR-02,Audio Video Electronics,Unknown,Dormant,True,209,,,0.0,0,0.0,0
+ce77b964b9986a57b37b928be67d9959,3d25d97d74b25fda24861545538d0475,2018-02-23,SR-11,SDR-02,Food Supplement,Online Medium,Dormant,True,188,,,0.0,0,0.0,0
+1b69e7630792e60471efca457d5b57af,f220cfabf79009211ae4493c75c742a9,2018-08-15,SR-03,SDR-08,Handcrafted,Online Medium,Too new to rate,False,15,,,0.0,0,0.0,0
+9da15f4a4ea758d9eeb49000dbe57e22,16b2e31fefe580e6aab327e53949bc14,2018-03-09,SR-05,SDR-05,Home Decor,Online Medium,Dormant,True,174,2018-07-31,144,0.0,0,196.9,1
+5a4473aa20aec979dea3eee0822165aa,67577e94367b2efc073a5c9085a0e31d,2018-10-10,SR-12,SDR-16,Fashion Accessories,Offline,Too new to rate,False,-41,,,0.0,0,0.0,0
+573becd44db78cee00182ec4a5594806,4b28b220ac44eb9727640e0b78cc622c,2018-04-20,SR-03,SDR-11,Household Utilities,Online Big,Dormant,True,132,,,0.0,0,0.0,0
+0a85ebe4e328db81ac9109781205e2f7,04ecc73f538bcc74df709fe9281e08b8,2018-03-15,SR-01,SDR-03,Home Decor,Online Medium,Low,True,168,2018-05-11,56,60.0,1,667.9,12
+7f5e4d5efad7e44b91115dd1decb65f3,7fd23d812013ce3b530b821d855bccbf,2018-04-09,SR-01,SDR-02,Audio Video Electronics,Online Medium,Low,True,143,2018-05-07,27,59.9,1,179.9,3
+b18791c7580856ccf7c72d22acd59873,9e7dc95c541eb2d8bf26affe1089821f,2018-06-19,SR-13,SDR-11,Fashion Accessories,Offline,Too new to rate,False,72,,,0.0,0,0.0,0
+48fa294ea8e32148c8dba7a692b72bfc,fca7ac68a9bcfe7ec3a017257471f198,2018-04-12,SR-03,SDR-06,Sports Leisure,Industry,Dormant,True,140,,,0.0,0,0.0,0
+1b4b28463457a256e9a784ebe2a8f630,e4ccb212806eb5e35794b3ebbdf1f6b6,2018-04-23,SR-01,SDR-05,Car Accessories,Online Medium,Dormant,True,129,2018-08-07,105,0.0,0,699.42,1
+42fa4ee7240e9b8eb4576358ec142ba7,c7f1da0a5723f5afd7996648fa9c20d5,2018-01-29,SR-02,SDR-07,Household Utilities,Online Medium,High,True,213,2018-02-04,5,2366.9,13,3845.7,22
+89a51f50b8095ea78d5768f34c13a76f,7c3e1a45e4127c0eb25d7a8b7250da5b,2018-04-10,SR-11,SDR-02,Health Beauty,Online Small,Mid,True,142,2018-04-24,13,625.26,9,677.16,10
+f9ec7093df3a7b346b7bcf7864069ca3,8e12ae4ee6dc484ecf2277a19b845658,2018-05-11,SR-05,SDR-01,Small Appliances,Online Medium,Mid,True,111,2018-07-05,54,268.9,5,519.2,9
+7238a95bb63ef7e498389fb863b834a1,e75d0b169ffeb90d4b805790ce68a239,2018-03-26,SR-04,SDR-06,Construction Tools House Garden,Online Big,High,True,157,2018-04-27,32,1317.0,4,2265.7,15
+294e164108bc80d8fbf5ee39c448461c,7ccf00b6949c12d2df1963c60fad4f25,2018-04-03,SR-01,SDR-04,Car Accessories,Offline,Dormant,True,149,,,0.0,0,0.0,0
+850913d59ce317156b00f3705f1c3edb,08fdf1038af7dd3070bdcd18922e23b2,2018-02-08,SR-02,SDR-01,Phone Mobile,Online Medium,High,True,203,2018-03-07,26,2325.0,27,2648.0,31
+e19d488f67425e5a884abb42dfa0c458,fe7fdf179234f77c4d0ab2ea82a82c52,2018-08-30,SR-04,SDR-10,Car Accessories,Online Small,Too new to rate,False,0,,,0.0,0,0.0,0
+e1c76f339ebd5460999f25a2aa8c92c5,b2fb7865dfca2461177cbad7ec520b0e,2018-02-08,SR-10,SDR-03,Small Appliances,Online Medium,Dormant,True,203,2018-05-12,93,0.0,0,899.9,1
+72c38a04bd6a1c3dbc5298425a0db86d,5ebfa70416c6e41452ddde4ce2b536ac,2018-03-06,SR-10,SDR-02,Audio Video Electronics,Online Beginner,Low,True,177,2018-05-13,68,214.6,1,647.3,4
+6de5884cc604dc6798577fbf91e86836,9064926a39ede3627d76ffcc643bd773,2018-03-27,SR-11,SDR-02,Jewelry,Online Medium,Dormant,True,156,,,0.0,0,0.0,0
+ce4f1d45100bd92470c482527f73f72d,44f24b3c093ffe8bb756db22f86a9a2f,2018-03-29,SR-01,SDR-02,Phone Mobile,Industry,Dormant,True,154,,,0.0,0,0.0,0
+7d2d952e020034f05b4b7a7222563d89,b05d4080611fca7960d66263f2b29fa5,2018-02-22,SR-03,SDR-07,Food Drink,Industry,Dormant,True,189,,,0.0,0,0.0,0
+e157c96a8e7711636119c6af8e7cf85f,f593b9ead8801922f74f0a5329e31486,2018-02-26,SR-10,SDR-02,Sports Leisure,Online Medium,Dormant,True,185,,,0.0,0,0.0,0
+57df9869a600bd6b7c405f2a862eccfb,c2dd0b60035ad00b08f81244a20b4860,2018-01-16,SR-01,SDR-03,Household Utilities,Online Medium,Low,True,226,2018-04-12,86,25.0,1,125.0,5
+fdde1d384dea864917f6b8f2d330986e,5ca05341418f09367540f05484d0b650,2018-01-23,SR-01,SDR-07,Party,Offline,Dormant,True,219,,,0.0,0,0.0,0
+2fc89ae84d3c48eda4b268408f6ad6d7,92732d8798add606646430bbd6748bfd,2018-07-10,SR-13,SDR-04,Watches,Online Medium,Too new to rate,False,51,,,0.0,0,0.0,0
+bfee0cb1dc3d4e4a2d625daeafaa3d3e,8aa25d565a8891e68d123138a137622b,2018-04-12,SR-07,SDR-06,Pet,Offline,Dormant,True,140,,,0.0,0,0.0,0
+4e480be820e37de1444325ff358c9296,b47ea67781941189af94d2e217161684,2018-05-30,SR-07,SDR-08,Car Accessories,Online Big,Mid,True,92,2018-07-11,42,430.3,1,430.3,1
+ce4755084bc097113867e6454f8f5e52,f5386ed31571beed0361427ff58a9778,2018-05-08,SR-02,SDR-08,Health Beauty,Industry,Low,True,114,2018-06-12,34,18.9,1,18.9,1
+500b5e25308adf85bbc0bbc52c3dc05b,000dd3543ac84d906eae52e7c779bb2a,2018-04-24,SR-14,SDR-05,Home Decor,Industry,Dormant,True,128,,,0.0,0,0.0,0
+ca7c6bd577e559472af1c699de9e764e,d1d99ef14bb813e29718b9b4df53de52,2018-03-15,SR-09,SDR-05,Health Beauty,Online Medium,Low,True,168,2018-03-22,6,148.0,6,148.0,6
+2866098c2a38fb723ee05f5b65635df0,16a50d670cfa9afa1ebd0022240fb0f9,2018-02-09,SR-09,SDR-03,Fashion Accessories,Online Beginner,Dormant,True,202,,,0.0,0,0.0,0
+767f9c7cc8d4c288b891893b61f3a2ca,cc1d6397370f680339bb84ca6ad55267,2018-03-06,SR-03,SDR-03,Food Supplement,Offline,Dormant,True,177,,,0.0,0,0.0,0
+19d7a4faa5de92caef9ad5128e6b1467,91bf42fe769d7f395d8f11b747000def,2018-03-14,SR-05,SDR-06,Home Decor,Online Medium,Dormant,True,169,,,0.0,0,0.0,0
+3cbdc3237aa8afe44324bda4a1ccf676,c5b432382d5978b94676426a32725dff,2018-10-03,SR-13,SDR-20,Car Accessories,Offline,Too new to rate,False,-34,,,0.0,0,0.0,0
+d687681225767af6d214d1b3ae13f66a,c56202b66d431a16fbc0260c3d2bd1f6,2018-06-11,SR-06,SDR-01,Food Supplement,Offline,Too new to rate,False,80,,,0.0,0,0.0,0
+13511db12ac61e2f89c53b72a944a60b,fa49eb69043e202e2370b17f86bb10a8,2018-02-22,SR-01,SDR-01,Car Accessories,Online Big,Mid,True,189,2018-04-23,59,273.0,2,798.0,6
+d3dcf0604eabf0224fbd5948b5e02f69,31aa9651503a33c7f28f2a6e4d46b6e0,2018-02-02,SR-01,SDR-07,Music Instruments,Online Medium,High,True,209,2018-02-15,12,2062.5,7,2902.3,9
+7ade73f1b9b4e965f9009a4c3a7e2c15,c9b03be66eee564123ecf4b66c25986a,2018-03-22,SR-10,SDR-03,Household Utilities,Online Medium,High,True,161,2018-04-13,22,1521.5,22,1880.3,27
+87d3c3aeb3ead335511b3ce315eb341e,2b6a1d360326583e2b95118913845eb5,2018-05-14,SR-13,SDR-13,Toys,Offline,Mid,True,108,2018-06-13,30,734.36,14,749.3499999999999,15
+9cec48faacf156410e6c576bcefdade5,3b3f06f94891410cd5cec559abe7cff8,2018-04-12,SR-14,SDR-05,Construction Tools House Garden,Online Medium,Dormant,True,140,,,0.0,0,0.0,0
+ae45df84722b1d15c5f32b23a095746c,dd61b41d5b91a9a09e504f025a87553b,2018-01-30,SR-01,SDR-07,Health Beauty,Online Small,Low,True,212,2018-02-22,23,28.0,1,901.83,9
+cad9969167c09b48ae6f1d123f7fa68d,8b0a6e823972477463ff90b9e804a70c,2018-02-07,SR-01,SDR-12,Home Decor,Online Small,Dormant,True,204,2018-07-24,166,0.0,0,24.0,1
+8f014a85666ef7e6a98b99a7e136bacc,44d37f9019983d92ead37f855133415b,2018-01-19,SR-02,SDR-07,Bags Backpacks,Online Small,Dormant,True,223,,,0.0,0,0.0,0
+85044848b1b767db2a4a58526adef4b4,c242ee43f6d34d89ee71b02fbc5e88a7,2018-02-05,SR-10,SDR-01,Phone Mobile,Offline,Low,True,206,2018-04-07,60,104.9,1,240.6,4
+9c1c0c36cd23c20897e473901a8fb149,7290c4082936311a3295b7c9ca7bda8f,2018-03-19,SR-07,SDR-06,Food Drink,Online Medium,Low,True,164,2018-05-18,59,135.0,2,544.97,6
+ce20a2ec1514c25e16f2b5b39bc818f0,0ace14f7dd3d8e29870664c6fa021440,2018-02-05,SR-11,SDR-03,Pet,Online Medium,Dormant,True,206,2018-06-01,115,0.0,0,287.0,4
+2157c762d011d8bdf2097f45d80df0ef,1d015de3059eb8754a365b5bbc735818,2018-07-18,SR-15,SDR-10,Health Beauty,Online Big,Too new to rate,False,43,,,0.0,0,0.0,0
+cad10cc982ab6a391570c211b995c17c,f2258c61a8b46c0620005f5949fb11b8,2018-03-14,SR-03,SDR-02,Pet,Online Medium,Low,True,169,2018-04-22,38,47.4,1,47.4,1
+fe1f84058e11c26fe9582167f47c343c,f4854d16f1c74c2e64a5b01933a04ada,2018-05-14,SR-03,SDR-11,Bags Backpacks,Online Medium,Dormant,True,108,,,0.0,0,0.0,0
+b89f350d98e85cdac1137510bd7b566e,52427b6097c05044266c10cf110bb16c,2018-04-30,SR-15,SDR-11,Baby,Online Beginner,Dormant,True,122,,,0.0,0,0.0,0
+f085a186e0ab15cb03a8bf46e07a8397,da740a2d739707c310f3762453b41359,2018-01-24,SR-01,SDR-07,Computers,Online Big,Dormant,True,218,,,0.0,0,0.0,0
+72bb43f9683adea77d240b7985e2dfa2,cd39b2fcf60d4580dbe25b82be3fd1ab,2018-03-27,SR-05,SDR-01,Pet,Online Medium,Dormant,True,156,,,0.0,0,0.0,0
+e77e2e91d8ba596f5bce16b906255fe0,5b6359f4589fe6e5a4856110f0480240,2018-05-22,SR-04,SDR-10,Books,Online Beginner,Dormant,True,100,,,0.0,0,0.0,0
+7d7d2b7a51328016102d4528c411d630,3532ba8963b76ecaa46dc6d6f055a31a,2018-03-14,SR-01,SDR-03,Home Decor,Offline,Mid,True,169,2018-04-07,24,364.8,3,918.8,7
+651530bf5c607240ccdd89a30c9c9712,6451343e4f4041fb19ddf7b9dc58538b,2018-06-27,SR-04,SDR-08,Bags Backpacks,Industry,Too new to rate,False,64,2018-08-09,43,199.9,1,199.9,1
+d8887be1427e48581e65fed5faf03bce,5ee85f64aafcce6b24e3e1171a475ea6,2018-08-21,SR-02,SDR-21,Computers,Online Medium,Too new to rate,False,9,,,0.0,0,0.0,0
+5670f4db5b62c43d542e1b2d56b0cf7c,2fdef625a264874c1a4081ca24dd479d,2018-03-26,SR-01,SDR-04,Health Beauty,Online Big,High,True,157,2018-04-23,27,3011.44,15,6630.09,22
+98151b0a22aa6e9ac06a7bb854fa6959,b8a54e345fa5fa48d9f72b7cd514240d,2018-04-30,SR-04,SDR-01,Home Decor,Industry,Dormant,True,122,,,0.0,0,0.0,0
+929f342384a6607afe143d789ade1316,a78562b316f0578286ddea6e6eaf2c63,2018-04-11,SR-01,SDR-05,Construction Tools House Garden,Online Small,Low,True,141,2018-06-20,70,175.4,3,209.4,4
+4c18691b6037662be2df78a765d98ab5,c0760e4171db0cd649bda18fcd314e33,2018-01-22,SR-07,SDR-12,Household Utilities,Online Small,Mid,True,220,2018-02-25,34,750.1,16,3195.52,63
+aa2640d851ec322526f1295bbeb20092,9ef248df74556f4768271660f5ef5f7b,2018-02-07,SR-03,SDR-01,Home Decor,Online Medium,Low,True,204,2018-05-06,88,159.98,1,159.98,1
+19d62d484cba71963c93f0f00ab42013,4532f03593699ffdfd5fc1b58540190e,2018-03-14,SR-07,SDR-02,Home Decor,Online Top,Low,True,169,2018-04-26,42,139.9,1,139.9,1
+f2c87addc7e39e1c73457c4ec85ed728,dada30935bcfc75c69e651430ea8815f,2018-09-27,SR-17,SDR-21,Bed Bath Table,Online Medium,Too new to rate,False,-28,,,0.0,0,0.0,0
+5b0cc932433fa5184b5b94bfe6bcc256,e9631bea70bc3ae4018bff0eac2c0986,2018-05-17,SR-13,SDR-08,Home Decor,Online Medium,High,True,105,2018-06-20,34,1437.8,12,1437.8,12
+252b493131fc46ee4a19fbfcbd565676,1dbafa1bd602541ba5249cf8cc388acf,2018-06-04,SR-01,SDR-14,Computers,Online Medium,Too new to rate,False,87,,,0.0,0,0.0,0
+0502e5d79bd91b34b68cef9b3b45230c,d92949512f85bf2db92ad19b662922f6,2018-05-18,SR-12,SDR-04,Health Beauty,Online Medium,Dormant,True,104,,,0.0,0,0.0,0
+cd2169d9f31ff6fbb9ca3373b0c9e354,dcee66ccb49a492ae42c446c0cc01b3a,2018-04-23,SR-04,SDR-02,Audio Video Electronics,Online Medium,Mid,True,129,2018-06-15,52,569.0,1,569.0,1
+9aa388272ee334b6ae07bc73706e254a,4a357e43fba47afd6d96c6f6524ade53,2018-02-19,SR-02,SDR-02,Bed Bath Table,Online Medium,Low,True,192,2018-03-30,39,192.0,2,678.0,6
+dc00a47754c9e2eda1f84b0bff6ee95e,fceb58eea3ffda92cf9ab32fd9e5fe0d,2018-04-23,SR-06,SDR-05,Stationery,Offline,Dormant,True,129,,,0.0,0,0.0,0
+1fe5540d7c1c37a595fefbacd5570d9e,63d196328512c582293ce6c845521bb6,2018-07-20,SR-16,SDR-14,Computers,Online Medium,Too new to rate,False,41,2018-08-02,12,4537.6,20,4537.6,20
+dd3c4f2160ceb84483c6ef84ddc541e0,cd60cded04fede4abccff6e0dea36f6e,2018-07-20,SR-01,SDR-05,Handcrafted,Offline,Too new to rate,False,41,,,0.0,0,0.0,0
+bce6a5ecf98e99fd2a8868b15c51f04b,6fd8a9e989f62bd98e7d20c2f81b1519,2018-04-13,SR-02,SDR-02,Watches,Online Medium,High,True,139,2018-06-02,50,2021.9,3,3464.9,14
+5f4ffce0fafd72596bcb09d1467981c2,e03c43e6cfff88b9e06badf1de66b950,2018-07-09,SR-12,SDR-14,Health Beauty,Online Medium,Too new to rate,False,52,,,0.0,0,0.0,0
+902c99f1ac505c0d18778b61bcd636f7,33d81348225fe436802063fc73e6f2c5,2018-07-13,SR-04,SDR-05,Gifts,Online Medium,Too new to rate,False,48,2018-07-18,5,157.96,4,157.96,4
+2e7ea2aafec5835e781b21d6d1faf1f1,ac2adbbec7f0d2fffad8e21d5e8a58e1,2018-05-21,SR-05,SDR-02,Health Beauty,Online Medium,Mid,True,101,2018-07-05,45,463.4,6,528.4,7
+b3809b8d4394588a47c8470ea331e135,8dcedd6884e553e55dfb6298a6f6cd94,2018-04-10,SR-04,SDR-08,Audio Video Electronics,Online Medium,Low,True,142,2018-07-06,87,89.0,1,89.0,1
+674207551483fec113276b67b0d871ff,ba0773260354774c193b04f6af910192,2018-03-29,SR-03,SDR-01,Household Utilities,Online Medium,Dormant,True,154,2018-07-05,97,0.0,0,119.9,1
+63c6951772f3f4fc4e40ffd24207fd19,f5772c97a8e2bcf909674d8701480d55,2018-03-09,SR-11,SDR-01,Phone Mobile,Online Big,Dormant,True,174,,,0.0,0,0.0,0
+2ec7ffe99ecc5afc2e48920c9d1fbff6,4926b735eb624e5de200880635cc272a,2018-01-12,SR-01,SDR-03,Air Conditioning,Online Big,Dormant,True,230,,,0.0,0,0.0,0
+455befea1bb853c75ccbca94cff26e5c,28f36aa85fbadc0663c2df15a5af35db,2018-04-20,SR-08,SDR-10,Phone Mobile,Offline,Low,True,132,2018-06-07,47,19.99,1,19.99,1
+9fbe791853dbd2e3894d85162a8ff934,0383bd4aa37e8dd109be3864bc703eda,2018-10-02,SR-17,SDR-16,Car Accessories,Online Medium,Too new to rate,False,-33,,,0.0,0,0.0,0
+dace965ca58120f92f8d742a9fa1864b,80f3f5f7b631b0e974a4a4627672e73a,2018-01-30,SR-02,SDR-07,Health Beauty,Online Beginner,High,True,212,2018-03-25,54,1104.0,6,1442.0,8
+ea4e9ce63a2134743b4a92777437fcdd,20c1fd3638caa5d1dce50b6c0b7fc409,2018-03-20,SR-11,SDR-06,Audio Video Electronics,Online Medium,Low,True,163,2018-04-15,26,216.8,2,316.6,3
+19d2a3535e887b30be7081676fb1a499,5177d7712d018e49b0015adfdc2bb393,2018-04-13,SR-05,SDR-05,Stationery,Offline,Dormant,True,139,,,0.0,0,0.0,0
+a0ed0c00bfd64109d4ea03c97cc12486,3f972cdb5e257034c5ad72bd3b0ed184,2018-10-08,SR-12,SDR-14,Home Decor,Online Medium,Too new to rate,False,-39,,,0.0,0,0.0,0
+8116eb23b96c15ec02dd90632371494c,b440cc1f36911a5256b3dc30a1d599ba,2018-01-29,SR-09,SDR-07,Bags Backpacks,Online Beginner,Dormant,True,213,,,0.0,0,0.0,0
+39cd336c2436c88d88096f7ef9305026,5b7fc89c42ee0f99a9db33e8baed5c52,2018-03-27,SR-04,SDR-06,Home Decor,Online Medium,Dormant,True,156,,,0.0,0,0.0,0
+48e954b2da4f6a750c844173b347ed40,d3acf9ea06733ab725beeec8333da403,2018-02-15,SR-02,SDR-01,Food Drink,Online Small,Mid,True,196,2018-04-09,53,397.8,2,397.8,2
+694892adec9a8e54155c2a2e99b6bd0c,bfa4c8f989b5998d069da0a75550a7ce,2018-04-03,SR-08,SDR-04,Car Accessories,Offline,Dormant,True,149,,,0.0,0,0.0,0
+a0b6a15b3b776d289bb0eca2d9115eaa,0dabd1a1be08da96cd6fa993b9afb0a8,2018-10-29,SR-08,SDR-15,Toys,Online Medium,Too new to rate,False,-60,,,0.0,0,0.0,0
+f177c11663deb4c3c07af399b26f5110,9ab8da6ebb84a25f23233a3a2e8cfc11,2018-05-15,SR-09,SDR-02,Car Accessories,Online Medium,Dormant,True,107,,,0.0,0,0.0,0
+abc39d62971a3ef6d4b285f65513006f,80a19b2bee623d67010812c64f360300,2018-10-24,SR-12,SDR-08,Books,Online Medium,Too new to rate,False,-55,,,0.0,0,0.0,0
+28c7d8743fbc8679f484868cc0fcaefb,820f7970418d010d52a1c1db2d3c1d65,2018-03-23,SR-01,SDR-04,Health Beauty,Offline,Low,True,160,2018-05-05,42,148.5,2,201.5,3
+b15dd2f0fabf60d00bb3bc95834fb45d,c22f68de5bdce96fee03e21ca08d898d,2018-09-06,SR-12,SDR-21,Construction Tools House Garden,Offline,Too new to rate,False,-7,,,0.0,0,0.0,0
+c38c6d00a783927b6a3df86ea650ed4f,0456932dafd6f6b56f142efaa19ea8ed,2018-04-27,SR-02,SDR-02,Audio Video Electronics,Online Small,Dormant,True,125,,,0.0,0,0.0,0
+186cdd1b2df32caa72cfb410bba768d3,c9535ee549d198a4b146a5a81e0a6450,2018-03-01,SR-11,SDR-01,Household Utilities,Online Small,Low,True,182,2018-05-11,70,109.9,1,1341.45,6
+fac1a9017ade7bdc94058fc1c969f355,6fb435d98ce368e0b727cec0f8a2ccfb,2018-04-27,SR-07,SDR-01,Computers,Online Medium,Mid,True,125,2018-05-11,14,563.09,4,2010.84,9
+269c5fc9fcadee614364c3620c30a1f9,719a6e5ecb3067f0725a36f477404c5c,2018-06-21,SR-03,SDR-08,Bags Backpacks,Offline,Too new to rate,False,70,2018-07-31,40,209.6,3,209.6,3
+516e7738bd8f735ac19a010ee5450d8d,e0bcbf50b9afa71ee130b94dfe8bcf2e,2018-05-08,SR-05,SDR-04,Health Beauty,Online Small,High,True,114,2018-05-11,3,6258.49,70,6643.09,76
+fb66238168277301f44d960416bf5c1f,10d6786c2646e4ef82973b3045096882,2018-10-05,SR-09,SDR-11,Fashion Accessories,Online Small,Too new to rate,False,-36,,,0.0,0,0.0,0
+8ba4b332e611171e234324cf3f9f28e3,79304cca1ad8a247a9bafffd5f4db436,2018-02-14,SR-11,SDR-12,Food Drink,Industry,Dormant,True,197,,,0.0,0,0.0,0
+4ac30efebddcd090914475c8201899b4,8999714b474171439f0c56236609a287,2018-01-29,SR-09,SDR-12,Home Decor,Industry,Dormant,True,213,,,0.0,0,0.0,0
+5544a079319b0984ee5d3ea03ea57da2,d8bbc05a9852cf8c785e2b05c5ba1bd9,2018-02-19,SR-10,SDR-03,Computers,Online Medium,Dormant,True,192,,,0.0,0,0.0,0
+8caafb23d9d6b7e75485fcc2bdc260e0,b37245bd5e22836dea166c9bf1ce3715,2018-05-10,SR-07,SDR-04,Home Appliances,Online Medium,Dormant,True,112,,,0.0,0,0.0,0
+dd27d8e77c7920dc26f5da40bf65ce73,98f57d973e7f90b1b813f13e5ebd847c,2018-09-04,SR-08,SDR-10,Car Accessories,Offline,Too new to rate,False,-5,,,0.0,0,0.0,0
+de83e0600df76319c24c3670ebcb2d5f,8df878a8e746bb16f57beaa0615b5693,2018-04-13,SR-14,SDR-01,Home Decor,Online Small,Dormant,True,139,,,0.0,0,0.0,0
+85182120f8a3331fcddb54f27a77dda2,07c70f3b440791aa82c370d17910f32f,2018-03-02,SR-07,SDR-01,Sports Leisure,Online Medium,Dormant,True,181,,,0.0,0,0.0,0
+bb219facd42c2384181e8f3330b42df9,bf38970e96dee81ef0b4b76c2feb1a2a,2018-02-20,SR-05,SDR-02,Baby,Online Medium,Dormant,True,191,,,0.0,0,0.0,0
+788e857f317e53de488d393e65a80f45,c14a716bc18a0f87296c2ec10bfe8929,2018-04-05,SR-01,SDR-01,Bags Backpacks,Online Medium,Mid,True,147,2018-05-28,53,330.0,3,1210.0,11
+a99634624f85b4f63f87bc334b846962,86b283c5d439e7c9a64dca8e850c5ebc,2018-03-26,SR-06,SDR-09,Home Decor,Online Medium,Dormant,True,157,,,0.0,0,0.0,0
+b8caedd58f7afe8fea08b95f272bc080,d6beac7184414a6487a7edade4c0f2ef,2018-05-02,SR-15,SDR-08,Car Accessories,Online Medium,Dormant,True,120,,,0.0,0,0.0,0
+3844ab927429de8fcb426e4886024ee9,b64eccfaa3c560d142a15ca43a0ddc98,2018-08-22,SR-12,SDR-08,Health Beauty,Online Medium,Too new to rate,False,8,,,0.0,0,0.0,0
+c7471f493e0cf386881d09659a4a32a4,9678fa54dc9751a0633fe25843f900b4,2018-02-23,SR-03,SDR-07,Toys,Offline,Dormant,True,188,,,0.0,0,0.0,0
+74636e24f01da9268b0ed88dacd8513e,85ac6feb584b665e85664974c546cfec,2018-02-28,SR-09,SDR-03,Toys,Online Medium,Mid,True,183,2018-04-25,55,398.0,2,776.0,4
+2039c5e51785b5dde7cf93ccb3b7be2c,75743dbfcf177f2885a59b460017feee,2018-06-14,SR-06,SDR-01,Audio Video Electronics,Online Beginner,Too new to rate,False,77,2018-07-16,31,159.9,1,159.9,1
+bb94878eed7bad1bdd88e19f6c322f8e,418f995ca45e4394daa4447bd637ec4d,2018-04-13,SR-01,SDR-08,Audio Video Electronics,Online Medium,Dormant,True,139,,,0.0,0,0.0,0
+9ac4f14370b1e24ddc58be041b7f99df,37ff30ea1566d0236fbe68c74def55bd,2018-01-31,SR-01,SDR-03,Bags Backpacks,Online Medium,Low,True,211,2018-02-24,24,173.38,3,314.51,5
+fe53fc6949a462475c07fcb57ead57ce,803fce03a8d1123afbbdbbbad0c4377d,2018-03-09,SR-09,SDR-06,Home Decor,Offline,Dormant,True,174,,,0.0,0,0.0,0
+a11a0e0ca67423425691db355cff69b0,9bde09f29256de88f4897345646c850c,2018-05-04,SR-02,SDR-13,Car Accessories,Online Medium,Mid,True,118,2018-07-31,88,259.9,1,448.9,2
+89757206b887aed36f3e18d858460fea,1d656ca6611216968c7c89914031e043,2018-02-27,SR-10,SDR-01,Bags Backpacks,Online Medium,Low,True,184,2018-05-03,64,81.0,1,120.5,2
+6bd503a8230299c9316fb0f726933927,abcbe3ee8523b90b416337f0abd94a53,2018-05-21,SR-12,SDR-09,Health Beauty,Online Big,Mid,True,101,2018-07-13,52,324.29,4,324.29,4
+3903c788ded8dc03b5ebab37a2f3e9a1,746ac26956df2d6be2b2c66c26b62fda,2018-04-09,SR-02,SDR-09,Household Utilities,Online Big,Low,True,143,2018-05-25,46,47.99,3,119.98,5
+837db36e3b34fffca8725343601a74a7,7f6401a2da5927d2c2fe3b6b946a9f37,2018-07-12,SR-04,SDR-09,Food Drink,Industry,Too new to rate,False,49,,,0.0,0,0.0,0
+62b967c1884c0e9ca8b9dba64be0b136,51d81424aa2d36bf4248ae8a4a3cc885,2018-07-31,SR-17,SDR-22,Audio Video Electronics,Online Medium,Too new to rate,False,30,,,0.0,0,0.0,0
+e58a75d874cd483e80fb3ba9aa35db51,51b030d05fdce1d571c4f55eed93d323,2017-12-14,SR-05,SDR-03,Health Beauty,Online Small,Dormant,True,259,,,0.0,0,0.0,0
+094ced053e257ae8cae57205592d6712,62a081b993506561f522af260073cb18,2018-03-13,SR-01,SDR-06,Health Beauty,Online Medium,High,True,170,2018-04-04,22,1343.1,15,1519.2,19
+2bee35533016f9992645dd6df0eca7e4,df2782c019d0d66a88af774011e8ab29,2018-04-05,SR-07,SDR-18,Home Decor,Online Medium,Dormant,True,147,,,0.0,0,0.0,0
+54583ab379489add547fe47b628db589,bc419ad99b06b6b3e155039d714e2061,2018-05-30,SR-01,SDR-01,Baby,Online Medium,High,True,92,2018-07-23,54,2240.0,10,2240.0,10
+c846aef46d0aa00378cc6c24fd7fb474,92ad56ab29e347d1779a07879d38c67a,2018-04-23,SR-04,SDR-04,Household Utilities,Industry,Dormant,True,129,,,0.0,0,0.0,0
+c092292535a57dacd95a8765f5518f87,c92c413cead7d8b67a89850ba352e1d1,2018-03-26,SR-03,SDR-06,Construction Tools House Garden,Online Medium,Dormant,True,157,2018-07-05,101,0.0,0,125.0,1
+00065220becb8785e2cf78355eb9bf68,00dc5000951c268cc8655294daf67b1b,2018-07-10,SR-08,SDR-04,Handcrafted,Online Medium,Too new to rate,False,51,,,0.0,0,0.0,0
+c70c1b0d8ca86052f45a432a38b73958,7b6ad2297d3beb569ddf3ee1ce22ffa8,2018-03-13,SR-11,SDR-06,Health Beauty,Online Medium,High,True,170,2018-04-06,23,16402.41,112,36537.37,261
+8ec9a02e1c573e5ebf9133968d9b0042,07e3b175a6c00f310d4e7e4b17df1304,2018-02-28,SR-05,SDR-06,Home Office Furniture,Industry,Dormant,True,183,,,0.0,0,0.0,0
+a53f60f05f822b5c621a50ff6a5cb362,64c6e872abc90f8a480908b92521e25a,2018-04-04,SR-04,SDR-01,Home Decor,Online Big,Low,True,148,2018-06-25,81,69.9,1,415.4,4
+a86bf7a9ba609d0527f10ea8f0a5446c,d75057842b733134576d690d1d9509a2,2018-05-08,SR-03,SDR-10,Sports Leisure,Offline,Dormant,True,114,,,0.0,0,0.0,0
+88ef59b51bdaa941d10a853429f2b6ce,89599d85cfa823d8886146af161ea5b3,2018-04-18,SR-07,SDR-04,Audio Video Electronics,Online Medium,Low,True,134,2018-07-04,76,229.0,1,252.9,2
+7d81e74a4755b552267cd5e081563028,d6f0ffd9dd59848ed1b74ad799489755,2018-05-14,SR-13,SDR-05,Construction Tools House Garden,Industry,Dormant,True,108,2018-08-20,98,0.0,0,32.5,1
+9b1f656ca3060f8af17a50d8a024b533,9af787c1e7409f0866ade669dba8f697,2018-05-15,SR-13,SDR-08,Construction Tools House Garden,Online Medium,Low,True,107,2018-07-25,70,28.5,1,41.0,2
+f50d9d5fa45cba8c1a6b643987810c34,6e668e75a724c96385d31729d5f7759b,2018-08-24,SR-04,SDR-20,Construction Tools House Garden,Online Big,Too new to rate,False,6,,,0.0,0,0.0,0
+f3c747c1913de1af068d8feb79900063,d5f8ca8f1c429e41c73b370ad2fb45a1,2018-04-06,SR-07,SDR-09,Religious,Online Small,Dormant,True,146,,,0.0,0,0.0,0
+157497483bb7876340ea4441c9bd1774,30c1778642a506dbd803a0fa5ece533e,2018-08-20,SR-05,SDR-10,Pet,Industry,Too new to rate,False,10,,,0.0,0,0.0,0
+b031973a2fadbc89767531a45ca39e40,95f2351eb791917e3e1cee823cf25969,2018-04-27,SR-06,SDR-09,Health Beauty,Offline,Dormant,True,125,,,0.0,0,0.0,0
+0255dc67cb6bad298606136951ab1877,4388a23da67b154b780b78dd7ea4636e,2018-03-06,SR-03,SDR-01,Computers,Online Medium,Dormant,True,177,,,0.0,0,0.0,0
+a2d528e2abdf88afe0d245519b3b3d65,c262b62c257bb4e97a9618c9bf4bacf5,2018-04-30,SR-08,SDR-08,Car Accessories,Industry,Dormant,True,122,,,0.0,0,0.0,0
+77a515caa36327151d1cc6c32a9f00e1,bd47dc58209bc820d555f935bf055e40,2018-02-15,SR-01,SDR-07,Stationery,Industry,Mid,True,196,2018-02-28,13,379.3,5,2217.39,26
+ba90964cff9b9e0e6f32b23b82465f7b,8257329475414b1eaf3dc731440e01a7,2018-02-09,SR-10,SDR-03,Small Appliances,Unknown,High,True,202,2018-02-25,15,28265.8,25,44212.5,38
+791a644d62fbd7a1fdabda6fc610bf33,8661d5d36e6ade1beb145e7154f96310,2018-04-25,SR-02,SDR-01,Car Accessories,Industry,Dormant,True,127,,,0.0,0,0.0,0
+df1183c2b82ee7ce304ed60ced00949c,d0dde222e608c66b65d44776bd8b4092,2018-04-13,SR-11,SDR-01,Health Beauty,Offline,Dormant,True,139,,,0.0,0,0.0,0
+0ffe89723de9b21041556d02e9b21a8b,33bedbbf5f4322acc36ecf15bd34cc57,2018-01-25,SR-02,SDR-07,Home Decor,Online Medium,Dormant,True,217,,,0.0,0,0.0,0
+43402bdf22aa2310e8f99e2f94f78628,5f1a8a8fddbc8a5ff4bf0f111dc69ff4,2018-04-05,SR-04,SDR-05,Home Office Furniture,Industry,Mid,True,147,2018-05-14,38,649.95,4,649.95,4
+28f10b1c5e5abb9d4857745bede6147c,3559ec2c1c4f29266d1c1eb0f1164549,2018-04-10,SR-04,SDR-08,Audio Video Electronics,Online Big,Mid,True,142,2018-04-28,17,425.0,19,835.0,28
+414cc02d780baaa13439c37bd89641ef,efe655d620d2d3d55ab8b2b6c86a945d,2018-02-26,SR-10,SDR-03,Car Accessories,Online Medium,Dormant,True,185,,,0.0,0,0.0,0
+1961c3e1272bfeceb05d0b78b5bbfdaf,ddbfc14f2f93b8eeb75d4b11a876b7ba,2018-06-07,SR-05,SDR-13,Games Consoles,Online Medium,Too new to rate,False,84,2018-07-28,51,657.0,2,657.0,2
+68175a6b26cdbc4b3a51ed5353276e4d,b6b8870c2b130a562fbe89fb0bb9518a,2018-01-31,SR-01,SDR-12,Home Office Furniture,Industry,Dormant,True,211,,,0.0,0,0.0,0
+7adbd3210a7b3cc2235e225eef33574d,1dec44d3b8974e86ab337f1755cd893e,2018-04-10,SR-04,SDR-08,Household Utilities,Online Medium,Low,True,142,2018-06-30,80,26.5,1,131.9,3
+0b9164d3b23215d4dfee8a045a3a1b3d,356222b46d95b7fb1215f652ea9fd2f3,2018-04-11,SR-04,SDR-01,Home Decor,Offline,Dormant,True,141,,,0.0,0,0.0,0
+7c7d0dee362960b1d9b01fe7284e19ba,b39ac02ff5021fed10cb9988a23d5d02,2018-08-23,SR-15,SDR-23,Home Decor,Online Small,Too new to rate,False,7,,,0.0,0,0.0,0
+9f716fbca2fbec913c646e6c60f25b60,bc916355c4b4bff29473d27f0a214b84,2018-02-07,SR-01,SDR-07,Health Beauty,Industry,Dormant,True,204,,,0.0,0,0.0,0
+b8cb8fd0484ee4f796b41e363dcd303d,19d0170c5a9f7120fdcb2c34e9373f68,2018-05-15,SR-12,SDR-04,Computers,Offline,Dormant,True,107,,,0.0,0,0.0,0
+33cbbec1e7e1044aaf11d152172c776f,1ce04284ef15be769958c668292573b8,2018-03-06,SR-03,SDR-07,Household Utilities,Online Big,Mid,True,177,2018-04-03,28,420.37,9,730.67,15
+d82168bc00226dc72728bc957d2539bc,dc5cd6ec5b2df75ead63c98d5963e732,2018-07-17,SR-06,SDR-15,Handcrafted,Online Small,Too new to rate,False,44,,,0.0,0,0.0,0
+97e50a621f8e801f4baf69e08687c192,ca7ca7ea7912312362a50c3754c1cc2d,2018-02-08,SR-01,SDR-07,Toys,Online Small,Low,True,203,2018-02-21,12,89.9,1,89.9,1
+f0ec78809fe0bc3edb11c9fe5b97b059,f46657d673d95ccf8d12b1075ab7c653,2018-03-19,SR-11,SDR-01,Household Utilities,Online Medium,Low,True,164,2018-06-09,82,24.7,1,62.6,2
+6ebf4eceee4dd9847201c82e77ef8123,7a2c5f44c553096c00bd05e62c4f3771,2018-03-27,SR-09,SDR-09,Health Beauty,Online Beginner,Low,True,156,2018-04-04,8,59.9,1,59.9,1
+02df983480ff75ead8a031a3c7a849ad,ac894bcbadb0692e692ba49e19bc219b,2018-04-18,SR-01,SDR-08,Phone Mobile,Offline,Dormant,True,134,,,0.0,0,0.0,0
+594f9aaa48e5bf431f011ddc5669b0d5,796e2f57fd87b9b44251e692e269f0bf,2018-04-06,SR-15,SDR-02,Bags Backpacks,Online Medium,High,True,146,2018-04-26,19,1870.9,20,3248.8,37
+4675c38ffdf3a0c9e9665f629c5c713b,b9e0ea8939615cd9008530f5f4e5e54d,2018-02-06,SR-10,SDR-07,Home Decor,Online Medium,Dormant,True,205,,,0.0,0,0.0,0
+fb6e76ca64c0cc2c2dee53219e685f4b,f5baaf0afe419681731ec3d30dafd954,2018-05-10,SR-02,SDR-01,Games Consoles,Online Big,Dormant,True,112,,,0.0,0,0.0,0
+e504a4e2efaa45cbff7e268a2c58c956,15aea757696aaf9af950992f299b6789,2018-03-28,SR-10,SDR-01,Home Decor,Industry,Mid,True,155,2018-05-14,46,399.6,4,1188.8000000000002,11
+6b90f847357d8981edd79a1eb1bf0acb,8ba72c13888964788024b12e39aef6de,2018-05-17,SR-02,SDR-10,Construction Tools House Garden,Online Medium,High,True,105,2018-06-07,20,2854.79,38,3322.08,45
+eaeec4fdcdc91ead735718ae9bebcd8e,5b2aad03528f0d771e8332451010d045,2018-03-24,SR-10,SDR-03,Health Beauty,Offline,Dormant,True,159,,,0.0,0,0.0,0
+5a4236931428800e9d9cc04af0987118,cc7ae92e162840095c5bfa89acbcc478,2018-06-07,SR-03,SDR-01,Household Utilities,Online Medium,Too new to rate,False,84,2018-07-17,40,44.97,1,44.97,1
+9e96cf88816c531ac19a680a2fdb78a7,fea6d3c362395ffa975ea4fd8d5d8ebb,2018-03-14,SR-02,SDR-03,Home Office Furniture,Online Big,Dormant,True,169,,,0.0,0,0.0,0
+603bb4eeb3f0927e59e253357a9ca06b,6fec8c1ba9b9aa79bd26e09fc8aae3eb,2018-03-29,SR-04,SDR-06,Handcrafted,Offline,Dormant,True,154,,,0.0,0,0.0,0
+5e7730e8ae6bffdee755a8d31e6b77a4,f4812a8b0f238b290cb25f11a975edf3,2018-05-14,SR-01,SDR-01,Small Appliances,Industry,Dormant,True,108,,,0.0,0,0.0,0
+2c2c9832d1bb38c5b0034a3b47d313ee,34aba6f934aa1a8de795d088a6875d28,2018-04-13,SR-07,SDR-04,Health Beauty,Industry,Dormant,True,139,2018-07-27,104,0.0,0,49.9,1
+25ca84afdd32ede184dba55631c55274,d79c868179307f1cf78d0a12c56e2bf9,2018-08-30,SR-12,SDR-15,Computers,Online Big,Too new to rate,False,0,,,0.0,0,0.0,0
+08220245c361752c4f7bdc9a39821dbe,a2de60ae969948c62475144651c21281,2018-04-05,SR-14,SDR-05,Car Accessories,Online Medium,Dormant,True,147,,,0.0,0,0.0,0
+d622a61456dcbf4cc960221e15ac48b7,f2e5f6f0caaa54cb5161d5cd753cf57f,2018-02-28,SR-01,SDR-03,Baby,Offline,Dormant,True,183,,,0.0,0,0.0,0
+34fe2ce0770697c1b8b35c13a8e2f7d4,2d425507027fe5ccf5e23dc6bf98af4b,2018-08-17,SR-08,SDR-10,Watches,Online Beginner,Too new to rate,False,13,,,0.0,0,0.0,0
+1832c08bba48a37868d4093259e8c288,9af7ea3259a69623a41b6e8bf98a52b4,2018-10-31,SR-19,SDR-28,Home Decor,Offline,Too new to rate,False,-62,,,0.0,0,0.0,0
+d63f306de130e0391d38a792541723b8,45f4ec2f92cda096fc01052b9f53dd89,2018-04-25,SR-01,SDR-04,Car Accessories,Online Medium,Dormant,True,127,2018-08-20,116,0.0,0,49.0,1
+49388b546c8a96b96e9f15b5980b1cd7,88a7d45c0b4b7c6d948ffff9e0be1de4,2018-03-12,SR-11,SDR-07,Bed Bath Table,Online Beginner,Dormant,True,171,,,0.0,0,0.0,0
+596849622429351f47b32e6cae1055ff,26b54d75fad5660ca6471905fe1793cf,2018-04-16,SR-15,SDR-05,Phone Mobile,Online Medium,Mid,True,136,2018-06-04,49,430.6,4,1104.7,14
+9140ef75cc8211c4035935e80e567204,8e8336b19eec4f492acff4a97a5a4bf4,2018-06-05,SR-01,SDR-11,Pet,Industry,Too new to rate,False,86,2018-08-01,57,49.9,1,49.9,1
+7dd3be74c6cd6800d809935ff47bd3bf,2b35567523c67c1a9c32ef101ae7bc73,2018-03-21,SR-07,SDR-06,Health Beauty,Offline,Dormant,True,162,,,0.0,0,0.0,0
+5fff4dd813a9fe1ce972a80407e16457,5ce2c548b89181fc2a9b18df3882603e,2018-04-10,SR-03,SDR-05,Home Decor,Online Beginner,Dormant,True,142,,,0.0,0,0.0,0
+465b4d6f3d04fac8957c6017541df171,c9be6fa4a4d011709bfa79908b2a1238,2018-03-22,SR-10,SDR-05,Health Beauty,Online Beginner,Dormant,True,161,,,0.0,0,0.0,0
+7614a7c196be837b0eba0a3811e51b29,e66292f43e32d3b92d2c00229a6afe55,2018-04-16,SR-01,SDR-01,Bed Bath Table,Online Big,Dormant,True,136,,,0.0,0,0.0,0
+63972c86dd9a38da4f3d8b5ccec2ee60,92c9627a1529f28cb04691b9fe1f6ec8,2018-07-13,SR-09,SDR-14,Jewelry,Offline,Too new to rate,False,48,,,0.0,0,0.0,0
+493a261e134421b6d9d997900fa56a5f,44c115ec4cfd1287a92e824ff941aa3e,2018-03-16,SR-01,SDR-01,Construction Tools House Garden,Online Big,Dormant,True,167,,,0.0,0,0.0,0
+8ff95b78fd27130aef0a3b68b7124c51,1f539e92146eac32306bcb0f8ba374ec,2018-02-23,SR-10,SDR-01,Party,Offline,Dormant,True,188,,,0.0,0,0.0,0
+985c92cc412091f8529c12d7f23d3fef,e758533feded97683d573154714a195b,2018-04-18,SR-02,SDR-05,Health Beauty,Offline,High,True,134,2018-05-04,15,1114.7,9,1368.5,12
+76e8c36299440e255379b5fa7f03f272,6456e5e81dd87446f811df77548e6a6b,2018-09-20,SR-16,SDR-16,Food Drink,Offline,Too new to rate,False,-21,,,0.0,0,0.0,0
+26677ff8d8321b864317019c728ac010,e8caf5068d097fe43a132fbc1152bdd8,2018-04-12,SR-08,SDR-01,Construction Tools House Garden,Online Medium,Dormant,True,140,,,0.0,0,0.0,0
+c7bb64409aa480bb7d0335faaaf3d242,9ea89671c9ac8a9c53062381b303f4d4,2018-04-11,SR-05,SDR-09,Car Accessories,Online Big,Low,True,141,2018-06-23,72,97.6,4,97.6,4
+1e26c56af8d48424e1df0140a2401f83,5d23750fc8ccf6284ca2ef9063c7b395,2018-02-26,SR-07,SDR-06,Construction Tools House Garden,Offline,Dormant,True,185,2018-06-13,107,0.0,0,258.9,2
+8c818d927ba4145304edccf74293f8b6,058172f0764ed2bfad2c7aa7cb9ae15f,2018-10-29,SR-16,SDR-13,Household Utilities,Industry,Too new to rate,False,-60,,,0.0,0,0.0,0
+daf565f087a52def0fd5c5825b3661bc,3138f2d16a2894a0b029ac115da88f8f,2018-03-28,SR-03,SDR-05,Home Decor,Online Big,Low,True,155,2018-06-16,80,80.8,2,813.9000000000001,9
+7ee00840eff17f731c41f35b12184c96,b4994d8000b83caf4875f9cf28664194,2018-07-13,SR-13,SDR-17,Computers,Online Beginner,Too new to rate,False,48,,,0.0,0,0.0,0
+9c7fd21e0aa159b20da593371f08ff7c,acc0e9c96173c579c90c05de205a2b63,2018-02-16,SR-06,SDR-01,Audio Video Electronics,Online Medium,Low,True,195,2018-03-14,25,209.9,1,798.3,7
+f002671b6ff4042e52a52aaccba44c0e,df5f39b59210605db5d0afb2ddac38a6,2018-03-14,SR-06,SDR-06,Handcrafted,Online Small,Dormant,True,169,,,0.0,0,0.0,0
+cb141ec6f444a4cb7a2400aaf80b6fc3,d78e4f87a5a597a1c8f2663af303e65b,2018-07-02,SR-04,SDR-08,Health Beauty,Online Medium,Too new to rate,False,59,,,0.0,0,0.0,0
+508808d438fe2ff972ed13bb8f4a82e2,f487c050e3c1f3c31f85b9f818ccc0c2,2018-07-24,SR-16,SDR-08,Home Decor,Online Big,Too new to rate,False,37,2018-08-04,11,234.84,9,234.84,9
+5084f696554075b9a98403b769f31cd5,ff3e7e5ca2f0e0d94bff1aabf7ed6ff3,2018-04-02,SR-05,SDR-06,Home Decor,Online Medium,Dormant,True,150,,,0.0,0,0.0,0
+246eefbebdc0c11402ec404e1589de43,ec2f34a30d5b87ed1d3e9de2741ddabc,2018-05-11,SR-04,SDR-14,Health Beauty,Online Small,Dormant,True,111,,,0.0,0,0.0,0
+41da412d33e8da4f22baf55cb1bde82c,dedd5db8f760f36dd41fba0d5e94308b,2017-12-11,SR-11,SDR-18,Food Supplement,Industry,Mid,True,262,2018-01-24,44,263.5,5,862.9,15
+8c4e430c5e662c328d3c84d334871709,0a634763cc1a09532dd8cbf0e74e3d48,2018-07-13,SR-09,SDR-22,Pet,Online Beginner,Too new to rate,False,48,,,0.0,0,0.0,0
+cfe94489ddd337d1e29e12f2a7205d10,7ac6d80c42fdb4020030b1cb9ed708f5,2018-01-22,SR-09,SDR-01,Construction Tools House Garden,Online Medium,Mid,True,220,2018-02-26,35,495.0,4,2376.0,20
+c611f4ce9ce875bcc063fa97fd4d7d12,d62e62abe24dcaa94f9e1b3678477b51,2018-03-19,SR-04,SDR-01,Construction Tools House Garden,Online Medium,Dormant,True,164,2018-07-31,133,0.0,0,319.0,1
+376643e536ea9ab265065925112a876a,b97dc9b1917a076d96da7c0ae4e2ed72,2018-05-17,SR-07,SDR-04,Household Utilities,Industry,Dormant,True,105,,,0.0,0,0.0,0
+b28c0625f1f26655cfa0f370be1164ac,7f95cccd5ccfb40b086d93e209d08ebf,2018-09-05,SR-21,SDR-08,Food Supplement,Online Medium,Too new to rate,False,-6,,,0.0,0,0.0,0
+196964603e568f36848694f9274a2acd,59d49e1ef1cc5496dfde1a1cc0c74004,2018-05-02,SR-06,SDR-09,Music Instruments,Online Small,Dormant,True,120,,,0.0,0,0.0,0
+189ca3538ce9f920cacf0f982cbe223b,dbf25bb9667ad45905359f401d0ffb60,2018-04-30,SR-07,SDR-04,Stationery,Online Medium,Low,True,122,2018-06-21,52,161.0,2,419.0,4
+7877194d40c496d36a88ae5957c5e7d1,ff8ee6aac61c11f16443646cdf467146,2018-04-13,SR-01,SDR-05,Car Accessories,Industry,Dormant,True,139,,,0.0,0,0.0,0
+9ffca1681e7428db3d75eb4b69ee9599,4c3419c75074a0734e4d1851aa66eb8b,2018-02-08,SR-05,SDR-02,Health Beauty,Online Medium,Dormant,True,203,,,0.0,0,0.0,0
+382229d1e840115ffe3dbf5ff460e417,2dfbe1c802c78a8b1f75ef13b70c1124,2018-03-27,SR-05,SDR-01,Household Utilities,Online Big,High,True,156,2018-04-14,18,1671.57,25,4096.96,46
+5bc24d989e71e93c33e50a7782431b0e,5db98ad3d38184a2f9db88f5bb1c62c1,2018-03-20,SR-08,SDR-04,Car Accessories,Online Medium,High,True,163,2018-05-02,42,1629.4,9,3148.0,17
+5e063e85d44b0f5c3e6ec3131103a57e,b91cf8812365f50ff4bda4bcd6206b05,2018-03-06,SR-05,SDR-05,Health Beauty,Online Big,Dormant,True,177,2018-07-12,127,0.0,0,22.9,1
+164471825a8de8c31eb8cb9375b27243,6ddd8f436b40ded89a268f4b38a30b35,2018-03-07,SR-07,SDR-02,Computers,Online Medium,Dormant,True,176,,,0.0,0,0.0,0
+bd585fa4d871cd7600ec8a2b90c57a4e,3d2c7bb8be9ea80c1477b6778fbd2cf6,2018-09-26,SR-19,SDR-10,Car Accessories,Online Medium,Too new to rate,False,-27,,,0.0,0,0.0,0
+698f5fa55a5f73d0740e9d9a773e8093,9e5523333afdebe2911f20c3e5b452df,2018-03-15,SR-05,SDR-06,Health Beauty,Offline,Low,True,168,2018-06-12,88,60.0,3,120.0,4
+0f5f7caa3e6a2b466fabe6bfaf25b06b,d54be8a176d25fedda751546f6276fb6,2018-03-26,SR-10,SDR-06,Audio Video Electronics,Online Medium,Dormant,True,157,,,0.0,0,0.0,0
+e1dc0754bada9ee4cfe9713f22f61292,4653dc197e56d94547c86d7a3af40833,2018-03-02,SR-01,SDR-03,Toys,Online Medium,Dormant,True,181,2018-06-13,102,0.0,0,885.0,12
+e58a5b390e28abc0b216cfb0e07d27d7,8ac5c69653a6ec0c8a96f304c13fb1d6,2018-01-19,SR-05,SDR-02,Bags Backpacks,Online Medium,Dormant,True,223,2018-04-25,96,0.0,0,1022.6,7
+588e81a6924bcffd4e366453885e72b1,b02c6bdb3693e65bd8e9b75df65fe2c4,2018-10-26,SR-06,SDR-14,Audio Video Electronics,Online Medium,Too new to rate,False,-57,,,0.0,0,0.0,0
+aae5e7b457a3c72ee230a47d98fceda5,423b036257e9b247694318b327fdef68,2018-01-17,SR-09,SDR-12,Bed Bath Table,Industry,Mid,True,225,2018-04-05,78,436.0,2,604.8,5
+dfa0c4c6229ab200a4a1336b4d7128ff,ac029f072468dd8c97c15f0a9fa96f00,2018-04-20,SR-03,SDR-10,Home Decor,Online Medium,High,True,132,2018-05-02,11,2753.3,46,4777.1,77
+a31ed365258882cc2a1e25d6710704ea,e77cae9fcdb3fd588d797921ac663823,2018-04-30,SR-03,SDR-08,Audio Video Electronics,Online Medium,Dormant,True,122,,,0.0,0,0.0,0
+53088c75f948b48a7ece173ac17f0c12,8d4af10effffa338cc97d3ef4b2507dd,2018-05-09,SR-12,SDR-11,Health Beauty,Offline,Mid,True,113,2018-05-22,13,261.70000000000005,3,261.70000000000005,3
+eada4a0629faf243de4159916c10cd1a,01409f7f7f2bd5ec0c1755b362e9db6e,2018-03-06,SR-06,SDR-12,Health Beauty,Online Big,Dormant,True,177,,,0.0,0,0.0,0
+0c1d290fe8e252b31ebc2ead30634efc,214ace4c93ff3e251c239e9d47d1517b,2018-04-18,SR-14,SDR-01,Health Beauty,Online Medium,Dormant,True,134,,,0.0,0,0.0,0
+c33e6d3ad32fd5bec1b0f2522f668213,9dde4d7713ae64986ab6f5c9f9cf94d3,2018-11-09,SR-13,SDR-29,Other,Other,Too new to rate,False,-71,,,0.0,0,0.0,0
+fd5564b7d093f9d64d1a5f223dfe43bc,07da1921cbc124b15d105b3e13d67eb5,2018-04-06,SR-02,SDR-07,Car Accessories,Offline,Dormant,True,146,,,0.0,0,0.0,0
+2e311c110b108aece4a48ab7165f28b3,b17d646e36f5fb120b2ea74c14d39f5c,2018-02-22,SR-01,SDR-01,Household Utilities,Online Medium,Dormant,True,189,,,0.0,0,0.0,0
+da43bc6766501a2ad1aba35b09b7c9ac,b4a52d5e8d7a56355abf7597fe5b2bbd,2018-04-10,SR-01,SDR-01,Watches,Offline,Dormant,True,142,,,0.0,0,0.0,0
+4a4da369ad50f14d48337aa52eb826f5,61681a30d47dc8b1ec5180ccdec26ba5,2018-01-29,SR-03,SDR-02,Health Beauty,Online Medium,Dormant,True,213,,,0.0,0,0.0,0
+05e107217c7266362fd44b75b2cd4cc4,27ce438e6e1f602971ea0443f5d4428e,2018-05-16,SR-04,SDR-10,Stationery,Online Medium,Low,True,106,2018-06-29,44,163.58,4,193.38,5
+7f49fc7a8336278ab1287ed28d565258,b48c62590e6d0cda7b99d3c4053a412b,2018-04-20,SR-06,SDR-08,Food Supplement,Industry,Dormant,True,132,,,0.0,0,0.0,0
+c510bc1718f0f2961eaa42a23330681a,7bf1f5c2051159d32a588de7a73c8edf,2018-04-10,SR-01,SDR-08,Baby,Online Big,High,True,142,2018-04-17,6,11754.85,9,12251.0,13
+ae1e6f638fc33a9cdbc2871bf60c6635,4f2a5cee950dff883ba2d52715c97bb3,2018-04-13,SR-15,SDR-02,Home Decor,Online Medium,Dormant,True,139,,,0.0,0,0.0,0
+4c1c7281388a33dd06daac44f9fadbd1,2f68c2e0cd8964d59dbbcfa48196b499,2018-03-08,SR-01,SDR-06,Stationery,Online Medium,Low,True,175,2018-04-04,26,155.43,4,188.32,5
+85ecf03781da592876b7844acc1b729f,6ff169c8d96bc9b776c14c0e65af28df,2018-04-30,SR-11,SDR-10,Health Beauty,Online Medium,Low,True,122,2018-07-18,78,92.0,1,251.0,2
+968268a686aa05d1f529fb07dff08130,13c5dfa246046c0beea97e100f32a1a9,2018-01-22,SR-09,SDR-12,Stationery,Online Big,High,True,220,2018-01-26,4,1903.2,3,4677.29,12
+ae0728a2cb289dec6d1ceb0b7d6b82c5,0a55079ea003674ae2145b02f03ff27d,2018-04-10,SR-14,SDR-01,Health Beauty,Online Medium,Dormant,True,142,,,0.0,0,0.0,0
+8cd5c90bb5fe7f2d779c81bfd6d9ffcf,af727f4749d4bccd52b0d84bcd241a28,2018-04-17,SR-07,SDR-09,Health Beauty,Online Medium,Dormant,True,135,,,0.0,0,0.0,0
+2d2f1c1a4f518137df3e4d8d5f57beae,b2385ae6de2a909f2ad7b45f9922af69,2018-05-16,SR-03,SDR-13,Health Beauty,Online Beginner,Dormant,True,106,,,0.0,0,0.0,0
+106ebccfb024488d2dd7aac29c9a20a3,7c23287c6dd3acd5f4fae4175be75c7e,2018-02-05,SR-02,SDR-07,Computers,Online Beginner,Dormant,True,206,,,0.0,0,0.0,0
+e250d617a0ad591ba9bd663e584a895d,eb7cd84a106d9862149ce49358dccf98,2018-01-15,SR-07,SDR-01,Home Decor,Online Beginner,Low,True,227,2018-02-26,42,242.85,2,904.12,8
+1ab0c07336fcfada1d031cf1c9718ca7,5c2d8be7b4d5836ebf6e70455ba735df,2018-06-12,SR-02,SDR-07,Health Beauty,Online Big,Too new to rate,False,79,,,0.0,0,0.0,0
+53be10ff134691e94a4089b41c75874f,33ce1e734d9d50629fa2c36769285d53,2018-09-11,SR-02,SDR-19,Construction Tools House Garden,Online Small,Too new to rate,False,-12,,,0.0,0,0.0,0
+aa3d06427142ec11df8f7df0e159b71a,a38a9af287823928c8b66b29dde21c29,2018-02-21,SR-05,SDR-07,Household Utilities,Industry,Dormant,True,190,,,0.0,0,0.0,0
+50ca38cf4312fde2e0d35f6169208b54,8d31e1ca580336797fc5c552cc86b96b,2018-05-18,SR-01,SDR-11,Home Decor,Offline,Dormant,True,104,,,0.0,0,0.0,0
+7c51de0ab286204ce75ff42bf7c10d92,7f06e90b62b8a276308c2756f5afd601,2018-03-14,SR-10,SDR-03,Food Supplement,Online Medium,Dormant,True,169,2018-07-22,129,0.0,0,759.0,4
+6a53b90c3ad9e0b56d9fe5c69165fff5,fd582eb497bfc1fdf07f3e7d0e259b70,2018-05-09,SR-04,SDR-09,Fashion Accessories,Online Medium,Low,True,113,2018-05-16,7,139.78,2,139.78,2
+e10575e8e45d5d8cedfc60d838ac286b,c31cd9eb0233c998e5d682c4d826d8c6,2018-04-30,SR-07,SDR-14,Gifts,Online Medium,Dormant,True,122,,,0.0,0,0.0,0
+11742f81550ac064cc9a40f67151d9ad,79c57bf41c34485dfe8b0d15d45a5fa2,2018-05-31,SR-08,SDR-08,Home Appliances,Online Medium,Mid,True,91,2018-08-02,62,781.9,2,781.9,2
+429e2324ee8c0a95b565f78b465e8a07,b13432d01614c9d18263698af2837e1e,2018-05-30,SR-01,SDR-08,Fashion Accessories,Online Beginner,Dormant,True,92,,,0.0,0,0.0,0
+e94b64dc6979b302a5a5be1662c83bb6,8e3a0c64471d95b0099a960973289946,2018-05-04,SR-04,SDR-05,Home Decor,Online Medium,Mid,True,118,2018-07-01,58,306.89,2,306.89,2
+52c53edae0e04256ecf6c407608e7e09,c4b5d00fab66a49d63428f51800130eb,2018-04-24,SR-14,SDR-14,Stationery,Industry,Dormant,True,128,,,0.0,0,0.0,0
+45a9bd664803609f452cce925e21d24d,c0fa242837c43fe0531989b269153441,2018-06-19,SR-04,SDR-05,Car Accessories,Online Big,Too new to rate,False,72,,,0.0,0,0.0,0
+1444c08e64d55fb3c25f0f09c07ffcf2,e2d1a6e73522ced82377206f4ac503de,2018-02-06,SR-05,SDR-12,Car Accessories,Online Beginner,High,True,205,2018-04-28,80,2749.0,1,2749.0,1
+99d4602ff2c719a03c6d8df853ebedf8,cd1c758ef1fa8b3fa90d46efc6e4c66d,2018-04-25,SR-14,SDR-04,Household Utilities,Industry,Dormant,True,127,,,0.0,0,0.0,0
+d449188091598bf0dbd32c312570f168,0ec14948e088cd74e70ad82de1128b3b,2018-06-29,SR-05,SDR-11,Audio Video Electronics,Offline,Too new to rate,False,62,,,0.0,0,0.0,0
+a267686cbbbfe674d0834d3ad95df5bb,7482d965e9c3156079b7ea6423fd41fa,2018-03-28,SR-09,SDR-03,Health Beauty,Industry,Dormant,True,155,,,0.0,0,0.0,0
+9f15313cc96cd611d45e63eab4170bf1,90da5fb6873f5daa02586c51fec88189,2018-03-02,SR-11,SDR-01,Car Accessories,Online Medium,Dormant,True,181,,,0.0,0,0.0,0
+a1617fea9bff799a4d5b3db7a7baa713,38cdcd4e817aad01e8408901fa10f392,2018-07-06,SR-01,SDR-10,Audio Video Electronics,Online Medium,Too new to rate,False,55,,,0.0,0,0.0,0
+5f57db27027655e6c6a391601daa0258,40965efa19c345bfd62e38846d71eb85,2018-02-08,SR-02,SDR-01,Household Utilities,Online Medium,Dormant,True,203,2018-08-14,186,0.0,0,98.0,1
+eb9267cccc90f1b49c8d2f9887c7dd97,5490e7d6b0202e0f649d6fba5bf770ec,2018-04-20,SR-02,SDR-05,Sports Leisure,Online Medium,Mid,True,132,2018-05-06,16,319.9,1,319.9,1
+abbc2aa191ecd8fbb5be1701d7bb6ef4,23b7bbab67f2caadba743ff405d27b5c,2018-05-21,SR-15,SDR-11,Sports Leisure,Offline,Dormant,True,101,,,0.0,0,0.0,0
+ce616e1913288884e7742faac9d981db,b668bbfcf4f79f076b2210cb21e87734,2018-05-07,SR-01,SDR-01,Construction Tools House Garden,Online Big,Mid,True,115,2018-05-19,12,259.3,10,365.1,15
+65b6aa01895e9ddce79b482da06dda9d,b368759b56dbed0f9e5818fe1f7ca8bd,2018-04-13,SR-14,SDR-11,Toys,Online Medium,Dormant,True,139,,,0.0,0,0.0,0
+8ed21f7ffec3a30e915d8e85eb3c4f72,1ad74caec14332594a6e910b3d183e87,2018-06-08,SR-02,SDR-10,Bed Bath Table,Online Medium,Too new to rate,False,83,,,0.0,0,0.0,0
+6a87cbc1ebb8046bb3a851059feb6df3,5527123f5a35a024c0f3bf4689e76e7b,2018-10-18,SR-01,SDR-19,Home Decor,Online Beginner,Too new to rate,False,-49,,,0.0,0,0.0,0
+88cf19ec1fc2c58f161aee259d57142c,e7d22b2d896aff8c14d0f1f6c7ff151b,2018-04-27,SR-04,SDR-04,Household Utilities,Online Big,Mid,True,125,2018-05-20,23,849.97,8,1372.97,14
+1c16af6213cf83914774c6490065da81,062eb81d4674705d10c8ecb848358cb3,2018-04-04,SR-08,SDR-09,Bed Bath Table,Online Medium,Dormant,True,148,,,0.0,0,0.0,0
+0b1ca3ef18a63d7eb0c8897fa0849c08,c18171305e73faabfa61d61c41a420ae,2018-01-29,SR-03,SDR-12,Health Beauty,Industry,Low,True,213,2018-04-12,72,55.0,1,55.0,1
+f3c38ab652836d21de61fb8314b69182,713db6add2b5e85a240d2daffd3e9dab,2018-03-28,SR-01,SDR-04,Computers,Online Small,Mid,True,155,2018-04-11,13,789.0,9,1581.0,15
+d598f929fc44e1e38678e7f47250ec04,2c30dbced2ca2da386510d7416679269,2018-04-20,SR-05,SDR-03,Car Accessories,Industry,Low,True,132,2018-06-22,62,69.9,1,69.9,1
+f1fd6779d8d9afe83f4135a22903f22b,a253f7f97019cf1a2c74eed3ce23db58,2018-03-20,SR-04,SDR-01,Pet,Industry,Dormant,True,163,,,0.0,0,0.0,0
+36637850ddda5031f5bcf5499dd955a3,f812d76fe4aaf25c32584b9597915c61,2018-04-11,SR-01,SDR-06,Household Utilities,Online Medium,Dormant,True,141,,,0.0,0,0.0,0
+134c69b4dff67e40a022dd8bf81e002e,07f26c1e7d2873a9e6860909c00075c2,2018-05-15,SR-04,SDR-14,Construction Tools House Garden,Offline,Dormant,True,107,,,0.0,0,0.0,0
+34f563c82a85b99ae9e6d60db5fc2e28,dcb63974e7efcb5cf46738cb2a22edf1,2018-04-04,SR-02,SDR-09,Audio Video Electronics,Online Medium,Mid,True,148,2018-04-13,8,957.5,5,2332.3,8
+a7a9b880c49781da66651ccf4ba9ac38,9729df58c832dc4574b1c382191df44a,2018-04-25,SR-04,SDR-06,Bed Bath Table,Offline,Mid,True,127,2018-05-16,20,307.6,3,307.6,3
+bf1f3d5402ed867f05bed505a3b2a05a,fa7482659fd71e6e233eadf4dbf3ed4e,2018-02-14,SR-01,SDR-07,Sports Leisure,Offline,Dormant,True,197,,,0.0,0,0.0,0
+ba87e2cbb33c1412290b8ccc37301672,a6bf24ce0939b46b6536e02a3d244cc3,2018-03-07,SR-11,SDR-01,Food Drink,Industry,Dormant,True,176,,,0.0,0,0.0,0
+28872dc528e978a639754bc8c2ce5a4c,c184064068f67936a71e38a4e6a9e78e,2018-05-09,SR-08,SDR-01,Household Utilities,Online Medium,High,True,113,2018-06-11,33,1009.9,1,1009.9,1
+758fbe94c656fc484d204e7d60808484,205a11a1b97d7e8bdb33aa6c36f3ef2a,2018-03-09,SR-07,SDR-02,Construction Tools House Garden,Online Medium,Dormant,True,174,,,0.0,0,0.0,0
+64c9a1db4e73e19aaafd3286dc448c96,a8da3378b39d078f77361620c9481ffb,2018-08-07,SR-03,SDR-14,Household Utilities,Online Medium,Too new to rate,False,23,2018-08-18,10,439.0,1,439.0,1
+271c58a1d139c45eaf3316107c6d3a3b,3e1d9bee7fa8982cbd0dd0c0aa5ce905,2018-04-12,SR-11,SDR-01,Bags Backpacks,Online Beginner,High,True,140,2018-05-02,19,2039.16,14,3897.52,29
+6548c2550b6e2d8f18053216e1c7b6f3,051cb0d72dcd23f16842e894f5c46051,2018-04-23,SR-01,SDR-05,Household Utilities,Online Medium,Low,True,129,2018-06-26,63,178.0,1,217.7,3
+41b14765bd56c8ad10971074380f9c0c,2008b6bfa59e4d81791f9ecbfd9f1a75,2018-02-15,SR-02,SDR-01,Computers,Industry,Low,True,196,2018-03-20,33,103.5,3,395.5,8
+85222e25007ce95bf79c00f643d1e436,5ac050d44e6476acecf88969950cf3a2,2018-02-09,SR-01,SDR-03,Health Beauty,Offline,Dormant,True,202,,,0.0,0,0.0,0
+6eeed17989b0ae47c9f11ece6f38ea90,0e9c14002f9268601c57837930261014,2018-04-30,SR-07,SDR-04,Car Accessories,Online Medium,Mid,True,122,2018-07-03,64,398.0,2,557.0,3
+e5d7bbbca541b3b39e1649f94074b963,baf5ecd84c6a8766519b98f66eec1511,2018-06-11,SR-01,SDR-13,Health Beauty,Online Big,Too new to rate,False,80,,,0.0,0,0.0,0
+843c73eda46e28b278031033b616bc8e,7e4bb8c8f3bdcbece5996f24ba507120,2018-08-14,SR-08,SDR-01,Home Decor,Industry,Too new to rate,False,16,,,0.0,0,0.0,0
+876300c1c122f7fafd3ba74a478221f4,b4abf3d319afe2544a5dd0966141ef10,2018-08-17,SR-12,SDR-22,Audio Video Electronics,Online Medium,Too new to rate,False,13,,,0.0,0,0.0,0
+8f28d70a98ca556691300d08ebdddc88,ee68544f42eef8386730823cff7446cc,2018-04-13,SR-01,SDR-08,Home Decor,Online Big,Dormant,True,139,,,0.0,0,0.0,0
+99cd94252748d2bdde08e17858233602,01c629f6b8f2460aa362f29caaaa0a8e,2018-05-08,SR-07,SDR-09,Pet,Online Medium,Low,True,114,2018-06-20,42,159.8,2,159.8,2
+6f83d9e4da896daae20b9b6b2d3ff8d2,287915711d06ce6d90e2c18e1d89d3a6,2018-03-14,SR-02,SDR-03,Household Utilities,Industry,Mid,True,169,2018-03-22,7,524.39,8,765.19,11
+e6341a38a2e15b8834ac0410015547e4,af8ba6e9ccdd2960424f19b3cfb54baf,2018-04-20,SR-07,SDR-02,Health Beauty,Industry,Dormant,True,132,,,0.0,0,0.0,0
+0b7589387392dd2e2458f86606aa2a99,7f1a58f7b373d68560c1cf8e340e87ae,2018-07-26,SR-16,SDR-08,Car Accessories,Online Medium,Too new to rate,False,35,,,0.0,0,0.0,0
+dc50afafdfa325eadc890c7fa42a8f4e,66ff0b5dbb060ef47f756d33cf170f97,2018-04-30,SR-07,SDR-01,Audio Video Electronics,Online Big,Low,True,122,2018-06-25,55,246.4,2,424.2,4
+75e645bd511287258a5afc20acd4e338,d636a570e9dc6d962ffce7426b8b53ad,2018-06-28,SR-01,SDR-11,Bags Backpacks,Offline,Too new to rate,False,63,,,0.0,0,0.0,0
+af3ef48d0e13835e529c29ac573c63e5,3b7585682efa3f3cb07b4e7ae6ec53d4,2018-05-09,SR-02,SDR-09,Pet,Online Top,High,True,113,2018-05-16,6,1226.77,18,1405.63,21
+535bf14f36346c7f59d87cece104d70c,680fd12be44eee12aee2a2e023438a5d,2018-08-07,SR-19,SDR-16,Home Decor,Online Medium,Too new to rate,False,23,2018-08-19,11,50.0,1,50.0,1
+7e165d0fd266781dbf944faf150e265b,cb0f32260247ecac66b2954d6320f6be,2018-09-10,SR-02,SDR-07,Home Decor,Online Big,Too new to rate,False,-11,,,0.0,0,0.0,0
+da3b4c4b11a5be0f29634d1e6bb7dce0,962ebbfe9e9c53b566b6c107b19f4bba,2018-01-19,SR-05,SDR-02,Health Beauty,Online Medium,Dormant,True,223,,,0.0,0,0.0,0
+5dc203c7b84a0e71e878a179de05fb9a,a7aef852029ddd8bba20bf60b536415b,2018-03-07,SR-01,SDR-06,Construction Tools House Garden,Industry,Low,True,176,2018-05-28,82,44.0,1,421.9,5
+710b15ab273348b3db04d636937061c3,ce721edac2d10ef0b2ee26c40924d7a5,2018-11-06,SR-22,SDR-30,Household Utilities,Online Medium,Too new to rate,False,-68,,,0.0,0,0.0,0
+88cd3681e0a2ba85e190f7d817629c4c,6548cf02964800e58014e5040bb14e01,2018-07-09,SR-06,SDR-13,Car Accessories,Online Big,Too new to rate,False,52,2018-08-15,37,180.0,1,180.0,1
+b586cd24c010a13916af621b0325fbba,239771729fe22c7c1bdbf136f7304eed,2018-05-24,SR-08,SDR-10,Home Decor,Online Beginner,High,True,98,2018-06-17,24,1108.94,6,1108.94,6
+fe3d2c21fe1b15298d60a0792621ddf8,2f9e00b759f8d090d2d2ecae1347104f,2018-04-06,SR-08,SDR-03,Car Accessories,Industry,Dormant,True,146,,,0.0,0,0.0,0
+6836558ca75302628900564ce7c67cf9,ee577c86d39b672b84ced795d14380dc,2018-01-15,SR-02,SDR-03,Fashion Accessories,Online Top,Dormant,True,227,,,0.0,0,0.0,0
+7c8a7bb451a5a4e8813352670a8b9a22,87db7aea88a3ae9304944ae954c6a420,2018-05-08,SR-08,SDR-09,Household Utilities,Online Medium,Dormant,True,114,,,0.0,0,0.0,0
+df6a52d41f39ce14aa6df3af06e98e71,5f87a3fcca7c117d0f4186749a5c6c59,2018-03-14,SR-07,SDR-01,Health Beauty,Online Medium,Dormant,True,169,,,0.0,0,0.0,0
+6cbd0872de0e3e92a1b90f229aac6e61,d15288d9955379f7bde91577c9177310,2018-03-02,SR-09,SDR-05,Home Decor,Online Medium,Dormant,True,181,,,0.0,0,0.0,0
+d566c37fa119d5e66c4e9052e83ee4ea,186f0892f13de5443c0b6d042a6ddde0,2018-02-28,SR-05,SDR-02,Sports Leisure,Online Big,High,True,183,2018-03-16,15,2608.9,37,5145.7,65
+e116c7455dd26a4d8c3e92532583905f,7fc2067b7f0e5d86dd4dfa1340b93910,2018-01-22,SR-09,SDR-01,Health Beauty,Online Big,Low,True,220,2018-04-05,73,36.76,1,36.76,1
+611aa09794938387efe774f5abf64c03,a3980fc1d4915887bc4b815080e58a00,2018-04-30,SR-07,SDR-01,Home Decor,Online Medium,Dormant,True,122,,,0.0,0,0.0,0
+bf00385a5f7fc1ef39a13c2e9ee50a5f,de4dbaab116c6ce122ca050041e1546f,2018-06-21,SR-09,SDR-07,Audio Video Electronics,Online Big,Too new to rate,False,70,2018-07-03,12,870.3,29,870.3,29
+27bcbf1bcae4a9c14c54627933160f37,af37f5b0de67364f54d9b53d8e8afbfa,2018-07-09,SR-17,SDR-13,Home Decor,Industry,Too new to rate,False,52,,,0.0,0,0.0,0
+dbc7e4c98a58fa8731412f4da2f43cb4,660110aa3162f77605b07eec19f1e20a,2018-04-24,SR-01,SDR-05,Household Utilities,Online Beginner,Dormant,True,128,,,0.0,0,0.0,0
+7aa286758114fcd93df587a1e23301ed,c2385a5e739790f3b8c1d459abee3e5b,2018-03-12,SR-06,SDR-02,Handcrafted,Online Medium,Dormant,True,171,,,0.0,0,0.0,0
+818d9691c76fabaf6b491f6a9baefad9,a8aa308791fc464208fb025038454c24,2018-06-01,SR-08,SDR-14,Home Decor,Online Big,Dormant,True,90,,,0.0,0,0.0,0
+a46cc8988e2dc21616cc0b2cec80be4b,144194b941960b62a1217cc9d27ebdbe,2018-03-27,SR-02,SDR-02,Construction Tools House Garden,Industry,Dormant,True,156,,,0.0,0,0.0,0
+bb2eca0468c9088bd9a146c8d6c72e0b,7e0a3b03133c5c75330162fee599e5f5,2018-01-16,SR-02,SDR-07,Construction Tools House Garden,Online Beginner,Dormant,True,226,,,0.0,0,0.0,0
+623ad9d0c1e14bb5464a8c72bff7b4af,b466c22d12d52c8a0d3792d2eb44b828,2018-02-27,SR-03,SDR-01,Household Utilities,Online Big,Low,True,184,2018-05-13,75,95.0,1,95.0,1
+639541c9c4a8a5b34424cac6f81f6be7,de0fcd75c97ecea4ebbb534ea6476743,2018-04-10,SR-03,SDR-04,Phone Mobile,Online Medium,Dormant,True,142,,,0.0,0,0.0,0
+649d307ba392e2cc6cedc7888f51923d,c2102c66aa81e5c07f72cd88e46d091d,2018-05-14,SR-06,SDR-10,Car Accessories,Offline,Dormant,True,108,,,0.0,0,0.0,0
+fadb07c842a2aef5d5a676b85f220e71,caea756b29bd071f00ce526f40645a78,2018-04-10,SR-02,SDR-01,Sports Leisure,Online Medium,Low,True,142,2018-06-05,55,126.79,3,398.75,7
+3786da2e9afd5d55617521bd1685dec0,7720c6892d447539b71d8bd9e4d1ef60,2018-10-01,SR-13,SDR-10,Toys,Online Medium,Too new to rate,False,-32,,,0.0,0,0.0,0
+b7bff8fe73a12a5e844c7d83ee1202ff,21dd2bb7a4d988443cb303e42afb8316,2018-03-07,SR-10,SDR-06,Small Appliances,Online Small,Dormant,True,176,,,0.0,0,0.0,0
+09175f552e7526624e8100bdc8d0c92d,f0affe8ec1361efcafd1816b5b1c2426,2018-02-22,SR-03,SDR-02,Food Drink,Offline,Dormant,True,189,,,0.0,0,0.0,0
+a64e44665225d19dfc0277eeeaaccc57,0ff0a4ce9abf031dc12194a19ced4ef1,2018-05-14,SR-12,SDR-04,Food Supplement,Online Medium,Low,True,108,2018-06-22,38,237.5,3,335.0,6
+6b3bd31ad8fcda4b2635ec9f3ff2ecdf,a0ab09eb2842e474a3a5aed12e533a2a,2018-03-13,SR-02,SDR-07,Food Supplement,Online Small,High,True,170,2018-03-24,10,3742.3,31,4198.9,36
+a84e05448dd8286412b96fddf603db26,c6a3a2c5533022519407029f38d214fa,2018-03-14,SR-05,SDR-03,Sports Leisure,Online Medium,Dormant,True,169,,,0.0,0,0.0,0
+213fafb0ca06fb3d5886579c2565791b,1785cff273aedbd875c814b46928ad7f,2018-05-17,SR-03,SDR-01,Audio Video Electronics,Online Big,Low,True,105,2018-06-14,27,144.8,2,189.7,3
+2a17b229ca84523393b003b7e0bfae63,a57bf18e19b6b17e3d4fbc20561e2055,2018-08-20,SR-19,SDR-10,Toys,Online Small,Too new to rate,False,10,,,0.0,0,0.0,0
+e0a3c37054ade6478d923a6efc10f308,eb454ad6be830064d49727814426bb6e,2018-05-25,SR-15,SDR-01,Baby,Online Beginner,Low,True,97,2018-07-03,39,219.8,2,219.8,2
+8fb67a334bacec338885b4e9e1708073,b14ab177881b4c06b81317c5f2034ede,2018-04-27,SR-07,SDR-04,Home Decor,Online Medium,Low,True,125,2018-07-15,79,59.9,1,59.9,1
+4a23adac87cf538689fa600d976f78b2,921fc9c7fd3ec362c7276f81fa81baf9,2018-07-19,SR-04,SDR-13,Health Beauty,Industry,Too new to rate,False,42,2018-08-18,29,405.0,3,405.0,3
+76ea5315acb3f5f7ade3cd261faf922a,45b5846f3d142b0748d3dc2ab223ab6b,2018-04-24,SR-01,SDR-11,Car Accessories,Online Big,High,True,128,2018-05-18,23,1039.56,14,1087.06,15
+741eb1606348f827baeb4c099fcf1bdd,ce518001633ca4e1f2ae4b02f4dcb11f,2018-02-06,SR-01,SDR-03,Food Supplement,Offline,Dormant,True,205,,,0.0,0,0.0,0
+f88adb15807168d3c43d71021090ce4a,341d4a2ff35fb1a23abe056798b04d41,2018-03-23,SR-01,SDR-06,Gifts,Online Medium,Low,True,160,2018-04-23,31,189.0,1,488.8,3
+a359ed4a476430e29909d1415ecacb1d,9542f2f27285580fe8d6aa82e179ed28,2018-01-19,SR-03,SDR-07,Home Decor,Online Medium,Dormant,True,223,,,0.0,0,0.0,0
+54c04bdb5ec46762f8f08c7e8f86ed4a,1217984b38cadfb4b1c15f30a3212680,2018-01-26,SR-01,SDR-01,Food Supplement,Online Medium,High,True,216,2018-02-06,10,1892.64,11,3281.66,18
+8476243f92442881ddd5b578975cf115,1b9d7ffccca875a9079e3b57c24a3113,2018-01-08,SR-07,SDR-03,Audio Video Electronics,Online Big,High,True,234,2018-03-14,65,3616.0,4,7838.0,12
+09bad886111255c5b5030314fc7f1a4a,8b2112b1064c167cfbccbdeb2b5841f2,2018-04-26,SR-01,SDR-07,Handcrafted,Offline,Dormant,True,126,2018-08-08,103,0.0,0,487.5,5
+8b286dd43c391bc2d763668067eca963,878c57ac87b8629049a172596fb9a67d,2018-05-22,SR-12,SDR-11,Food Supplement,Industry,Dormant,True,100,,,0.0,0,0.0,0
+07a9a154056e210f17bbacd5e30c024c,b7f3b8bcd964f9e44b212cceabacf877,2018-06-04,SR-08,SDR-01,Bed Bath Table,Industry,Too new to rate,False,88,,,0.0,0,0.0,0
+f0418a194da21de7cd01336b10be11a7,ea36a38cfad96a89e2614f339f909549,2018-02-20,SR-02,SDR-07,Construction Tools House Garden,Industry,Dormant,True,191,,,0.0,0,0.0,0
+fcc29f9f37cfd89db0038d8de7f97f08,ebcdc4e2a7e73118fab4921b78200b2b,2018-03-13,SR-05,SDR-06,Sports Leisure,Online Big,Dormant,True,170,,,0.0,0,0.0,0
+01266d4c46afa519678d16a8b683d325,ae437864746ae2a9e694a6ed2b5824db,2018-05-18,SR-03,SDR-01,Construction Tools House Garden,Online Small,Low,True,104,2018-08-02,75,9.88,1,90.25,3
+297be0a3c196d803e4e4f013432be4e1,100a1f43c56bb71781a2231a79900488,2018-07-30,SR-15,SDR-08,Home Decor,Online Beginner,Too new to rate,False,31,,,0.0,0,0.0,0
+9ba337a47628f9761b6bb3939a3f97a9,3434cfa4a17f019a5aae78ee0bec24bf,2018-02-26,SR-05,SDR-12,Home Decor,Industry,Dormant,True,185,,,0.0,0,0.0,0
+1a47a5831effd926ad6bee7ab8beb86c,2852475bf1d02022e4eb5269c452259a,2018-06-29,SR-05,SDR-08,Home Decor,Online Medium,Too new to rate,False,62,,,0.0,0,0.0,0
+1cd757f0f38c0847a2f05717d18b8d92,5a85461739094491a96bb30267640454,2018-05-18,SR-01,SDR-04,Computers,Industry,Dormant,True,104,,,0.0,0,0.0,0
+9cf787a239c1aa29dbd76f153dc13f9a,42d15f0a37b7d0a151bb2ca9cc7e5548,2018-01-24,SR-03,SDR-02,Fashion Accessories,Online Medium,Dormant,True,218,2018-06-05,132,0.0,0,316.0,4
+1a932caad4f9d804097d7f8e615baed1,862690c612c4c41a2ddceb9bf7a5c848,2018-02-19,SR-09,SDR-07,Construction Tools House Garden,Industry,High,True,192,2018-05-02,71,2108.0,4,4661.0,20
+b2d462f41b6b46b0569b20a8a4ebfcae,76609909f975f3db5b8e50e4cb9ec136,2018-05-29,SR-12,SDR-01,Health Beauty,Online Medium,Dormant,True,93,,,0.0,0,0.0,0
+7e1f0755f1c75e301dfa37c21fd01efe,d5cb61eef98bd237e41bc2225263f823,2018-11-12,SR-16,SDR-31,Other,Other,Too new to rate,False,-74,,,0.0,0,0.0,0
+ae9cf62cf691b753d4f0d3d40731cc3c,9c2bfd97ce00ce9553bdc0f34c3532b6,2018-09-10,SR-08,SDR-08,Health Beauty,Online Medium,Too new to rate,False,-11,,,0.0,0,0.0,0
+0cab2da43793a6f3c5ed8514c5f54627,6c1f11f779599fe6d280c41d644ed43b,2018-04-05,SR-15,SDR-01,Bags Backpacks,Offline,Low,True,147,2018-05-11,35,189.8,2,309.70000000000005,3
+0d7d5bca59d45d750fb7913b974e9d08,3223fed48f30bbdc0f6040b466516bcb,2018-10-30,SR-18,SDR-02,Construction Tools House Garden,Online Big,Too new to rate,False,-61,,,0.0,0,0.0,0
+708cc2c4ffdd3307d5cdee0d7387307b,4b650319cca0b2d0480d58b5c6451a28,2018-04-06,SR-03,SDR-08,Audio Video Electronics,Online Medium,Dormant,True,146,,,0.0,0,0.0,0
+7210cd29727d674c00741e5e387b3ccd,d4db78e389387c2d6f0b5404cbc61fc5,2018-04-17,SR-08,SDR-02,Car Accessories,Online Medium,Mid,True,135,2018-06-10,53,259.87,3,729.0899999999999,9
+05a48cc8859962767935ab9087417fbb,d4b60729388ac1c3435ee0fcefba1ebe,2018-05-30,SR-15,SDR-10,Fashion Accessories,Online Beginner,Low,True,92,2018-08-02,64,42.9,1,42.9,1
+c65fb4ec11e8d18c95ef150885418aea,513622713be8b84fd8d5b783f6fc82b5,2018-02-15,SR-06,SDR-02,Household Utilities,Online Beginner,Dormant,True,196,,,0.0,0,0.0,0
+3ffabd7292c755d5cebe5b2d6350b850,7d4b139b99fa4e14170492f54032c321,2018-02-21,SR-06,SDR-01,Phone Mobile,Online Big,Dormant,True,190,,,0.0,0,0.0,0
+9d681c7e12db302cb261e721040dde65,3e4a3f9ecab2d513b6782748c9e0a884,2018-05-04,SR-06,SDR-14,Sports Leisure,Online Small,Mid,True,118,2018-05-21,17,695.8,11,785.6,13
+d984b175957d0e67bc5bf232285ac792,b3d72af547b23265305eda666dd749f9,2018-02-05,SR-03,SDR-12,Books,Online Medium,Dormant,True,206,,,0.0,0,0.0,0
+f4d969837a2957bb052a71af7d39fc91,9e7c75dad869b2691a339a70cf105f0e,2018-03-26,SR-09,SDR-03,Bed Bath Table,Online Beginner,Dormant,True,157,,,0.0,0,0.0,0
+f1340f6d3347d9fae747fc3d236a2e41,1db2d761017113fbfd4246f0402ac4e0,2018-07-17,SR-09,SDR-15,Car Accessories,Online Medium,Too new to rate,False,44,,,0.0,0,0.0,0
+4eeb99008a0f59d2c7759c59f9a346eb,b6bbd11daf9d7d31ffa787379614cd4f,2018-04-06,SR-03,SDR-04,Audio Video Electronics,Online Medium,High,True,146,2018-04-23,16,1282.0,2,1282.0,2
+c013e57c075a06e5b5c48ee03c525719,ee24544795bf59a8343731c3501c6b4e,2018-02-01,SR-09,SDR-12,Pet,Online Medium,Mid,True,210,2018-02-27,25,406.91,9,1971.55,42
+b9ec22de23f18567de0e09d776ca0309,7998ee341a2b3ffe1f5b8f11c0e78d11,2018-04-06,SR-05,SDR-04,Stationery,Online Medium,Low,True,146,2018-06-22,76,199.99,1,341.98,2
+f46490624488d3ff7ce78613913a7711,98826328c3a60215e53b342560084571,2018-05-16,SR-12,SDR-04,Health Beauty,Online Big,High,True,106,2018-05-23,6,5404.47,75,5802.85,83
+7bfe1c6d7a61cccc48bbbebe206390a9,dbc6f53e8aa4b30d61366ddc81b17a91,2018-04-06,SR-08,SDR-02,Household Utilities,Online Medium,Dormant,True,146,,,0.0,0,0.0,0
+a9f81449e8f8a47f6c67e5a43b40ed04,72477e4cbc223fd605cdf76361cbe0a6,2018-03-01,SR-11,SDR-02,Food Drink,Industry,Dormant,True,182,,,0.0,0,0.0,0
+7c9130f5f3729edd32aa059141d92484,245710681d51a6dfb80ab06683f3be01,2018-05-07,SR-01,SDR-08,Computers,Unknown,Low,True,115,2018-06-20,43,63.0,2,126.0,3
+2a1a7b9bb186aba4e126ec76f9607237,512f3a7ea5520eae3b54a77c0497489e,2017-12-05,SR-10,SDR-32,Computers,Offline,Dormant,True,268,,,0.0,0,0.0,0
+eeb3e4d4f423780ab2acfe23ea0d5e49,b3d5cd16656bd872844d94e6c00ac9f3,2018-03-29,SR-02,SDR-09,Food Supplement,Online Small,Dormant,True,154,,,0.0,0,0.0,0
+b6392ab5fdb153fb3c6c7c0e174cdc29,f8e1b8b3a3fe9b27a64dfcaaa8fc6054,2018-04-04,SR-01,SDR-01,Audio Video Electronics,Online Medium,Dormant,True,148,,,0.0,0,0.0,0
+33dd941c27854f7625b968cc6195a552,cd803c8ab3c2afa5430eeb195bcebe6a,2018-03-28,SR-04,SDR-05,Household Utilities,Online Medium,High,True,155,2018-05-27,59,5510.0,4,6787.5,5
+c70a353f02429c00775a46a75fb787da,676207ddcc8087437135a4b461fc07cb,2018-04-20,SR-01,SDR-08,Health Beauty,Online Medium,Low,True,132,2018-07-17,88,44.9,1,242.0,6
+4fe2f67634d00c021aa01f96b6f2d68e,98b18a14a0472c9e4a4eb0bb77ae3592,2018-06-07,SR-13,SDR-04,Food Supplement,Online Small,Too new to rate,False,84,2018-08-11,64,86.8,2,86.8,2
+b21768cfefb49b94e9bcd38037e93d1f,e7f70a2ff45e44c7399bebacf3e4771d,2018-02-09,SR-10,SDR-03,Car Accessories,Online Medium,Dormant,True,202,,,0.0,0,0.0,0
+bfcc27719640628da877db48b672b169,df9a2abe2ad3f2d8758b675ac8331ecf,2018-08-01,SR-13,SDR-16,Home Decor,Offline,Too new to rate,False,29,,,0.0,0,0.0,0
+4a82eab98441aeb64566e2776c1fb2b6,8723201570415eb23b4f095d8c20a27c,2018-09-27,SR-17,SDR-08,Construction Tools House Garden,Online Big,Too new to rate,False,-28,,,0.0,0,0.0,0
+55031883943971ca22db6894574cfe2c,2e57665b8faf05c967a801eb5aedfa0a,2018-06-06,SR-13,SDR-08,Computers,Online Medium,Too new to rate,False,85,,,0.0,0,0.0,0
+c0e933c238e41f0cd459d6025ee9b364,40955be51cc85c5a5a6cdd12b19e9f10,2018-03-06,SR-02,SDR-02,Pet,Online Beginner,Dormant,True,177,,,0.0,0,0.0,0
+1bba9c94eb5c4e82fba9f7286fe81025,8a6492305a5fbcdcdd1a7f5a90764c07,2018-05-02,SR-08,SDR-03,Household Utilities,Industry,Dormant,True,120,,,0.0,0,0.0,0

@@ -1,0 +1,520 @@
+{
+  "headline": {
+    "sales": 77548570.2,
+    "cost": 76549075.63,
+    "gross_margin": 999494.57,
+    "margin_pct": 0.0129,
+    "orders": 3616,
+    "lines": 57851,
+    "resellers_buying": 632,
+    "first": "2017-07-01",
+    "last": "2020-05-31"
+  },
+  "fy_sales": {
+    "2018": 16429042.6,
+    "2019": 27979779.53,
+    "2020": 33139748.07
+  },
+  "fy_growth_2019": 0.7031,
+  "fy2020_ytd_vs_fy2019_same_months": 0.2751,
+  "forecast_scores": [
+    {
+      "model": "Trend + quarter rhythm",
+      "wape": 0.2115,
+      "mape": 0.2214,
+      "bias_pct": 0.002,
+      "wape_latest_origin": 0.2057,
+      "bias_latest_origin": -0.0288,
+      "origins": 4,
+      "selected": true
+    },
+    {
+      "model": "Seasonal naive",
+      "wape": 0.2384,
+      "mape": 0.2436,
+      "bias_pct": -0.2384,
+      "wape_latest_origin": 0.2278,
+      "bias_latest_origin": -0.2278,
+      "origins": 4,
+      "selected": false
+    },
+    {
+      "model": "Holt-Winters",
+      "wape": 0.3069,
+      "mape": 0.2806,
+      "bias_pct": -0.2952,
+      "wape_latest_origin": 0.2604,
+      "bias_latest_origin": -0.2447,
+      "origins": 4,
+      "selected": false
+    },
+    {
+      "model": "Naive x growth",
+      "wape": 0.5785,
+      "mape": 0.5676,
+      "bias_pct": 0.5784,
+      "wape_latest_origin": 0.3698,
+      "bias_latest_origin": 0.3698,
+      "origins": 4,
+      "selected": false
+    }
+  ],
+  "fy_landing": [
+    {
+      "fiscal_year": 2020,
+      "actual_to_date": 33139748.07,
+      "forecast_rest": 3237549.7451,
+      "landing": 36377297.8151,
+      "low": 35510446.4665,
+      "high": 37244149.1637,
+      "company_target": 60000000,
+      "projected_attainment": 0.6063,
+      "attainment_low": 0.5918,
+      "attainment_high": 0.6207
+    },
+    {
+      "fiscal_year": 2021,
+      "actual_to_date": 0.0,
+      "forecast_rest": 43076775.6605,
+      "landing": 43076775.6605,
+      "low": 38010150.5353,
+      "high": 48143400.7857,
+      "company_target": 66000000,
+      "projected_attainment": 0.6527,
+      "attainment_low": 0.5759,
+      "attainment_high": 0.7294
+    }
+  ],
+  "avg_sales_by_month_in_quarter": {
+    "1": 1602817.0,
+    "2": 2816959.0,
+    "3": 2228295.0
+  },
+  "mid_quarter_vs_first": 1.7575,
+  "company_target_by_fy": {
+    "2018": 16100000,
+    "2019": 24600000,
+    "2020": 60000000,
+    "2021": 66000000,
+    "2022": 55000000
+  },
+  "sum_rep_targets_by_fy": {
+    "2018": 54075000,
+    "2019": 84050000,
+    "2020": 119035000,
+    "2021": 137350000,
+    "2022": 60000000
+  },
+  "attainment_vs_company_target": {
+    "2018": 1.0204,
+    "2019": 1.1374,
+    "2020": 0.6063,
+    "2021": 0.6527
+  },
+  "target_realism": [
+    {
+      "fiscal_year": 2019,
+      "target_vs_prev_actual_total": 3.5098,
+      "spearman_target_vs_prev_actual": -0.0904,
+      "spearman_p": 0.6892,
+      "rep_years": 22
+    },
+    {
+      "fiscal_year": 2020,
+      "target_vs_prev_actual_total": 2.9385,
+      "spearman_target_vs_prev_actual": -0.0904,
+      "spearman_p": 0.6892,
+      "rep_years": 22
+    }
+  ],
+  "fy2020_reps": [
+    {
+      "Salesperson": "Michael Blythe",
+      "actual": 3404327.74,
+      "target": 5500000.0,
+      "attainment": 0.619,
+      "attainment_tier": "Below target",
+      "target_vs_prev_actual": 1.5999,
+      "target_realism": "Ambitious (1.2-2x)"
+    },
+    {
+      "Salesperson": "Linda Mitchell",
+      "actual": 4008064.8,
+      "target": 8800000.0,
+      "attainment": 0.4555,
+      "attainment_tier": "Below target",
+      "target_vs_prev_actual": 2.4978,
+      "target_realism": "Stretch (over 2x last year)"
+    },
+    {
+      "Salesperson": "Jillian Carson",
+      "actual": 2865627.87,
+      "target": 2625000.0,
+      "attainment": 1.0917,
+      "attainment_tier": "On or above target",
+      "target_vs_prev_actual": 0.7055,
+      "target_realism": "Achievable (<1.2x)"
+    },
+    {
+      "Salesperson": "Garrett Vargas",
+      "actual": 1319455.84,
+      "target": 5150000.0,
+      "attainment": 0.2562,
+      "attainment_tier": "Below target",
+      "target_vs_prev_actual": 4.43,
+      "target_realism": "Stretch (over 2x last year)"
+    },
+    {
+      "Salesperson": "Tsvi Reiter",
+      "actual": 2096648.71,
+      "target": 2250000.0,
+      "attainment": 0.9318,
+      "attainment_tier": "Near target",
+      "target_vs_prev_actual": 1.1071,
+      "target_realism": "Achievable (<1.2x)"
+    },
+    {
+      "Salesperson": "Pamela Ansman-Wolfe",
+      "actual": 1213498.84,
+      "target": 11750000.0,
+      "attainment": 0.1033,
+      "attainment_tier": "Below target",
+      "target_vs_prev_actual": 17.3854,
+      "target_realism": "Stretch (over 2x last year)"
+    },
+    {
+      "Salesperson": "Shu Ito",
+      "actual": 2268185.03,
+      "target": 15600000.0,
+      "attainment": 0.1454,
+      "attainment_tier": "Below target",
+      "target_vs_prev_actual": 6.93,
+      "target_realism": "Stretch (over 2x last year)"
+    },
+    {
+      "Salesperson": "Jos\u00e9 Saraiva",
+      "actual": 2204468.25,
+      "target": 4500000.0,
+      "attainment": 0.4899,
+      "attainment_tier": "Below target",
+      "target_vs_prev_actual": 4.0453,
+      "target_realism": "Stretch (over 2x last year)"
+    },
+    {
+      "Salesperson": "David Campbell",
+      "actual": 1447475.8,
+      "target": 5600000.0,
+      "attainment": 0.2585,
+      "attainment_tier": "Below target",
+      "target_vs_prev_actual": 5.4241,
+      "target_realism": "Stretch (over 2x last year)"
+    },
+    {
+      "Salesperson": "Jae Pak",
+      "actual": 3705937.4,
+      "target": 4400000.0,
+      "attainment": 0.8423,
+      "attainment_tier": "Near target",
+      "target_vs_prev_actual": 1.1721,
+      "target_realism": "Achievable (<1.2x)"
+    },
+    {
+      "Salesperson": "Ranjit Varkey Chudukatil",
+      "actual": 3036959.32,
+      "target": 2650000.0,
+      "attainment": 1.146,
+      "attainment_tier": "On or above target",
+      "target_vs_prev_actual": 2.1186,
+      "target_realism": "Stretch (over 2x last year)"
+    },
+    {
+      "Salesperson": "Tete Mensa-Annan",
+      "actual": 1448208.54,
+      "target": 4500000.0,
+      "attainment": 0.3218,
+      "attainment_tier": "Below target",
+      "target_vs_prev_actual": 6.7935,
+      "target_realism": "Stretch (over 2x last year)"
+    }
+  ],
+  "fy2020_spearman_stretch_vs_attainment": {
+    "rho": -0.8951,
+    "p": 0.0001,
+    "reps": 12
+  },
+  "fy2020_tier_counts": {
+    "Below target": 8,
+    "On or above target": 3,
+    "Near target": 3
+  },
+  "category": [
+    {
+      "Category": "Accessories",
+      "sales": 539106.09,
+      "margin": 188080.76,
+      "below": 0.0,
+      "margin_pct": 0.3489,
+      "share": 0.007
+    },
+    {
+      "Category": "Bikes",
+      "sales": 64069033.16,
+      "margin": -435678.9,
+      "below": 0.6137,
+      "margin_pct": -0.0068,
+      "share": 0.8262
+    },
+    {
+      "Category": "Clothing",
+      "sales": 1714056.05,
+      "margin": 245857.28,
+      "below": 0.41,
+      "margin_pct": 0.1434,
+      "share": 0.0221
+    },
+    {
+      "Category": "Components",
+      "sales": 11226374.9,
+      "margin": 1001235.43,
+      "below": 0.0709,
+      "margin_pct": 0.0892,
+      "share": 0.1448
+    }
+  ],
+  "worst_subcategories": [
+    {
+      "Subcategory": "Road Bikes",
+      "sales": 28681899.48,
+      "margin": -1051786.18,
+      "margin_pct": -0.0367
+    },
+    {
+      "Subcategory": "Touring Bikes",
+      "sales": 9506980.82,
+      "margin": -945090.58,
+      "margin_pct": -0.0994
+    },
+    {
+      "Subcategory": "Jerseys",
+      "sales": 549933.91,
+      "margin": -118087.98,
+      "margin_pct": -0.2147
+    },
+    {
+      "Subcategory": "Caps",
+      "sales": 30658.42,
+      "margin": -5106.36,
+      "margin_pct": -0.1666
+    },
+    {
+      "Subcategory": "Touring Frames",
+      "sales": 1463309.26,
+      "margin": -3142.57,
+      "margin_pct": -0.0021
+    },
+    {
+      "Subcategory": "Tires and Tubes",
+      "sales": 831.11,
+      "margin": 311.06,
+      "margin_pct": 0.3743
+    }
+  ],
+  "product_margin_tiers": {
+    "Accessories": {
+      "Healthy (10%+)": 16,
+      "Loss at list price": 0,
+      "Thin (0-10%)": 0
+    },
+    "Bikes": {
+      "Healthy (10%+)": 6,
+      "Loss at list price": 75,
+      "Thin (0-10%)": 44
+    },
+    "Clothing": {
+      "Healthy (10%+)": 28,
+      "Loss at list price": 15,
+      "Thin (0-10%)": 0
+    },
+    "Components": {
+      "Healthy (10%+)": 70,
+      "Loss at list price": 14,
+      "Thin (0-10%)": 66
+    }
+  },
+  "revenue_from_loss_at_list_products": 0.4906,
+  "discount_bands": [
+    {
+      "discount_band": "Full price",
+      "lines": 54760,
+      "sales": 71745995.89,
+      "below": 0.3452,
+      "margin": 2256545.23,
+      "margin_pct": 0.0315
+    },
+    {
+      "discount_band": "Up to 10% off",
+      "lines": 1806,
+      "sales": 3937414.4,
+      "below": 0.361,
+      "margin": -58828.36,
+      "margin_pct": -0.0149
+    },
+    {
+      "discount_band": "10-25% off",
+      "lines": 766,
+      "sales": 658101.5,
+      "below": 0.6658,
+      "margin": -197075.1,
+      "margin_pct": -0.2995
+    },
+    {
+      "discount_band": "Over 25% off",
+      "lines": 519,
+      "sales": 1207058.41,
+      "below": 1.0,
+      "margin": -1001147.2,
+      "margin_pct": -0.8294
+    }
+  ],
+  "resellers": {
+    "buying": 632,
+    "top20_share": 0.6716,
+    "status": [
+      {
+        "status": "Active",
+        "resellers": 449,
+        "run_rate": 36644511.0
+      },
+      {
+        "status": "Dormant",
+        "resellers": 167,
+        "run_rate": 10573089.0
+      },
+      {
+        "status": "Never ordered",
+        "resellers": 69,
+        "run_rate": 0.0
+      },
+      {
+        "status": "Overdue",
+        "resellers": 16,
+        "run_rate": 21647.0
+      }
+    ],
+    "abc_counts": {
+      "C": 379,
+      "A": 136,
+      "B": 117,
+      "No sales": 69
+    },
+    "a_list_quiet": 19,
+    "a_list_quiet_run_rate": 4923349.11,
+    "median_gap_days": 91.5,
+    "never_ordered": 69
+  },
+  "territory_outside_share": [
+    {
+      "EmployeeKey": 272,
+      "outside_share": 0.0,
+      "Salesperson": "Stephen Jiang",
+      "Title": "North American Sales Manager"
+    },
+    {
+      "EmployeeKey": 286,
+      "outside_share": 0.0,
+      "Salesperson": "Pamela Ansman-Wolfe",
+      "Title": "Sales Representative"
+    },
+    {
+      "EmployeeKey": 285,
+      "outside_share": 0.0,
+      "Salesperson": "Tsvi Reiter",
+      "Title": "Sales Representative"
+    },
+    {
+      "EmployeeKey": 284,
+      "outside_share": 0.0,
+      "Salesperson": "Garrett Vargas",
+      "Title": "Sales Representative"
+    },
+    {
+      "EmployeeKey": 292,
+      "outside_share": 0.0,
+      "Salesperson": "Ranjit Varkey Chudukatil",
+      "Title": "Sales Representative"
+    },
+    {
+      "EmployeeKey": 293,
+      "outside_share": 0.0,
+      "Salesperson": "Tete Mensa-Annan",
+      "Title": "Sales Representative"
+    },
+    {
+      "EmployeeKey": 290,
+      "outside_share": 0.0,
+      "Salesperson": "Amy Alberts",
+      "Title": "European Sales Manager"
+    },
+    {
+      "EmployeeKey": 289,
+      "outside_share": 0.0,
+      "Salesperson": "David Campbell",
+      "Title": "Sales Representative"
+    },
+    {
+      "EmployeeKey": 294,
+      "outside_share": 0.0,
+      "Salesperson": "Syed Abbas",
+      "Title": "Pacific Sales Manager"
+    },
+    {
+      "EmployeeKey": 295,
+      "outside_share": 0.0,
+      "Salesperson": "Rachel Valdez",
+      "Title": "Sales Representative"
+    },
+    {
+      "EmployeeKey": 296,
+      "outside_share": 0.0,
+      "Salesperson": "Lynn Tsoflias",
+      "Title": "Sales Representative"
+    },
+    {
+      "EmployeeKey": 287,
+      "outside_share": 0.1921,
+      "Salesperson": "Shu Ito",
+      "Title": "Sales Representative"
+    },
+    {
+      "EmployeeKey": 282,
+      "outside_share": 0.2065,
+      "Salesperson": "Linda Mitchell",
+      "Title": "Sales Representative"
+    },
+    {
+      "EmployeeKey": 281,
+      "outside_share": 0.3722,
+      "Salesperson": "Michael Blythe",
+      "Title": "Sales Representative"
+    },
+    {
+      "EmployeeKey": 288,
+      "outside_share": 0.6214,
+      "Salesperson": "Jos\u00e9 Saraiva",
+      "Title": "Sales Representative"
+    },
+    {
+      "EmployeeKey": 283,
+      "outside_share": 0.7044,
+      "Salesperson": "Jillian Carson",
+      "Title": "Sales Representative"
+    },
+    {
+      "EmployeeKey": 291,
+      "outside_share": 1.0,
+      "Salesperson": "Jae Pak",
+      "Title": "Sales Representative"
+    }
+  ],
+  "territory_outside_total": 0.323
+}

@@ -1,0 +1,43 @@
+EmployeeKey,fiscal_year,actual,target,months,attainment,attainment_tier,full_year_target,prev_year_actual,target_vs_prev_actual,target_realism,Salesperson,Title
+272,2018,202827.8,16100000.0,12,0.0126,Below target,16100000.0,,,,Stephen Jiang,North American Sales Manager
+272,2019,346832.76,21300000.0,12,0.0163,Below target,21300000.0,202827.8,105.0152,Stretch (over 2x last year),Stephen Jiang,North American Sales Manager
+272,2020,523990.16,23750000.0,11,0.0221,Below target,26250000.0,346832.76,75.6849,Stretch (over 2x last year),Stephen Jiang,North American Sales Manager
+281,2018,1610795.9,6200000.0,12,0.2598,Below target,6200000.0,,,,Michael Blythe,Sales Representative
+281,2019,3937627.84,8650000.0,12,0.4552,Below target,8650000.0,1610795.9,5.37,Stretch (over 2x last year),Michael Blythe,Sales Representative
+281,2020,3404327.74,5500000.0,11,0.619,Below target,6300000.0,3937627.84,1.5999,Ambitious (1.2-2x),Michael Blythe,Sales Representative
+282,2018,2287164.76,5200000.0,12,0.4398,Below target,5200000.0,,,,Linda Mitchell,Sales Representative
+282,2019,3863404.96,9500000.0,12,0.4067,Below target,9500000.0,2287164.76,4.1536,Stretch (over 2x last year),Linda Mitchell,Sales Representative
+282,2020,4008064.8,8800000.0,11,0.4555,Below target,9650000.0,3863404.96,2.4978,Stretch (over 2x last year),Linda Mitchell,Sales Representative
+283,2018,2744655.28,1500000.0,12,1.8298,On or above target,1500000.0,,,,Jillian Carson,Sales Representative
+283,2019,4145708.86,2250000.0,12,1.8425,On or above target,2250000.0,2744655.28,0.8198,Achievable (<1.2x),Jillian Carson,Sales Representative
+283,2020,2865627.87,2625000.0,11,1.0917,On or above target,2925000.0,4145708.86,0.7055,Achievable (<1.2x),Jillian Carson,Sales Representative
+284,2018,936408.88,2675000.0,12,0.3501,Below target,2675000.0,,,,Garrett Vargas,Sales Representative
+284,2019,1230237.77,5300000.0,12,0.2321,Below target,5300000.0,936408.88,5.6599,Stretch (over 2x last year),Garrett Vargas,Sales Representative
+284,2020,1319455.84,5150000.0,11,0.2562,Below target,5450000.0,1230237.77,4.43,Stretch (over 2x last year),Garrett Vargas,Sales Representative
+285,2018,2666486.16,2500000.0,12,1.0666,On or above target,2500000.0,,,,Tsvi Reiter,Sales Representative
+285,2019,2212993.42,2050000.0,12,1.0795,On or above target,2050000.0,2666486.16,0.7688,Achievable (<1.2x),Tsvi Reiter,Sales Representative
+285,2020,2096648.71,2250000.0,11,0.9318,Near target,2450000.0,2212993.42,1.1071,Achievable (<1.2x),Tsvi Reiter,Sales Representative
+286,2018,1226469.15,7100000.0,12,0.1727,Below target,7100000.0,,,,Pamela Ansman-Wolfe,Sales Representative
+286,2019,747752.15,11750000.0,12,0.0636,Below target,11750000.0,1226469.15,9.5803,Stretch (over 2x last year),Pamela Ansman-Wolfe,Sales Representative
+286,2020,1213498.84,11750000.0,11,0.1033,Below target,13000000.0,747752.15,17.3854,Stretch (over 2x last year),Pamela Ansman-Wolfe,Sales Representative
+287,2018,1634040.19,3400000.0,12,0.4806,Below target,3400000.0,,,,Shu Ito,Sales Representative
+287,2019,2380968.11,5950000.0,12,0.4002,Below target,5950000.0,1634040.19,3.6413,Stretch (over 2x last year),Shu Ito,Sales Representative
+287,2020,2268185.03,15600000.0,11,0.1454,Below target,16500000.0,2380968.11,6.93,Stretch (over 2x last year),Shu Ito,Sales Representative
+288,2018,2095957.62,2675000.0,12,0.7835,Below target,2675000.0,,,,José Saraiva,Sales Representative
+288,2019,1236013.39,5200000.0,12,0.2377,Below target,5200000.0,2095957.62,2.481,Stretch (over 2x last year),José Saraiva,Sales Representative
+288,2020,2204468.25,4500000.0,11,0.4899,Below target,5000000.0,1236013.39,4.0453,Stretch (over 2x last year),José Saraiva,Sales Representative
+289,2018,1024236.86,3225000.0,12,0.3176,Below target,3225000.0,,,,David Campbell,Sales Representative
+289,2019,1143047.95,3200000.0,12,0.3572,Below target,3200000.0,1024236.86,3.1243,Stretch (over 2x last year),David Campbell,Sales Representative
+289,2020,1447475.8,5600000.0,11,0.2585,Below target,6200000.0,1143047.95,5.4241,Stretch (over 2x last year),David Campbell,Sales Representative
+290,2019,212901.03,2350000.0,12,0.0906,Below target,2350000.0,,,,Amy Alberts,European Sales Manager
+290,2020,524667.39,7350000.0,11,0.0714,Below target,8350000.0,212901.03,39.2201,Stretch (over 2x last year),Amy Alberts,European Sales Manager
+291,2019,4393879.55,2350000.0,12,1.8697,On or above target,2350000.0,,,,Jae Pak,Sales Representative
+291,2020,3705937.4,4400000.0,11,0.8423,Near target,5150000.0,4393879.55,1.1721,Achievable (<1.2x),Jae Pak,Sales Representative
+292,2019,1392409.13,1100000.0,12,1.2658,On or above target,1100000.0,,,,Ranjit Varkey Chudukatil,Sales Representative
+292,2020,3036959.32,2650000.0,11,1.146,On or above target,2950000.0,1392409.13,2.1186,Stretch (over 2x last year),Ranjit Varkey Chudukatil,Sales Representative
+293,2018,0.0,3500000.0,12,0.0,Below target,3500000.0,,,,Tete Mensa-Annan,Sales Representative
+293,2019,736002.61,3100000.0,12,0.2374,Below target,3100000.0,0.0,inf,Stretch (over 2x last year),Tete Mensa-Annan,Sales Representative
+293,2020,1448208.54,4500000.0,11,0.3218,Below target,5000000.0,736002.61,6.7935,Stretch (over 2x last year),Tete Mensa-Annan,Sales Representative
+294,2020,174108.33,875000.0,11,0.199,Below target,1025000.0,,,,Syed Abbas,Pacific Sales Manager
+295,2020,1681207.53,1750000.0,11,0.9607,Near target,1950000.0,,,,Rachel Valdez,Sales Representative
+296,2020,1216916.52,785000.0,11,1.5502,On or above target,885000.0,,,,Lynn Tsoflias,Sales Representative

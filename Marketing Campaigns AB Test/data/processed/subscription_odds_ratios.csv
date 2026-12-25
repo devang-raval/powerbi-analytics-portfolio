@@ -1,0 +1,14 @@
+feature,odds_ratio,ci_low,ci_high,p_value
+default_yes or unknown,0.6394,0.5737,0.7126,0.0
+prev_outcome_Said no last time,0.6549,0.5923,0.7242,0.0
+euribor_pct,0.6672,0.6523,0.6826,0.0
+calls_this_campaign,0.9439,0.9265,0.9615,0.0
+has_any_loan,0.9585,0.8951,1.0264,0.2253
+age_band_45-54,1.1121,1.0033,1.2327,0.0432
+age_band_25-34,1.2196,1.1201,1.3279,0.0
+student_or_retired,1.367,1.1959,1.5627,0.0
+contact_cellular,1.3914,1.2708,1.5236,0.0
+age_band_55-64,1.4225,1.2484,1.6208,0.0
+age_band_18-24,1.5552,1.2967,1.8653,0.0
+age_band_65+,2.1982,1.7819,2.7116,0.0
+prev_outcome_Said yes last time,5.6081,4.9467,6.3579,0.0

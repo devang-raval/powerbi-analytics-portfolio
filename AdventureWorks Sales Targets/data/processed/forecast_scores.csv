@@ -1,0 +1,5 @@
+model,wape,mape,bias_pct,wape_latest_origin,bias_latest_origin,origins,selected
+Trend + quarter rhythm,0.2115,0.2214,0.002,0.2057,-0.0288,4,True
+Seasonal naive,0.2384,0.2436,-0.2384,0.2278,-0.2278,4,False
+Holt-Winters,0.3069,0.2806,-0.2952,0.2604,-0.2447,4,False
+Naive x growth,0.5785,0.5676,0.5784,0.3698,0.3698,4,False

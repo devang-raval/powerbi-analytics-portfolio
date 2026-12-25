@@ -1,0 +1,85 @@
+date,model,actual,forecast
+2018-05-04,Seasonal naive (repeat last week),42.0,53.0
+2018-05-05,Seasonal naive (repeat last week),21.0,28.0
+2018-05-06,Seasonal naive (repeat last week),18.0,19.0
+2018-05-07,Seasonal naive (repeat last week),60.0,53.0
+2018-05-08,Seasonal naive (repeat last week),66.0,25.0
+2018-05-09,Seasonal naive (repeat last week),51.0,93.0
+2018-05-10,Seasonal naive (repeat last week),52.0,51.0
+2018-05-11,Seasonal naive (repeat last week),26.0,53.0
+2018-05-12,Seasonal naive (repeat last week),23.0,28.0
+2018-05-13,Seasonal naive (repeat last week),10.0,19.0
+2018-05-14,Seasonal naive (repeat last week),61.0,53.0
+2018-05-15,Seasonal naive (repeat last week),76.0,25.0
+2018-05-16,Seasonal naive (repeat last week),47.0,93.0
+2018-05-17,Seasonal naive (repeat last week),35.0,51.0
+2018-05-18,Seasonal naive (repeat last week),40.0,53.0
+2018-05-19,Seasonal naive (repeat last week),18.0,28.0
+2018-05-20,Seasonal naive (repeat last week),27.0,19.0
+2018-05-21,Seasonal naive (repeat last week),61.0,53.0
+2018-05-22,Seasonal naive (repeat last week),59.0,25.0
+2018-05-23,Seasonal naive (repeat last week),45.0,93.0
+2018-05-24,Seasonal naive (repeat last week),54.0,51.0
+2018-05-25,Seasonal naive (repeat last week),50.0,53.0
+2018-05-26,Seasonal naive (repeat last week),23.0,28.0
+2018-05-27,Seasonal naive (repeat last week),19.0,19.0
+2018-05-28,Seasonal naive (repeat last week),57.0,53.0
+2018-05-29,Seasonal naive (repeat last week),37.0,25.0
+2018-05-30,Seasonal naive (repeat last week),30.0,93.0
+2018-05-31,Seasonal naive (repeat last week),26.0,51.0
+2018-05-04,4-week weekday average,42.0,46.5
+2018-05-05,4-week weekday average,21.0,21.5
+2018-05-06,4-week weekday average,18.0,19.25
+2018-05-07,4-week weekday average,60.0,52.5
+2018-05-08,4-week weekday average,66.0,44.25
+2018-05-09,4-week weekday average,51.0,69.0
+2018-05-10,4-week weekday average,52.0,57.25
+2018-05-11,4-week weekday average,26.0,46.5
+2018-05-12,4-week weekday average,23.0,21.5
+2018-05-13,4-week weekday average,10.0,19.25
+2018-05-14,4-week weekday average,61.0,52.5
+2018-05-15,4-week weekday average,76.0,44.25
+2018-05-16,4-week weekday average,47.0,69.0
+2018-05-17,4-week weekday average,35.0,57.25
+2018-05-18,4-week weekday average,40.0,46.5
+2018-05-19,4-week weekday average,18.0,21.5
+2018-05-20,4-week weekday average,27.0,19.25
+2018-05-21,4-week weekday average,61.0,52.5
+2018-05-22,4-week weekday average,59.0,44.25
+2018-05-23,4-week weekday average,45.0,69.0
+2018-05-24,4-week weekday average,54.0,57.25
+2018-05-25,4-week weekday average,50.0,46.5
+2018-05-26,4-week weekday average,23.0,21.5
+2018-05-27,4-week weekday average,19.0,19.25
+2018-05-28,4-week weekday average,57.0,52.5
+2018-05-29,4-week weekday average,37.0,44.25
+2018-05-30,4-week weekday average,30.0,69.0
+2018-05-31,4-week weekday average,26.0,57.25
+2018-05-04,ETS (damped trend + weekly seasonality),42.0,44.2519574642248
+2018-05-05,ETS (damped trend + weekly seasonality),21.0,23.17386294441176
+2018-05-06,ETS (damped trend + weekly seasonality),18.0,23.880571084585313
+2018-05-07,ETS (damped trend + weekly seasonality),60.0,56.637896844003436
+2018-05-08,ETS (damped trend + weekly seasonality),66.0,51.64370699520821
+2018-05-09,ETS (damped trend + weekly seasonality),51.0,59.782865199301256
+2018-05-10,ETS (damped trend + weekly seasonality),52.0,52.78304512084764
+2018-05-11,ETS (damped trend + weekly seasonality),26.0,44.66193088258918
+2018-05-12,ETS (damped trend + weekly seasonality),23.0,23.501841679103265
+2018-05-13,ETS (damped trend + weekly seasonality),10.0,24.14295407233852
+2018-05-14,ETS (damped trend + weekly seasonality),61.0,56.847803234206
+2018-05-15,ETS (damped trend + weekly seasonality),76.0,51.811632107370265
+2018-05-16,ETS (damped trend + weekly seasonality),47.0,59.917205289030896
+2018-05-17,ETS (damped trend + weekly seasonality),35.0,52.89051719263135
+2018-05-18,ETS (damped trend + weekly seasonality),40.0,44.74790854001615
+2018-05-19,ETS (damped trend + weekly seasonality),18.0,23.57062380504484
+2018-05-20,ETS (damped trend + weekly seasonality),27.0,24.197979773091774
+2018-05-21,ETS (damped trend + weekly seasonality),61.0,56.8918237948086
+2018-05-22,ETS (damped trend + weekly seasonality),59.0,51.84684855585235
+2018-05-23,ETS (damped trend + weekly seasonality),45.0,59.94537844781656
+2018-05-24,ETS (damped trend + weekly seasonality),54.0,52.91305571965988
+2018-05-25,ETS (damped trend + weekly seasonality),50.0,44.76593936163897
+2018-05-26,ETS (damped trend + weekly seasonality),23.0,23.585048462343096
+2018-05-27,ETS (damped trend + weekly seasonality),19.0,24.209519498930383
+2018-05-28,ETS (damped trend + weekly seasonality),57.0,56.90105557547949
+2018-05-29,ETS (damped trend + weekly seasonality),37.0,51.854233980389054
+2018-05-30,ETS (damped trend + weekly seasonality),30.0,59.95128678744592
+2018-05-31,ETS (damped trend + weekly seasonality),26.0,52.917782391363374

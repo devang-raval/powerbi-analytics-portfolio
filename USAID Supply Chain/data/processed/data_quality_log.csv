@@ -1,0 +1,21 @@
+rule_id,check,rows_affected,action,impact
+DQ-01,File encoding and line endings,10324,UTF-8 with a byte-order mark and CR-only (old Mac) line endings. Read with the BOM stripped and CR as the row separator; the Power Query in this project does the same,Medium
+DQ-02,Delivery dates as '2-Jun-06' text,30972,Parsed with an explicit day-month-year format; none failed,Low
+DQ-03,'PQ First Sent to Client Date' mixes US dates with text,2681,"Dates are '9/11/14' (month/day/year), a different format from the delivery dates. Text placeholders ('Pre-PQ Process', 'Date Not Captured') become blank dates with a status column, so they never get read as a date or as zero",Medium
+DQ-04,'PO Sent to Vendor Date' mixes US dates with text,5732,"Dates are '9/11/14' (month/day/year), a different format from the delivery dates. Text placeholders ('N/A - From RDC', 'Date Not Captured') become blank dates with a status column, so they never get read as a date or as zero",Medium
+DQ-05,Quotes didn't exist before 2009,2476,"'Pre-PQ Process' lines are all scheduled by Nov 2009; quoted lines start in Jul 2009. A process change, not missing data. Kept, flagged by the status",Low
+DQ-06,Freight and weight as 'See DN-304 (ID#:10589)',2445,"Every reference points to a line in the same shipment (100%), and weight references point to the same line as freight (100%). So freight and weight are shipment-level numbers stored on one 'anchor' line. No shipment has more than 1 numeric freight value. Resolved to the shipment; summing the raw column would count nothing for 2,445 lines, and copying the value to each line would double count",High
+DQ-07,Freight 'Included in Commodity Cost',1442,"Not zero: the vendor delivered and folded freight into the price (78% are DDP terms). Freight left blank, status kept, and these shipments are excluded from freight-rate analysis. Treating the text as 0 would make DDP look free",High
+DQ-08,Freight 'Invoiced Separately',239,Freight exists but isn't in this file. Left blank with its status,Low
+DQ-09,Weight 'Captured Separately',1507,Weight not in this file. Left blank with its status,Low
+DQ-10,Zero weight,1,Set to blank: a shipment with freight can't weigh 0 kg,Low
+DQ-11,Implausible shipment weights,64,"Recorded weight compared with packs × that product's median kg per pack (from single-line shipments). 64 shipments are over 10x or under 1/10 of the expected weight, e.g. ASN-161: 857,354 kg recorded where the packs should weigh about 1,040 kg. Kept, flagged, and left out of cost-per-kg rates",Medium
+DQ-12,Blank insurance,287,"All in [2006, 2007]: insurance wasn't recorded in the first two years. Left blank, not zero",Low
+DQ-13,Shipment mode 'N/A',360,Renamed 'Not recorded' and kept as its own group,Low
+DQ-14,Line value = packs × pack price,10324,"Holds on 100.0% of lines. Pack price = unit price × units holds on only 86%: unit price is rounded to cents (many are $0.01-0.04), so pack price is the one to use",Low
+DQ-15,Lines with zero value,17,Kept and flagged (likely donated or replacement stock). Excluded from freight-as-%-of-value,Low
+DQ-16,Lines identical except for their ID,8,4 pairs. Kept: they sit in the same shipment with different line IDs and could be genuinely split lines. Too few to move any number,Low
+DQ-17,Delivery recorded before it happened,3,Off by a day at most. Delivered date used throughout,Low
+DQ-18,Shipments with more than one scheduled date,10,Lines keep their own schedule; the shipment uses its earliest scheduled date (the first promise),Low
+DQ-19,Delivered 90+ days before schedule,224,"Up to 372 days early. Almost certainly a stale or mis-keyed schedule, not a fast delivery. Kept and flagged; they count as on time but are excluded from average-delay figures",Medium
+DQ-20,Direct-drop deliveries land exactly on the scheduled day,4256,"87% of direct-from-vendor lines arrive on the exact scheduled day, against 38% from the regional warehouses. For international air freight that's not believable: the schedule is often set or revised to the delivery date. So direct-drop on-time rates are an upper bound. Not changed (there's nothing to change it to), but every late-rate is reported by route and the model is checked on warehouse shipments on their own (step 5)",High

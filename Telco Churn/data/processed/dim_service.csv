@@ -1,0 +1,10 @@
+service,service_group,service_sort
+Phone line,Phone,1
+Multiple lines,Phone,2
+Internet,Internet,3
+Online security,Protective add-on,4
+Online backup,Protective add-on,5
+Device protection,Protective add-on,6
+Tech support,Protective add-on,7
+Streaming TV,Streaming,8
+Streaming movies,Streaming,9

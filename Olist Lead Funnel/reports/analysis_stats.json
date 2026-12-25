@@ -1,0 +1,613 @@
+{
+  "funnel": {
+    "leads_2018": 5998,
+    "won_2018": 781,
+    "conversion_2018": 0.1302,
+    "rated_sellers": 667,
+    "active_90d": 293,
+    "activation_rate": 0.4393,
+    "high_value": 67,
+    "high_value_gmv_share": 0.8081
+  },
+  "cohorts": {
+    "2017-07": 0.0084,
+    "2017-08": 0.0233,
+    "2017-09": 0.0224,
+    "2017-10": 0.0337,
+    "2017-11": 0.0404,
+    "2017-12": 0.055,
+    "2018-01": 0.1332,
+    "2018-02": 0.1449,
+    "2018-03": 0.1422,
+    "2018-04": 0.1354,
+    "2018-05": 0.0998
+  },
+  "channel_conversion": [
+    {
+      "origin_name": "Unattributed",
+      "n": 861,
+      "k": 181,
+      "rate": 0.2102,
+      "ci_low": 0.1843,
+      "ci_high": 0.2387
+    },
+    {
+      "origin_name": "Paid Search",
+      "n": 1182,
+      "k": 175,
+      "rate": 0.1481,
+      "ci_low": 0.1289,
+      "ci_high": 0.1694
+    },
+    {
+      "origin_name": "Organic Search",
+      "n": 1736,
+      "k": 255,
+      "rate": 0.1469,
+      "ci_low": 0.131,
+      "ci_high": 0.1643
+    },
+    {
+      "origin_name": "Direct",
+      "n": 380,
+      "k": 54,
+      "rate": 0.1421,
+      "ci_low": 0.1106,
+      "ci_high": 0.1808
+    },
+    {
+      "origin_name": "Referral",
+      "n": 211,
+      "k": 24,
+      "rate": 0.1137,
+      "ci_low": 0.0776,
+      "ci_high": 0.1637
+    },
+    {
+      "origin_name": "Other Publicity",
+      "n": 41,
+      "k": 3,
+      "rate": 0.0732,
+      "ci_low": 0.0252,
+      "ci_high": 0.1943
+    },
+    {
+      "origin_name": "Display",
+      "n": 75,
+      "k": 5,
+      "rate": 0.0667,
+      "ci_low": 0.0288,
+      "ci_high": 0.1468
+    },
+    {
+      "origin_name": "Social",
+      "n": 1051,
+      "k": 66,
+      "rate": 0.0628,
+      "ci_low": 0.0497,
+      "ci_high": 0.0791
+    },
+    {
+      "origin_name": "Email",
+      "n": 347,
+      "k": 14,
+      "rate": 0.0403,
+      "ci_low": 0.0242,
+      "ci_high": 0.0666
+    },
+    {
+      "origin_name": "Other",
+      "n": 114,
+      "k": 4,
+      "rate": 0.0351,
+      "ci_low": 0.0137,
+      "ci_high": 0.0868
+    }
+  ],
+  "channel_chi2": {
+    "chi2": 137.11,
+    "dof": 9,
+    "p_value": 4.07e-25
+  },
+  "channel_group_activation": [
+    {
+      "channel_group": "Paid Media",
+      "n": 155,
+      "k": 82,
+      "rate": 0.529,
+      "ci_low": 0.4507,
+      "ci_high": 0.606
+    },
+    {
+      "channel_group": "Social",
+      "n": 55,
+      "k": 24,
+      "rate": 0.4364,
+      "ci_low": 0.3137,
+      "ci_high": 0.5673
+    },
+    {
+      "channel_group": "Organic & Owned",
+      "n": 288,
+      "k": 119,
+      "rate": 0.4132,
+      "ci_low": 0.3578,
+      "ci_high": 0.4708
+    },
+    {
+      "channel_group": "Unattributed",
+      "n": 165,
+      "k": 67,
+      "rate": 0.4061,
+      "ci_low": 0.3341,
+      "ci_high": 0.4823
+    },
+    {
+      "channel_group": "Other",
+      "n": 4,
+      "k": 1,
+      "rate": 0.25,
+      "ci_low": 0.0456,
+      "ci_high": 0.6994
+    }
+  ],
+  "channel_group_activation_chi2": {
+    "chi2": 7.19,
+    "dof": 4,
+    "p_value": 0.126
+  },
+  "unattributed_vs_rest": {
+    "rate_unattributed": 0.2102,
+    "rate_rest": 0.1168,
+    "share_of_leads": 0.1435,
+    "share_of_wins": 0.2318,
+    "p_value": 7.24e-14
+  },
+  "landing_pages": {
+    "pages": 407,
+    "top10_lead_share": 0.6009,
+    "pages_for_80pct": 41,
+    "top10_conversion": 0.1529,
+    "rest_conversion": 0.0961,
+    "top10_rates": {
+      "LP-001": 0.217,
+      "LP-002": 0.23,
+      "LP-003": 0.0545,
+      "LP-005": 0.1618,
+      "LP-004": 0.085,
+      "LP-006": 0.2155,
+      "LP-007": 0.0893,
+      "LP-008": 0.0421,
+      "LP-009": 0.1136,
+      "LP-010": 0.0354
+    }
+  },
+  "close_speed_activation": [
+    {
+      "close_speed": "1. Within a week",
+      "n": 280,
+      "k": 131,
+      "rate": 0.4679,
+      "ci_low": 0.4102,
+      "ci_high": 0.5263
+    },
+    {
+      "close_speed": "2. 8-30 days",
+      "n": 254,
+      "k": 111,
+      "rate": 0.437,
+      "ci_low": 0.3774,
+      "ci_high": 0.4985
+    },
+    {
+      "close_speed": "3. 31-90 days",
+      "n": 103,
+      "k": 40,
+      "rate": 0.3883,
+      "ci_low": 0.2999,
+      "ci_high": 0.4849
+    },
+    {
+      "close_speed": "4. 90+ days",
+      "n": 30,
+      "k": 11,
+      "rate": 0.3667,
+      "ci_low": 0.2187,
+      "ci_high": 0.5449
+    }
+  ],
+  "close_speed_chi2": {
+    "chi2": 2.66,
+    "dof": 3,
+    "p_value": 0.447
+  },
+  "days_to_close": {
+    "median": 14.0,
+    "p75": 54.75
+  },
+  "segment_activation": [
+    {
+      "business_segment": "Household Utilities",
+      "n": 59,
+      "k": 36,
+      "rate": 0.6102,
+      "ci_low": 0.4827,
+      "ci_high": 0.7242
+    },
+    {
+      "business_segment": "Audio Video Electronics",
+      "n": 45,
+      "k": 25,
+      "rate": 0.5556,
+      "ci_low": 0.4118,
+      "ci_high": 0.6906
+    },
+    {
+      "business_segment": "Sports Leisure",
+      "n": 22,
+      "k": 12,
+      "rate": 0.5455,
+      "ci_low": 0.3466,
+      "ci_high": 0.7308
+    },
+    {
+      "business_segment": "Pet",
+      "n": 26,
+      "k": 14,
+      "rate": 0.5385,
+      "ci_low": 0.3546,
+      "ci_high": 0.7124
+    },
+    {
+      "business_segment": "Health Beauty",
+      "n": 77,
+      "k": 36,
+      "rate": 0.4675,
+      "ci_low": 0.3603,
+      "ci_high": 0.5779
+    },
+    {
+      "business_segment": "Construction Tools House Garden",
+      "n": 54,
+      "k": 23,
+      "rate": 0.4259,
+      "ci_low": 0.3033,
+      "ci_high": 0.5584
+    },
+    {
+      "business_segment": "Computers",
+      "n": 25,
+      "k": 10,
+      "rate": 0.4,
+      "ci_low": 0.234,
+      "ci_high": 0.5926
+    },
+    {
+      "business_segment": "Car Accessories",
+      "n": 64,
+      "k": 23,
+      "rate": 0.3594,
+      "ci_low": 0.2529,
+      "ci_high": 0.4818
+    },
+    {
+      "business_segment": "Home Decor",
+      "n": 84,
+      "k": 29,
+      "rate": 0.3452,
+      "ci_low": 0.2523,
+      "ci_high": 0.4517
+    },
+    {
+      "business_segment": "Food Drink",
+      "n": 20,
+      "k": 6,
+      "rate": 0.3,
+      "ci_low": 0.1455,
+      "ci_high": 0.519
+    },
+    {
+      "business_segment": "Food Supplement",
+      "n": 21,
+      "k": 6,
+      "rate": 0.2857,
+      "ci_low": 0.1381,
+      "ci_high": 0.4996
+    }
+  ],
+  "lead_type_activation": [
+    {
+      "lead_type": "Online Big",
+      "n": 100,
+      "k": 64,
+      "rate": 0.64,
+      "ci_low": 0.5424,
+      "ci_high": 0.7273
+    },
+    {
+      "lead_type": "Online Medium",
+      "n": 270,
+      "k": 126,
+      "rate": 0.4667,
+      "ci_low": 0.408,
+      "ci_high": 0.5262
+    },
+    {
+      "lead_type": "Online Small",
+      "n": 63,
+      "k": 25,
+      "rate": 0.3968,
+      "ci_low": 0.2853,
+      "ci_high": 0.5202
+    },
+    {
+      "lead_type": "Online Beginner",
+      "n": 43,
+      "k": 16,
+      "rate": 0.3721,
+      "ci_low": 0.2438,
+      "ci_high": 0.5214
+    },
+    {
+      "lead_type": "Industry",
+      "n": 92,
+      "k": 32,
+      "rate": 0.3478,
+      "ci_low": 0.2584,
+      "ci_high": 0.4495
+    },
+    {
+      "lead_type": "Offline",
+      "n": 83,
+      "k": 22,
+      "rate": 0.2651,
+      "ci_low": 0.182,
+      "ci_high": 0.3689
+    }
+  ],
+  "lead_type_chi2": {
+    "chi2": 31.8,
+    "dof": 5,
+    "p_value": 6.52e-06
+  },
+  "behaviour_activation": [
+    {
+      "behaviour_primary": "Cat",
+      "n": 326,
+      "k": 150,
+      "rate": 0.4601,
+      "ci_low": 0.4068,
+      "ci_high": 0.5144
+    },
+    {
+      "behaviour_primary": "Wolf",
+      "n": 59,
+      "k": 27,
+      "rate": 0.4576,
+      "ci_low": 0.337,
+      "ci_high": 0.5834
+    },
+    {
+      "behaviour_primary": "Not Profiled",
+      "n": 166,
+      "k": 70,
+      "rate": 0.4217,
+      "ci_low": 0.3492,
+      "ci_high": 0.4977
+    },
+    {
+      "behaviour_primary": "Eagle",
+      "n": 101,
+      "k": 41,
+      "rate": 0.4059,
+      "ci_low": 0.3153,
+      "ci_high": 0.5035
+    },
+    {
+      "behaviour_primary": "Shark",
+      "n": 15,
+      "k": 5,
+      "rate": 0.3333,
+      "ci_low": 0.1518,
+      "ci_high": 0.5829
+    }
+  ],
+  "behaviour_chi2": {
+    "chi2": 2.0,
+    "dof": 4,
+    "p_value": 0.735
+  },
+  "sr_activation": [
+    {
+      "sr": "SR-15",
+      "n": 17,
+      "k": 10,
+      "rate": 0.5882,
+      "ci_low": 0.3601,
+      "ci_high": 0.7839
+    },
+    {
+      "sr": "SR-02",
+      "n": 68,
+      "k": 36,
+      "rate": 0.5294,
+      "ci_low": 0.4124,
+      "ci_high": 0.6433
+    },
+    {
+      "sr": "SR-01",
+      "n": 116,
+      "k": 60,
+      "rate": 0.5172,
+      "ci_low": 0.4272,
+      "ci_high": 0.6062
+    },
+    {
+      "sr": "SR-04",
+      "n": 52,
+      "k": 24,
+      "rate": 0.4615,
+      "ci_low": 0.3334,
+      "ci_high": 0.595
+    },
+    {
+      "sr": "SR-09",
+      "n": 40,
+      "k": 18,
+      "rate": 0.45,
+      "ci_low": 0.3071,
+      "ci_high": 0.6017
+    },
+    {
+      "sr": "SR-07",
+      "n": 55,
+      "k": 24,
+      "rate": 0.4364,
+      "ci_low": 0.3137,
+      "ci_high": 0.5673
+    },
+    {
+      "sr": "SR-08",
+      "n": 40,
+      "k": 17,
+      "rate": 0.425,
+      "ci_low": 0.2851,
+      "ci_high": 0.5781
+    },
+    {
+      "sr": "SR-11",
+      "n": 32,
+      "k": 13,
+      "rate": 0.4062,
+      "ci_low": 0.2552,
+      "ci_high": 0.5774
+    },
+    {
+      "sr": "SR-03",
+      "n": 67,
+      "k": 25,
+      "rate": 0.3731,
+      "ci_low": 0.2672,
+      "ci_high": 0.4928
+    },
+    {
+      "sr": "SR-10",
+      "n": 36,
+      "k": 13,
+      "rate": 0.3611,
+      "ci_low": 0.2248,
+      "ci_high": 0.5243
+    },
+    {
+      "sr": "SR-05",
+      "n": 54,
+      "k": 18,
+      "rate": 0.3333,
+      "ci_low": 0.2224,
+      "ci_high": 0.4664
+    },
+    {
+      "sr": "SR-06",
+      "n": 42,
+      "k": 14,
+      "rate": 0.3333,
+      "ci_low": 0.2101,
+      "ci_high": 0.4845
+    },
+    {
+      "sr": "SR-14",
+      "n": 24,
+      "k": 7,
+      "rate": 0.2917,
+      "ci_low": 0.1491,
+      "ci_high": 0.4917
+    }
+  ],
+  "sr_chi2": {
+    "chi2": 15.48,
+    "dof": 12,
+    "p_value": 0.216
+  },
+  "first_sale": {
+    "median_days": 44.0,
+    "p25": 22.0,
+    "p75": 72.0,
+    "share_after_30d": 0.6517
+  },
+  "gmv_concentration": {
+    "top10pct_sellers_share": 0.6528,
+    "median_gmv_active": 329.99,
+    "mean_gmv_active": 1192.36,
+    "max_gmv": 78283.52
+  },
+  "weekday_leads": {
+    "Monday": 1148,
+    "Tuesday": 1063,
+    "Wednesday": 1149,
+    "Thursday": 1021,
+    "Friday": 825,
+    "Saturday": 395,
+    "Sunday": 397
+  },
+  "weekday_conversion_chi2": {
+    "chi2": 8.7,
+    "dof": 6,
+    "p_value": 0.191
+  },
+  "lead_tiers": [
+    {
+      "tier": "Hot",
+      "leads": 468,
+      "won": 106,
+      "conversion": 0.2265,
+      "lift_vs_average": 1.9212,
+      "share_of_wins": 0.3387,
+      "test_auc": 0.677
+    },
+    {
+      "tier": "Warm",
+      "leads": 687,
+      "won": 109,
+      "conversion": 0.1587,
+      "lift_vs_average": 1.3458,
+      "share_of_wins": 0.3482,
+      "test_auc": 0.677
+    },
+    {
+      "tier": "Cold",
+      "leads": 1500,
+      "won": 98,
+      "conversion": 0.0653,
+      "lift_vs_average": 0.5542,
+      "share_of_wins": 0.3131,
+      "test_auc": 0.677
+    }
+  ],
+  "forecast_weekly_base": 283.9,
+  "backtest": [
+    {
+      "model": "ETS (damped trend + weekly seasonality)",
+      "wape_daily": 0.2234,
+      "mape_weekly": 0.147,
+      "bias_pct": 0.106,
+      "holdout_start": "2018-05-04",
+      "holdout_end": "2018-05-31"
+    },
+    {
+      "model": "4-week weekday average",
+      "wape_daily": 0.291,
+      "mape_weekly": 0.1328,
+      "bias_pct": 0.0944,
+      "holdout_start": "2018-05-04",
+      "holdout_end": "2018-05-31"
+    },
+    {
+      "model": "Seasonal naive (repeat last week)",
+      "wape_daily": 0.448,
+      "mape_weekly": 0.1854,
+      "bias_pct": 0.1358,
+      "holdout_start": "2018-05-04",
+      "holdout_end": "2018-05-31"
+    }
+  ]
+}

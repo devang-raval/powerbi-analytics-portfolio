@@ -1,0 +1,93 @@
+date,opened,opened_1,opened_2,opened_3,opened_4,resolved,backlog_end_of_day,sla_met_rate,day_type,dow,period
+2016-03-01,315,10,11,274,20,91,395,0.654,Working day,Tue,Stabilisation
+2016-03-02,465,11,15,413,26,186,674,0.4301,Working day,Wed,Stabilisation
+2016-03-03,392,11,8,332,41,241,825,0.3954,Working day,Thu,Stabilisation
+2016-03-04,388,4,4,361,19,219,994,0.2758,Working day,Fri,Stabilisation
+2016-03-05,35,0,3,24,8,17,1003,0.4571,Weekend,Sat,Stabilisation
+2016-03-06,56,0,1,55,0,23,1028,0.0179,Weekend,Sun,Stabilisation
+2016-03-07,607,0,5,575,27,237,1383,0.0494,Working day,Mon,Stabilisation
+2016-03-08,434,1,1,415,17,256,1555,0.0484,Working day,Tue,Stabilisation
+2016-03-09,340,1,3,322,14,311,1568,0.0441,Working day,Wed,Stabilisation
+2016-03-10,312,2,5,297,8,249,1628,0.0256,Working day,Thu,Stabilisation
+2016-03-11,329,2,4,315,8,245,1711,0.0395,Working day,Fri,Stabilisation
+2016-03-12,29,0,0,29,0,32,1708,0.0,Weekend,Sat,Stabilisation
+2016-03-13,22,1,0,20,1,13,1717,0.0455,Weekend,Sun,Stabilisation
+2016-03-14,459,1,6,435,17,320,1856,0.0392,Working day,Mon,Stabilisation
+2016-03-15,382,4,0,368,10,267,1971,0.0524,Working day,Tue,Stabilisation
+2016-03-16,372,1,4,357,10,272,2071,0.5403,Working day,Wed,Stabilisation
+2016-03-17,334,5,6,318,5,425,1980,0.5539,Working day,Thu,Stabilisation
+2016-03-18,334,4,7,319,4,325,1989,0.5389,Working day,Fri,Stabilisation
+2016-03-19,44,0,0,41,3,59,1974,0.7727,Weekend,Sat,Stabilisation
+2016-03-20,50,1,0,49,0,25,1999,0.84,Weekend,Sun,Stabilisation
+2016-03-21,438,4,3,426,5,318,2119,0.6461,Working day,Mon,Stabilisation
+2016-03-22,325,1,1,317,6,477,1967,0.5815,Working day,Tue,Stabilisation
+2016-03-23,364,0,3,356,5,395,1936,0.533,Working day,Wed,Stabilisation
+2016-03-24,379,1,6,348,24,323,1775,0.562,Working day,Thu,Stabilisation
+2016-03-25,55,0,0,53,2,46,1777,0.7273,Holiday,Fri,Stabilisation
+2016-03-26,73,0,1,72,0,68,1734,0.8356,Weekend,Sat,Stabilisation
+2016-03-27,52,0,1,49,2,24,1743,0.8654,Weekend,Sun,Stabilisation
+2016-03-28,497,0,0,485,12,341,1859,0.7002,Working day,Mon,Steady state
+2016-03-29,376,5,5,359,7,383,1794,0.6809,Working day,Tue,Steady state
+2016-03-30,372,3,2,356,11,367,1791,0.6801,Working day,Wed,Steady state
+2016-03-31,365,2,6,348,9,323,1825,0.6849,Working day,Thu,Steady state
+2016-04-01,444,1,3,437,3,387,1872,0.7883,Working day,Fri,Steady state
+2016-04-02,64,1,3,58,2,48,1797,0.8906,Weekend,Sat,Steady state
+2016-04-03,56,0,3,53,0,31,1749,0.7857,Weekend,Sun,Steady state
+2016-04-04,456,0,0,442,14,457,1683,0.8026,Working day,Mon,Steady state
+2016-04-05,406,3,1,391,11,465,1553,0.7635,Working day,Tue,Steady state
+2016-04-06,373,2,0,363,8,407,1468,0.6702,Working day,Wed,Steady state
+2016-04-07,357,4,1,349,3,382,1443,0.7283,Working day,Thu,Steady state
+2016-04-08,338,0,1,334,3,318,1461,0.787,Working day,Fri,Steady state
+2016-04-09,39,0,0,39,0,18,1474,0.8205,Weekend,Sat,Steady state
+2016-04-10,39,0,0,37,2,21,1467,0.8718,Weekend,Sun,Steady state
+2016-04-11,383,1,7,362,13,379,1457,0.812,Working day,Mon,Steady state
+2016-04-12,397,2,1,390,4,380,1463,0.7935,Working day,Tue,Steady state
+2016-04-13,377,5,3,358,11,377,1448,0.7692,Working day,Wed,Steady state
+2016-04-14,371,1,1,359,10,387,1428,0.7601,Working day,Thu,Steady state
+2016-04-15,396,0,2,389,5,407,1417,0.8157,Working day,Fri,Steady state
+2016-04-16,42,0,1,40,1,24,1413,0.9048,Weekend,Sat,Steady state
+2016-04-17,29,0,0,28,1,16,1404,0.7241,Weekend,Sun,Steady state
+2016-04-18,424,0,6,415,3,398,1405,0.7193,Working day,Mon,Steady state
+2016-04-19,328,5,6,311,6,365,1346,0.6738,Working day,Tue,Steady state
+2016-04-20,434,7,58,363,6,413,1344,0.5392,Working day,Wed,Steady state
+2016-04-21,43,0,3,39,1,37,1348,0.5814,Holiday,Thu,Steady state
+2016-04-22,100,0,0,99,1,73,1375,0.77,Bridge day,Fri,Steady state
+2016-04-23,51,1,4,46,0,30,1378,0.8627,Weekend,Sat,Steady state
+2016-04-24,21,0,1,19,1,13,1367,0.7143,Weekend,Sun,Steady state
+2016-04-25,445,4,2,435,4,462,1339,0.8607,Working day,Mon,Steady state
+2016-04-26,333,4,2,326,1,348,1322,0.8288,Working day,Tue,Steady state
+2016-04-27,361,3,4,330,24,337,1343,0.7756,Working day,Wed,Steady state
+2016-04-28,401,4,1,394,2,408,1330,0.7631,Working day,Thu,Steady state
+2016-04-29,363,1,2,358,2,379,1315,0.865,Working day,Fri,Steady state
+2016-04-30,63,0,1,62,0,27,1340,0.8889,Weekend,Sat,Steady state
+2016-05-01,80,3,0,73,4,49,1348,0.85,Holiday,Sun,Steady state
+2016-05-02,478,1,2,452,23,424,1361,0.8368,Working day,Mon,Steady state
+2016-05-03,353,4,4,334,11,384,1318,0.7847,Working day,Tue,Steady state
+2016-05-04,368,2,2,350,14,345,1327,0.7364,Working day,Wed,Steady state
+2016-05-05,403,3,3,386,11,354,1368,0.7246,Working day,Thu,Steady state
+2016-05-06,350,5,3,329,13,340,1374,0.7514,Working day,Fri,Steady state
+2016-05-07,70,1,2,66,1,34,1375,0.8,Weekend,Sat,Steady state
+2016-05-08,42,0,2,39,1,18,1374,0.881,Weekend,Sun,Steady state
+2016-05-09,345,0,2,322,21,306,1388,0.8,Working day,Mon,Steady state
+2016-05-10,308,4,2,288,14,283,1398,0.7175,Working day,Tue,Steady state
+2016-05-11,359,1,7,347,4,312,1433,0.6769,Working day,Wed,Steady state
+2016-05-12,335,1,1,327,6,393,1372,0.803,Working day,Thu,Steady state
+2016-05-13,302,0,5,288,9,305,1362,0.8278,Working day,Fri,Steady state
+2016-05-14,45,1,3,41,0,17,1378,0.8222,Weekend,Sat,Steady state
+2016-05-15,42,1,1,40,0,17,1387,0.8571,Weekend,Sun,Steady state
+2016-05-16,399,5,1,385,8,416,1358,0.8321,Working day,Mon,Steady state
+2016-05-17,363,1,2,351,9,331,1380,0.8017,Working day,Tue,Steady state
+2016-05-18,353,4,7,340,2,345,1380,0.7224,Working day,Wed,Steady state
+2016-05-19,284,2,3,268,11,327,1332,0.7711,Working day,Thu,Steady state
+2016-05-20,312,2,7,301,2,334,1308,0.8173,Working day,Fri,Steady state
+2016-05-21,40,0,1,38,1,24,1312,0.925,Weekend,Sat,Steady state
+2016-05-22,28,1,0,27,0,16,1310,0.8929,Weekend,Sun,Steady state
+2016-05-23,386,2,2,374,8,406,1234,0.7927,Working day,Mon,Steady state
+2016-05-24,271,0,3,258,10,255,1243,0.6605,Working day,Tue,Steady state
+2016-05-25,287,3,3,263,18,303,1220,0.6551,Working day,Wed,Steady state
+2016-05-26,73,0,2,71,0,49,1244,0.7945,Holiday,Thu,Steady state
+2016-05-27,81,0,0,66,15,73,1248,0.9136,Bridge day,Fri,Steady state
+2016-05-28,41,0,1,40,0,21,1254,0.8537,Weekend,Sat,Steady state
+2016-05-29,38,0,0,38,0,21,1259,0.8947,Weekend,Sun,Steady state
+2016-05-30,372,3,3,354,12,333,1289,0.8172,Working day,Mon,Steady state
+2016-05-31,300,6,7,281,6,315,1272,0.7733,Working day,Tue,Steady state

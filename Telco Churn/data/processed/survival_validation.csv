@@ -1,0 +1,5 @@
+contract,test_customers,actual_churners,expected_churners,error_pct
+Month-to-month,1030,447,435.4,-0.025950782997762878
+One year,377,45,41.6,-0.07555555555555549
+Two year,408,11,10.8,-0.018181818181818077
+All,1815,503,487.8,-0.030218687872763383

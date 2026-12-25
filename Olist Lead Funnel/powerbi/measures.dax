@@ -1,0 +1,308 @@
+// Olist Lead Funnel - DAX
+// Calculated tables first, then the measures, which sit in a table called _Measures.
+
+
+// Calculated table: Date
+// Spans the lead history plus the 8-week forecast. Mark as date table.
+Date =
+VAR _start = MIN ( fact_lead[first_contact_date] )
+VAR _end   = MAX ( fact_lead_forecast[date] )
+RETURN
+    ADDCOLUMNS (
+        CALENDAR ( DATE ( YEAR ( _start ), 1, 1 ), DATE ( YEAR ( _end ), 12, 31 ) ),
+        "Year", YEAR ( [Date] ),
+        "Month Start", DATE ( YEAR ( [Date] ), MONTH ( [Date] ), 1 ),
+        "Month", FORMAT ( [Date], "mmm yy" ),
+        "Month Sort", YEAR ( [Date] ) * 100 + MONTH ( [Date] ),
+        "Week Start", [Date] - WEEKDAY ( [Date], 3 ),          // Monday
+        "Weekday", FORMAT ( [Date], "ddd" ),
+        "Weekday Sort", WEEKDAY ( [Date], 2 ),
+        "Period", IF ( [Date] > MAX ( fact_lead[first_contact_date] ), "Forecast", "Actual" )
+    )
+
+
+// Calculated table: Breakdown (field parameter)
+// One bar chart, five ways to slice it. Modeling > New parameter > Fields
+// generates this; shown here so the definition is version-controlled.
+Breakdown = {
+    ( "Channel",        NAMEOF ( dim_origin[origin_name] ),       0 ),
+    ( "Channel group",  NAMEOF ( dim_origin[channel_group] ),     1 ),
+    ( "Landing page",   NAMEOF ( fact_lead[landing_page] ),       2 ),
+    ( "Lead tier",      NAMEOF ( fact_lead[lead_tier] ),          3 ),
+    ( "Contact day",    NAMEOF ( fact_lead[contact_weekday] ),    4 )
+}
+
+
+// Calculated table: Conversion Uplift (what-if parameter)
+// "If sales lifted lead-to-won by X%, what does the next 8 weeks earn?"
+Conversion Uplift = GENERATESERIES ( 0, 0.50, 0.05 )
+// then on that table:
+Conversion Uplift Value = SELECTEDVALUE ( 'Conversion Uplift'[Value], 0 )
+
+
+// Measures
+
+// Funnel
+Leads = COUNTROWS ( fact_lead )
+
+Leads (Valid Cohort) =
+// 2017 leads predate the closed-deal table, so they can't be used for rates
+CALCULATE ( [Leads], fact_lead[is_valid_cohort] = TRUE () )
+
+Won Deals = CALCULATE ( [Leads], fact_lead[is_won] = TRUE () )
+
+Won Deals (Valid Cohort) =
+CALCULATE ( [Won Deals], fact_lead[is_valid_cohort] = TRUE () )
+
+Lead to Won % =
+DIVIDE ( [Won Deals (Valid Cohort)], [Leads (Valid Cohort)] )
+
+Wins by Won Date =
+// The date axis normally means "when the lead arrived". This flips it to "when the deal closed".
+CALCULATE ( [Won Deals], USERELATIONSHIP ( fact_lead[won_date], 'Date'[Date] ) )
+
+Median Days to Close = MEDIAN ( fact_lead[days_to_close] )
+
+Lead to Won % vs Selection Avg (pp) =
+// Positive = this bar beats the average of everything currently selected
+VAR _here = [Lead to Won %]
+VAR _all  = CALCULATE ( [Lead to Won %], ALLSELECTED () )
+RETURN
+    IF ( NOT ISBLANK ( _here ), ( _here - _all ) * 100 )
+
+
+// Statistical confidence (feeds error bars)
+Lead to Won % CI Low =
+// Wilson score interval, 95%. Small channels get wide bars, which is the point.
+VAR _n = [Leads (Valid Cohort)]
+VAR _p = [Lead to Won %]
+VAR _z = 1.96
+VAR _d = 1 + _z ^ 2 / _n
+VAR _c = ( _p + _z ^ 2 / ( 2 * _n ) ) / _d
+VAR _h = _z * SQRT ( _p * ( 1 - _p ) / _n + _z ^ 2 / ( 4 * _n ^ 2 ) ) / _d
+RETURN
+    IF ( _n > 0, _c - _h )
+
+Lead to Won % CI High =
+VAR _n = [Leads (Valid Cohort)]
+VAR _p = [Lead to Won %]
+VAR _z = 1.96
+VAR _d = 1 + _z ^ 2 / _n
+VAR _c = ( _p + _z ^ 2 / ( 2 * _n ) ) / _d
+VAR _h = _z * SQRT ( _p * ( 1 - _p ) / _n + _z ^ 2 / ( 4 * _n ^ 2 ) ) / _d
+RETURN
+    IF ( _n > 0, _c + _h )
+
+Is Significant vs Avg =
+// Flags bars whose interval doesn't include the selection average
+VAR _avg = CALCULATE ( [Lead to Won %], ALLSELECTED () )
+RETURN
+    SWITCH (
+        TRUE (),
+        ISBLANK ( [Lead to Won %] ), BLANK (),
+        [Lead to Won % CI Low] > _avg, "Above average",
+        [Lead to Won % CI High] < _avg, "Below average",
+        "Not distinguishable"
+    )
+
+
+// Attribution
+Unattributed Leads % =
+DIVIDE (
+    CALCULATE ( [Leads (Valid Cohort)], dim_origin[origin_name] = "Unattributed" ),
+    [Leads (Valid Cohort)]
+)
+
+Unattributed Wins % =
+DIVIDE (
+    CALCULATE ( [Won Deals (Valid Cohort)], dim_origin[origin_name] = "Unattributed" ),
+    [Won Deals (Valid Cohort)]
+)
+
+
+// Seller value
+Rated Sellers =
+// Won sellers with a full 90 days of order data after the win
+CALCULATE ( [Won Deals], fact_lead[has_full_window] = TRUE () )
+
+Active Sellers (90d) =
+CALCULATE ( [Rated Sellers], fact_lead[gmv_90d] > 0 )
+
+Seller Activation % = DIVIDE ( [Active Sellers (90d)], [Rated Sellers] )
+
+Dormant Sellers = CALCULATE ( [Won Deals], fact_lead[value_tier] = "Dormant" )
+
+GMV 90d =
+CALCULATE ( SUM ( fact_lead[gmv_90d] ), fact_lead[has_full_window] = TRUE () )
+
+GMV 90d per Won Deal = DIVIDE ( [GMV 90d], [Rated Sellers] )
+
+GMV 90d per Active Seller = DIVIDE ( [GMV 90d], [Active Sellers (90d)] )
+
+High-Value GMV Share =
+DIVIDE ( CALCULATE ( [GMV 90d], fact_lead[value_tier] = "High" ), [GMV 90d] )
+
+Median Days to First Sale = MEDIAN ( fact_lead[days_to_first_sale] )
+
+
+// Seller sales (order grain)
+GMV = CALCULATE ( SUM ( fact_seller_sales[item_price] ), fact_seller_sales[is_revenue] = TRUE () )
+
+Orders = DISTINCTCOUNT ( fact_seller_sales[order_id] )
+
+Avg Order Value = DIVIDE ( [GMV], [Orders] )
+
+GMV from Selected Leads =
+// Virtual relationship: lead-side slicers (channel, rep, tier) reach the sales table
+// through TREATAS, while the date axis keeps meaning "order date".
+VAR _sellers =
+    CALCULATETABLE ( VALUES ( fact_lead[seller_id] ), REMOVEFILTERS ( 'Date' ) )
+RETURN
+    CALCULATE ( [GMV], TREATAS ( _sellers, fact_seller_sales[seller_id] ) )
+
+
+// Lead scoring
+Hot Leads = CALCULATE ( [Leads (Valid Cohort)], fact_lead[lead_tier] = "Hot" )
+
+Share of Wins from Hot + Warm =
+DIVIDE (
+    CALCULATE ( [Won Deals (Valid Cohort)], fact_lead[lead_tier] IN { "Hot", "Warm" } ),
+    [Won Deals (Valid Cohort)]
+)
+
+Share of Leads Hot + Warm =
+DIVIDE (
+    CALCULATE ( [Leads (Valid Cohort)], fact_lead[lead_tier] IN { "Hot", "Warm" } ),
+    [Leads (Valid Cohort)]
+)
+
+Tier Lift vs Average =
+DIVIDE ( [Lead to Won %], CALCULATE ( [Lead to Won %], REMOVEFILTERS ( fact_lead[lead_tier] ) ) )
+
+Avg Lead Score = AVERAGE ( fact_lead[lead_score] )
+
+
+// Forecast
+Actual Leads (Daily) = SUM ( fact_lead_forecast[actual] )
+
+Forecast Leads = SUM ( fact_lead_forecast[forecast] )
+
+Forecast Low = SUM ( fact_lead_forecast[forecast_low] )
+
+Forecast High = SUM ( fact_lead_forecast[forecast_high] )
+
+Forecast Leads (Joined) =
+// Starts the forecast line at the last actual point, and on a weekly axis gives the
+// week that straddles the cut-over its true total (actual days + forecast days).
+VAR _lastActual =
+    CALCULATE ( MAX ( fact_lead_forecast[date] ), NOT ISBLANK ( fact_lead_forecast[actual] ), REMOVEFILTERS ( 'Date' ) )
+VAR _start = MIN ( 'Date'[Date] )
+VAR _end   = MAX ( 'Date'[Date] )
+RETURN
+    SWITCH (
+        TRUE (),
+        _start > _lastActual, [Forecast Leads],
+        _end >= _lastActual, [Actual Leads (Daily)] + [Forecast Leads],
+        BLANK ()
+    )
+
+Backtest WAPE (Selected Model) =
+MINX ( FILTER ( forecast_backtest_scores, LEFT ( forecast_backtest_scores[model], 3 ) = "ETS" ), forecast_backtest_scores[wape_daily] )
+
+
+// Pipeline projection
+Selected Scenario = SELECTEDVALUE ( fact_pipeline_projection[scenario], "Base" )
+
+Projected Leads =
+// Scenario captured in a variable first: referencing the measure inside the filter
+// would re-evaluate it per row and silently sum all three scenarios.
+VAR _scenario = [Selected Scenario]
+RETURN
+    CALCULATE ( SUM ( fact_pipeline_projection[expected_leads] ), fact_pipeline_projection[scenario] = _scenario )
+
+Projected Wins =
+VAR _scenario = [Selected Scenario]
+RETURN
+    CALCULATE ( SUM ( fact_pipeline_projection[expected_wins] ), fact_pipeline_projection[scenario] = _scenario )
+
+Projected GMV 90d =
+VAR _scenario = [Selected Scenario]
+RETURN
+    CALCULATE ( SUM ( fact_pipeline_projection[expected_gmv_90d] ), fact_pipeline_projection[scenario] = _scenario )
+
+Projected GMV 90d with Uplift =
+[Projected GMV 90d] * ( 1 + [Conversion Uplift Value] )
+
+Uplift Value Added = [Projected GMV 90d with Uplift] - [Projected GMV 90d]
+
+
+// Time intelligence
+Leads MoM % =
+VAR _cur  = [Leads]
+VAR _prev = CALCULATE ( [Leads], DATEADD ( 'Date'[Date], -1, MONTH ) )
+RETURN
+    DIVIDE ( _cur - _prev, _prev )
+
+Leads Rolling 4 Weeks =
+CALCULATE ( [Leads], DATESINPERIOD ( 'Date'[Date], MAX ( 'Date'[Date] ), -28, DAY ) )
+
+Lead to Won % Rolling 4 Weeks =
+CALCULATE ( [Lead to Won %], DATESINPERIOD ( 'Date'[Date], MAX ( 'Date'[Date] ), -28, DAY ) )
+
+
+// Data quality
+DQ Rules Applied = COUNTROWS ( data_quality_log )
+
+DQ High-Impact Rules = CALCULATE ( [DQ Rules Applied], data_quality_log[impact] = "High" )
+
+Leads Excluded from Rates =
+CALCULATE ( [Leads], fact_lead[is_valid_cohort] = FALSE () )
+
+
+// Dynamic titles
+Title Overview =
+VAR _channels =
+    IF (
+        ISFILTERED ( dim_origin[origin_name] ),
+        CONCATENATEX ( VALUES ( dim_origin[origin_name] ), dim_origin[origin_name], ", ", dim_origin[origin_name] ),
+        "all channels"
+    )
+RETURN
+    FORMAT ( [Leads (Valid Cohort)], "#,0" ) & " leads from " & _channels & " converted at "
+        & FORMAT ( [Lead to Won %], "0.0%" ) & "; "
+        & FORMAT ( [Seller Activation %], "0%" ) & " of won sellers sold within 90 days"
+
+Title Forecast =
+"Next 8 weeks (" & [Selected Scenario] & "): "
+    & FORMAT ( [Projected Leads], "#,0" ) & " leads, "
+    & FORMAT ( [Projected Wins], "#,0" ) & " wins, R$ "
+    & FORMAT ( [Projected GMV 90d with Uplift], "#,0" ) & " in 90-day GMV"
+
+
+// Calculation group: Time Comparison
+// Model view > Calculation group (or Tabular Editor). Column name: Comparison.
+// Works on ANY measure dropped next to it, including ratios.
+// Item "Current"            ordinal 0
+SELECTEDMEASURE ()
+
+// Item "Prior Month"        ordinal 1
+CALCULATE ( SELECTEDMEASURE (), DATEADD ( 'Date'[Date], -1, MONTH ) )
+
+// Item "MoM Change"         ordinal 2
+VAR _cur  = SELECTEDMEASURE ()
+VAR _prev = CALCULATE ( SELECTEDMEASURE (), DATEADD ( 'Date'[Date], -1, MONTH ) )
+RETURN IF ( NOT ISBLANK ( _prev ), _cur - _prev )
+
+// Item "Rolling 4 Weeks"    ordinal 3
+CALCULATE ( SELECTEDMEASURE (), DATESINPERIOD ( 'Date'[Date], MAX ( 'Date'[Date] ), -28, DAY ) )
+
+// Item "Year to Date"       ordinal 4
+CALCULATE ( SELECTEDMEASURE (), DATESYTD ( 'Date'[Date] ) )
+
+
+// Row-level security
+// Modeling > Manage roles
+// Role "Sales Rep" - table dim_sales_rep:
+[rep_email] = USERPRINCIPALNAME ()
+// Role "Manager"   - no filter (sees everything)
+// Test with Modeling > View as > Other user: sr-01@olist-demo.com

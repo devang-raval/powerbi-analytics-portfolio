@@ -1,0 +1,1318 @@
+{
+  "ab": {
+    "p_ad": 0.0255,
+    "p_psa": 0.0179,
+    "abs_lift": 0.0077,
+    "rel_lift": 0.4309,
+    "z": 7.3701,
+    "p_value": 0.0,
+    "ci_low": 0.006,
+    "ci_high": 0.0094,
+    "users_ad": 564577.0,
+    "users_psa": 23524.0,
+    "conv_ad": 14423.0,
+    "conv_psa": 420.0,
+    "prob_ad_better": 1.0,
+    "rel_lift_cred_low": 0.2997,
+    "rel_lift_cred_high": 0.5759,
+    "p_psa_adjusted": 0.0177,
+    "p_ad_adjusted": 0.0255,
+    "abs_lift_adjusted": 0.0079,
+    "rel_lift_adjusted": 0.4453,
+    "adj_ci_low": 0.0062,
+    "adj_ci_high": 0.0096,
+    "adj_coverage_ad_users": 1.0,
+    "mde_abs": 0.0025,
+    "mde_rel": 0.1383,
+    "incremental_conv_in_test": 4342.9821,
+    "rollout_users": 1000000.0,
+    "rollout_extra_conv": 7871.5273,
+    "rollout_extra_low": 6159.3572,
+    "rollout_extra_high": 9583.6974
+  },
+  "ab_by_exposure": [
+    {
+      "ads_band": "1",
+      "p_ad": 0.00158,
+      "p_psa": 0.0013,
+      "abs_lift": 0.00028,
+      "rel_lift": 0.21851,
+      "z": 0.3373,
+      "p_value": 0.73589,
+      "ci_low": -0.00122,
+      "ci_high": 0.00179,
+      "users_ad": 54298,
+      "users_psa": 2308,
+      "share_of_incremental": 0.00342
+    },
+    {
+      "ads_band": "2-5",
+      "p_ad": 0.00295,
+      "p_psa": 0.00342,
+      "abs_lift": -0.00047,
+      "rel_lift": -0.13835,
+      "z": -0.63324,
+      "p_value": 0.52658,
+      "ci_low": -0.00204,
+      "ci_high": 0.00109,
+      "users_ad": 115664,
+      "users_psa": 5553,
+      "share_of_incremental": -0.01216
+    },
+    {
+      "ads_band": "6-10",
+      "p_ad": 0.00485,
+      "p_psa": 0.00674,
+      "abs_lift": -0.00188,
+      "rel_lift": -0.27942,
+      "z": -1.53741,
+      "p_value": 0.12419,
+      "ci_low": -0.00467,
+      "ci_high": 0.0009,
+      "users_ad": 79537,
+      "users_psa": 3415,
+      "share_of_incremental": -0.03323
+    },
+    {
+      "ads_band": "11-20",
+      "p_ad": 0.0084,
+      "p_psa": 0.00819,
+      "abs_lift": 0.00021,
+      "rel_lift": 0.02529,
+      "z": 0.1439,
+      "p_value": 0.88558,
+      "ci_low": -0.00258,
+      "ci_high": 0.003,
+      "users_ad": 123334,
+      "users_psa": 4150,
+      "share_of_incremental": 0.00567
+    },
+    {
+      "ads_band": "21-50",
+      "p_ad": 0.02915,
+      "p_psa": 0.02178,
+      "abs_lift": 0.00738,
+      "rel_lift": 0.33877,
+      "z": 3.12397,
+      "p_value": 0.00178,
+      "ci_low": 0.00332,
+      "ci_high": 0.01144,
+      "users_ad": 125541,
+      "users_psa": 5235,
+      "share_of_incremental": 0.20562
+    },
+    {
+      "ads_band": "51-100",
+      "p_ad": 0.11631,
+      "p_psa": 0.05774,
+      "abs_lift": 0.05857,
+      "rel_lift": 1.01424,
+      "z": 7.77267,
+      "p_value": 0.0,
+      "ci_low": 0.04753,
+      "ci_high": 0.0696,
+      "users_ad": 44149,
+      "users_psa": 1853,
+      "share_of_incremental": 0.57406
+    },
+    {
+      "ads_band": "101-200",
+      "p_ad": 0.17677,
+      "p_psa": 0.10638,
+      "abs_lift": 0.07039,
+      "rel_lift": 0.66166,
+      "z": 4.98208,
+      "p_value": 0.0,
+      "ci_low": 0.04759,
+      "ci_high": 0.09319,
+      "users_ad": 16360,
+      "users_psa": 752,
+      "share_of_incremental": 0.25567
+    },
+    {
+      "ads_band": "200+",
+      "p_ad": 0.15578,
+      "p_psa": 0.15504,
+      "abs_lift": 0.00074,
+      "rel_lift": 0.00477,
+      "z": 0.03203,
+      "p_value": 0.97445,
+      "ci_low": -0.04442,
+      "ci_high": 0.0459,
+      "users_ad": 5694,
+      "users_psa": 258,
+      "share_of_incremental": 0.00094
+    }
+  ],
+  "ab_mid_exposure_share_incremental": 1.0354,
+  "ab_mid_exposure_share_users": 0.3295,
+  "ab_low_exposure_share_users": 0.6604,
+  "ab_by_day": [
+    {
+      "most_ads_day": "Monday",
+      "p_ad": 0.03324,
+      "p_psa": 0.02256,
+      "abs_lift": 0.01068,
+      "rel_lift": 0.47355,
+      "z": 3.4766,
+      "p_value": 0.00051,
+      "ci_low": 0.00562,
+      "ci_high": 0.01575,
+      "users_ad": 83571,
+      "users_psa": 3502,
+      "share_of_incremental": 0.20317
+    },
+    {
+      "most_ads_day": "Tuesday",
+      "p_ad": 0.03044,
+      "p_psa": 0.01445,
+      "abs_lift": 0.01599,
+      "rel_lift": 1.10691,
+      "z": 4.97177,
+      "p_value": 0.0,
+      "ci_low": 0.01148,
+      "ci_high": 0.0205,
+      "users_ad": 74572,
+      "users_psa": 2907,
+      "share_of_incremental": 0.2714
+    },
+    {
+      "most_ads_day": "Wednesday",
+      "p_ad": 0.02536,
+      "p_psa": 0.01576,
+      "abs_lift": 0.0096,
+      "rel_lift": 0.60894,
+      "z": 3.55609,
+      "p_value": 0.00038,
+      "ci_low": 0.00532,
+      "ci_high": 0.01387,
+      "users_ad": 77418,
+      "users_psa": 3490,
+      "share_of_incremental": 0.16907
+    },
+    {
+      "most_ads_day": "Thursday",
+      "p_ad": 0.02164,
+      "p_psa": 0.02023,
+      "abs_lift": 0.00141,
+      "rel_lift": 0.06953,
+      "z": 0.59066,
+      "p_value": 0.55475,
+      "ci_low": -0.00312,
+      "ci_high": 0.00594,
+      "users_ad": 79077,
+      "users_psa": 3905,
+      "share_of_incremental": 0.02531
+    },
+    {
+      "most_ads_day": "Friday",
+      "p_ad": 0.02246,
+      "p_psa": 0.0163,
+      "abs_lift": 0.00616,
+      "rel_lift": 0.37797,
+      "z": 2.52503,
+      "p_value": 0.01157,
+      "ci_low": 0.00202,
+      "ci_high": 0.0103,
+      "users_ad": 88805,
+      "users_psa": 3803,
+      "share_of_incremental": 0.12453
+    },
+    {
+      "most_ads_day": "Saturday",
+      "p_ad": 0.02131,
+      "p_psa": 0.014,
+      "abs_lift": 0.00731,
+      "rel_lift": 0.52235,
+      "z": 2.67451,
+      "p_value": 0.00748,
+      "ci_low": 0.00289,
+      "ci_high": 0.01173,
+      "users_ad": 78802,
+      "users_psa": 2858,
+      "share_of_incremental": 0.1311
+    },
+    {
+      "most_ads_day": "Sunday",
+      "p_ad": 0.02462,
+      "p_psa": 0.0206,
+      "abs_lift": 0.00402,
+      "rel_lift": 0.19543,
+      "z": 1.4146,
+      "p_value": 0.15719,
+      "ci_low": -0.00112,
+      "ci_high": 0.00917,
+      "users_ad": 82332,
+      "users_psa": 3059,
+      "share_of_incremental": 0.07541
+    }
+  ],
+  "bank_headline": {
+    "calls": 41176,
+    "subscribed": 4639,
+    "rate": 0.1127,
+    "first_month": "2008-05",
+    "last_month": "2010-11"
+  },
+  "bank_periods": [
+    {
+      "period": "Mass calling (May 08 - May 09)",
+      "calls": 36214,
+      "subscribed": 2431,
+      "rate": 0.0671,
+      "months": 10,
+      "calls_per_month": 3621.4,
+      "subs_per_month": 243.1
+    },
+    {
+      "period": "Targeted (Jun 09 - Nov 10)",
+      "calls": 4962,
+      "subscribed": 2208,
+      "rate": 0.445,
+      "months": 16,
+      "calls_per_month": 310.125,
+      "subs_per_month": 138.0
+    }
+  ],
+  "bank_monthly": [
+    {
+      "year_month": "2008-05",
+      "calls": 7762,
+      "rate": 0.0309,
+      "euribor": 4.8577
+    },
+    {
+      "year_month": "2008-06",
+      "calls": 4374,
+      "rate": 0.043,
+      "euribor": 4.9316
+    },
+    {
+      "year_month": "2008-07",
+      "calls": 6681,
+      "rate": 0.0609,
+      "euribor": 4.9616
+    },
+    {
+      "year_month": "2008-08",
+      "calls": 5173,
+      "rate": 0.0524,
+      "euribor": 4.9648
+    },
+    {
+      "year_month": "2008-10",
+      "calls": 67,
+      "rate": 0.6269,
+      "euribor": 4.9238
+    },
+    {
+      "year_month": "2008-11",
+      "calls": 3615,
+      "rate": 0.0526,
+      "euribor": 4.1149
+    },
+    {
+      "year_month": "2008-12",
+      "calls": 10,
+      "rate": 0.1,
+      "euribor": 3.4934
+    },
+    {
+      "year_month": "2009-03",
+      "calls": 282,
+      "rate": 0.4468,
+      "euribor": 1.6462
+    },
+    {
+      "year_month": "2009-04",
+      "calls": 2457,
+      "rate": 0.1799,
+      "euribor": 1.4117
+    },
+    {
+      "year_month": "2009-05",
+      "calls": 5793,
+      "rate": 0.0905,
+      "euribor": 1.2936
+    },
+    {
+      "year_month": "2009-06",
+      "calls": 715,
+      "rate": 0.3692,
+      "euribor": 1.2579
+    },
+    {
+      "year_month": "2009-07",
+      "calls": 177,
+      "rate": 0.3672,
+      "euribor": 1.025
+    },
+    {
+      "year_month": "2009-08",
+      "calls": 770,
+      "rate": 0.3429,
+      "euribor": 0.8661
+    },
+    {
+      "year_month": "2009-09",
+      "calls": 267,
+      "rate": 0.397,
+      "euribor": 0.7831
+    },
+    {
+      "year_month": "2009-10",
+      "calls": 446,
+      "rate": 0.4036,
+      "euribor": 0.7355
+    },
+    {
+      "year_month": "2009-11",
+      "calls": 357,
+      "rate": 0.4706,
+      "euribor": 0.7161
+    },
+    {
+      "year_month": "2009-12",
+      "calls": 172,
+      "rate": 0.5116,
+      "euribor": 0.7125
+    },
+    {
+      "year_month": "2010-03",
+      "calls": 264,
+      "rate": 0.5682,
+      "euribor": 0.6463
+    },
+    {
+      "year_month": "2010-04",
+      "calls": 174,
+      "rate": 0.5575,
+      "euribor": 0.6455
+    },
+    {
+      "year_month": "2010-05",
+      "calls": 212,
+      "rate": 0.5755,
+      "euribor": 0.6863
+    },
+    {
+      "year_month": "2010-06",
+      "calls": 229,
+      "rate": 0.4672,
+      "euribor": 0.733
+    },
+    {
+      "year_month": "2010-07",
+      "calls": 311,
+      "rate": 0.5659,
+      "euribor": 0.85
+    },
+    {
+      "year_month": "2010-08",
+      "calls": 233,
+      "rate": 0.515,
+      "euribor": 0.8992
+    },
+    {
+      "year_month": "2010-09",
+      "calls": 303,
+      "rate": 0.495,
+      "euribor": 0.8803
+    },
+    {
+      "year_month": "2010-10",
+      "calls": 204,
+      "rate": 0.4559,
+      "euribor": 0.9952
+    },
+    {
+      "year_month": "2010-11",
+      "calls": 128,
+      "rate": 0.4531,
+      "euribor": 1.0422
+    }
+  ],
+  "corr_rate_euribor_monthly": -0.6775,
+  "attempt_conversion": [
+    {
+      "attempt": 1,
+      "customers_reached": 41176,
+      "subscribed_on_this_call": 2299,
+      "conversion_on_this_call": 0.0558,
+      "period": "All calls"
+    },
+    {
+      "attempt": 2,
+      "customers_reached": 23542,
+      "subscribed_on_this_call": 1211,
+      "conversion_on_this_call": 0.0514,
+      "period": "All calls"
+    },
+    {
+      "attempt": 3,
+      "customers_reached": 12974,
+      "subscribed_on_this_call": 574,
+      "conversion_on_this_call": 0.0442,
+      "period": "All calls"
+    },
+    {
+      "attempt": 4,
+      "customers_reached": 7634,
+      "subscribed_on_this_call": 249,
+      "conversion_on_this_call": 0.0326,
+      "period": "All calls"
+    },
+    {
+      "attempt": 5,
+      "customers_reached": 4984,
+      "subscribed_on_this_call": 120,
+      "conversion_on_this_call": 0.0241,
+      "period": "All calls"
+    },
+    {
+      "attempt": 6,
+      "customers_reached": 3385,
+      "subscribed_on_this_call": 75,
+      "conversion_on_this_call": 0.0222,
+      "period": "All calls"
+    },
+    {
+      "attempt": 7,
+      "customers_reached": 2406,
+      "subscribed_on_this_call": 38,
+      "conversion_on_this_call": 0.0158,
+      "period": "All calls"
+    },
+    {
+      "attempt": 8,
+      "customers_reached": 1777,
+      "subscribed_on_this_call": 17,
+      "conversion_on_this_call": 0.0096,
+      "period": "All calls"
+    },
+    {
+      "attempt": 9,
+      "customers_reached": 1377,
+      "subscribed_on_this_call": 17,
+      "conversion_on_this_call": 0.0123,
+      "period": "All calls"
+    },
+    {
+      "attempt": 10,
+      "customers_reached": 1094,
+      "subscribed_on_this_call": 12,
+      "conversion_on_this_call": 0.011,
+      "period": "All calls"
+    }
+  ],
+  "cap_policy": [
+    {
+      "max_calls": 1,
+      "calls_made": 41176,
+      "subscriptions_kept": 2299,
+      "share_of_calls": 0.3894,
+      "share_of_subscriptions": 0.4956,
+      "calls_saved_share": 0.6106,
+      "subscriptions_lost_share": 0.5044,
+      "kept_low": 0.4853,
+      "kept_high": 0.5064,
+      "subs_per_100_calls": 5.5833,
+      "period": "All calls"
+    },
+    {
+      "max_calls": 2,
+      "calls_made": 64718,
+      "subscriptions_kept": 3510,
+      "share_of_calls": 0.6121,
+      "share_of_subscriptions": 0.7566,
+      "calls_saved_share": 0.3879,
+      "subscriptions_lost_share": 0.2434,
+      "kept_low": 0.7479,
+      "kept_high": 0.7639,
+      "subs_per_100_calls": 5.4235,
+      "period": "All calls"
+    },
+    {
+      "max_calls": 3,
+      "calls_made": 77692,
+      "subscriptions_kept": 4084,
+      "share_of_calls": 0.7348,
+      "share_of_subscriptions": 0.8804,
+      "calls_saved_share": 0.2652,
+      "subscriptions_lost_share": 0.1196,
+      "kept_low": 0.8741,
+      "kept_high": 0.8862,
+      "subs_per_100_calls": 5.2567,
+      "period": "All calls"
+    },
+    {
+      "max_calls": 4,
+      "calls_made": 85326,
+      "subscriptions_kept": 4333,
+      "share_of_calls": 0.807,
+      "share_of_subscriptions": 0.934,
+      "calls_saved_share": 0.193,
+      "subscriptions_lost_share": 0.066,
+      "kept_low": 0.9293,
+      "kept_high": 0.9385,
+      "subs_per_100_calls": 5.0782,
+      "period": "All calls"
+    },
+    {
+      "max_calls": 5,
+      "calls_made": 90310,
+      "subscriptions_kept": 4453,
+      "share_of_calls": 0.8541,
+      "share_of_subscriptions": 0.9599,
+      "calls_saved_share": 0.1459,
+      "subscriptions_lost_share": 0.0401,
+      "kept_low": 0.956,
+      "kept_high": 0.9635,
+      "subs_per_100_calls": 4.9308,
+      "period": "All calls"
+    },
+    {
+      "max_calls": 6,
+      "calls_made": 93695,
+      "subscriptions_kept": 4528,
+      "share_of_calls": 0.8861,
+      "share_of_subscriptions": 0.9761,
+      "calls_saved_share": 0.1139,
+      "subscriptions_lost_share": 0.0239,
+      "kept_low": 0.9732,
+      "kept_high": 0.9786,
+      "subs_per_100_calls": 4.8327,
+      "period": "All calls"
+    },
+    {
+      "max_calls": 8,
+      "calls_made": 97878,
+      "subscriptions_kept": 4583,
+      "share_of_calls": 0.9257,
+      "share_of_subscriptions": 0.9879,
+      "calls_saved_share": 0.0743,
+      "subscriptions_lost_share": 0.0121,
+      "kept_low": 0.9859,
+      "kept_high": 0.9899,
+      "subs_per_100_calls": 4.6824,
+      "period": "All calls"
+    },
+    {
+      "max_calls": 10,
+      "calls_made": 100349,
+      "subscriptions_kept": 4612,
+      "share_of_calls": 0.9491,
+      "share_of_subscriptions": 0.9942,
+      "calls_saved_share": 0.0509,
+      "subscriptions_lost_share": 0.0058,
+      "kept_low": 0.9927,
+      "kept_high": 0.9956,
+      "subs_per_100_calls": 4.596,
+      "period": "All calls"
+    },
+    {
+      "max_calls": 15,
+      "calls_made": 103358,
+      "subscriptions_kept": 4634,
+      "share_of_calls": 0.9775,
+      "share_of_subscriptions": 0.9989,
+      "calls_saved_share": 0.0225,
+      "subscriptions_lost_share": 0.0011,
+      "kept_low": 0.9983,
+      "kept_high": 0.9996,
+      "subs_per_100_calls": 4.4834,
+      "period": "All calls"
+    },
+    {
+      "max_calls": 60,
+      "calls_made": 105735,
+      "subscriptions_kept": 4639,
+      "share_of_calls": 1.0,
+      "share_of_subscriptions": 1.0,
+      "calls_saved_share": 0.0,
+      "subscriptions_lost_share": 0.0,
+      "kept_low": 1.0,
+      "kept_high": 1.0,
+      "subs_per_100_calls": 4.3874,
+      "period": "All calls"
+    },
+    {
+      "max_calls": 1,
+      "calls_made": 36214,
+      "subscriptions_kept": 1107,
+      "share_of_calls": 0.3747,
+      "share_of_subscriptions": 0.4554,
+      "calls_saved_share": 0.6253,
+      "subscriptions_lost_share": 0.5446,
+      "kept_low": 0.4428,
+      "kept_high": 0.4679,
+      "subs_per_100_calls": 3.0568,
+      "period": "Mass calling (May 08 - May 09)"
+    },
+    {
+      "max_calls": 2,
+      "calls_made": 57501,
+      "subscriptions_kept": 1716,
+      "share_of_calls": 0.5949,
+      "share_of_subscriptions": 0.7059,
+      "calls_saved_share": 0.4051,
+      "subscriptions_lost_share": 0.2941,
+      "kept_low": 0.6936,
+      "kept_high": 0.7178,
+      "subs_per_100_calls": 2.9843,
+      "period": "Mass calling (May 08 - May 09)"
+    },
+    {
+      "max_calls": 3,
+      "calls_made": 69520,
+      "subscriptions_kept": 2047,
+      "share_of_calls": 0.7193,
+      "share_of_subscriptions": 0.842,
+      "calls_saved_share": 0.2807,
+      "subscriptions_lost_share": 0.158,
+      "kept_low": 0.8325,
+      "kept_high": 0.8517,
+      "subs_per_100_calls": 2.9445,
+      "period": "Mass calling (May 08 - May 09)"
+    },
+    {
+      "max_calls": 4,
+      "calls_made": 76712,
+      "subscriptions_kept": 2204,
+      "share_of_calls": 0.7937,
+      "share_of_subscriptions": 0.9066,
+      "calls_saved_share": 0.2063,
+      "subscriptions_lost_share": 0.0934,
+      "kept_low": 0.8982,
+      "kept_high": 0.914,
+      "subs_per_100_calls": 2.8731,
+      "period": "Mass calling (May 08 - May 09)"
+    },
+    {
+      "max_calls": 5,
+      "calls_made": 81469,
+      "subscriptions_kept": 2288,
+      "share_of_calls": 0.8429,
+      "share_of_subscriptions": 0.9412,
+      "calls_saved_share": 0.1571,
+      "subscriptions_lost_share": 0.0588,
+      "kept_low": 0.9348,
+      "kept_high": 0.9474,
+      "subs_per_100_calls": 2.8084,
+      "period": "Mass calling (May 08 - May 09)"
+    },
+    {
+      "max_calls": 6,
+      "calls_made": 84735,
+      "subscriptions_kept": 2336,
+      "share_of_calls": 0.8767,
+      "share_of_subscriptions": 0.9609,
+      "calls_saved_share": 0.1233,
+      "subscriptions_lost_share": 0.0391,
+      "kept_low": 0.9561,
+      "kept_high": 0.9661,
+      "subs_per_100_calls": 2.7568,
+      "period": "Mass calling (May 08 - May 09)"
+    },
+    {
+      "max_calls": 8,
+      "calls_made": 88836,
+      "subscriptions_kept": 2378,
+      "share_of_calls": 0.9192,
+      "share_of_subscriptions": 0.9782,
+      "calls_saved_share": 0.0808,
+      "subscriptions_lost_share": 0.0218,
+      "kept_low": 0.9746,
+      "kept_high": 0.9821,
+      "subs_per_100_calls": 2.6768,
+      "period": "Mass calling (May 08 - May 09)"
+    },
+    {
+      "max_calls": 10,
+      "calls_made": 91282,
+      "subscriptions_kept": 2404,
+      "share_of_calls": 0.9445,
+      "share_of_subscriptions": 0.9889,
+      "calls_saved_share": 0.0555,
+      "subscriptions_lost_share": 0.0111,
+      "kept_low": 0.9864,
+      "kept_high": 0.9916,
+      "subs_per_100_calls": 2.6336,
+      "period": "Mass calling (May 08 - May 09)"
+    },
+    {
+      "max_calls": 15,
+      "calls_made": 94274,
+      "subscriptions_kept": 2426,
+      "share_of_calls": 0.9754,
+      "share_of_subscriptions": 0.9979,
+      "calls_saved_share": 0.0246,
+      "subscriptions_lost_share": 0.0021,
+      "kept_low": 0.9967,
+      "kept_high": 0.9992,
+      "subs_per_100_calls": 2.5734,
+      "period": "Mass calling (May 08 - May 09)"
+    },
+    {
+      "max_calls": 60,
+      "calls_made": 96650,
+      "subscriptions_kept": 2431,
+      "share_of_calls": 1.0,
+      "share_of_subscriptions": 1.0,
+      "calls_saved_share": 0.0,
+      "subscriptions_lost_share": 0.0,
+      "kept_low": 1.0,
+      "kept_high": 1.0,
+      "subs_per_100_calls": 2.5153,
+      "period": "Mass calling (May 08 - May 09)"
+    },
+    {
+      "max_calls": 1,
+      "calls_made": 4962,
+      "subscriptions_kept": 1192,
+      "share_of_calls": 0.5462,
+      "share_of_subscriptions": 0.5399,
+      "calls_saved_share": 0.4538,
+      "subscriptions_lost_share": 0.4601,
+      "kept_low": 0.5261,
+      "kept_high": 0.553,
+      "subs_per_100_calls": 24.0226,
+      "period": "Targeted (Jun 09 - Nov 10)"
+    },
+    {
+      "max_calls": 2,
+      "calls_made": 7217,
+      "subscriptions_kept": 1794,
+      "share_of_calls": 0.7944,
+      "share_of_subscriptions": 0.8125,
+      "calls_saved_share": 0.2056,
+      "subscriptions_lost_share": 0.1875,
+      "kept_low": 0.8009,
+      "kept_high": 0.8228,
+      "subs_per_100_calls": 24.858,
+      "period": "Targeted (Jun 09 - Nov 10)"
+    },
+    {
+      "max_calls": 3,
+      "calls_made": 8172,
+      "subscriptions_kept": 2037,
+      "share_of_calls": 0.8995,
+      "share_of_subscriptions": 0.9226,
+      "calls_saved_share": 0.1005,
+      "subscriptions_lost_share": 0.0774,
+      "kept_low": 0.915,
+      "kept_high": 0.9299,
+      "subs_per_100_calls": 24.9266,
+      "period": "Targeted (Jun 09 - Nov 10)"
+    },
+    {
+      "max_calls": 4,
+      "calls_made": 8614,
+      "subscriptions_kept": 2129,
+      "share_of_calls": 0.9482,
+      "share_of_subscriptions": 0.9642,
+      "calls_saved_share": 0.0518,
+      "subscriptions_lost_share": 0.0358,
+      "kept_low": 0.9595,
+      "kept_high": 0.9698,
+      "subs_per_100_calls": 24.7156,
+      "period": "Targeted (Jun 09 - Nov 10)"
+    },
+    {
+      "max_calls": 5,
+      "calls_made": 8841,
+      "subscriptions_kept": 2165,
+      "share_of_calls": 0.9731,
+      "share_of_subscriptions": 0.9805,
+      "calls_saved_share": 0.0269,
+      "subscriptions_lost_share": 0.0195,
+      "kept_low": 0.9765,
+      "kept_high": 0.9844,
+      "subs_per_100_calls": 24.4882,
+      "period": "Targeted (Jun 09 - Nov 10)"
+    },
+    {
+      "max_calls": 6,
+      "calls_made": 8960,
+      "subscriptions_kept": 2192,
+      "share_of_calls": 0.9862,
+      "share_of_subscriptions": 0.9928,
+      "calls_saved_share": 0.0138,
+      "subscriptions_lost_share": 0.0072,
+      "kept_low": 0.9904,
+      "kept_high": 0.995,
+      "subs_per_100_calls": 24.4643,
+      "period": "Targeted (Jun 09 - Nov 10)"
+    },
+    {
+      "max_calls": 8,
+      "calls_made": 9042,
+      "subscriptions_kept": 2205,
+      "share_of_calls": 0.9953,
+      "share_of_subscriptions": 0.9986,
+      "calls_saved_share": 0.0047,
+      "subscriptions_lost_share": 0.0014,
+      "kept_low": 0.9977,
+      "kept_high": 0.9995,
+      "subs_per_100_calls": 24.3862,
+      "period": "Targeted (Jun 09 - Nov 10)"
+    },
+    {
+      "max_calls": 10,
+      "calls_made": 9067,
+      "subscriptions_kept": 2208,
+      "share_of_calls": 0.998,
+      "share_of_subscriptions": 1.0,
+      "calls_saved_share": 0.002,
+      "subscriptions_lost_share": 0.0,
+      "kept_low": 1.0,
+      "kept_high": 1.0,
+      "subs_per_100_calls": 24.352,
+      "period": "Targeted (Jun 09 - Nov 10)"
+    },
+    {
+      "max_calls": 15,
+      "calls_made": 9084,
+      "subscriptions_kept": 2208,
+      "share_of_calls": 0.9999,
+      "share_of_subscriptions": 1.0,
+      "calls_saved_share": 0.0001,
+      "subscriptions_lost_share": 0.0,
+      "kept_low": 1.0,
+      "kept_high": 1.0,
+      "subs_per_100_calls": 24.3065,
+      "period": "Targeted (Jun 09 - Nov 10)"
+    },
+    {
+      "max_calls": 60,
+      "calls_made": 9085,
+      "subscriptions_kept": 2208,
+      "share_of_calls": 1.0,
+      "share_of_subscriptions": 1.0,
+      "calls_saved_share": 0.0,
+      "subscriptions_lost_share": 0.0,
+      "kept_low": 1.0,
+      "kept_high": 1.0,
+      "subs_per_100_calls": 24.3038,
+      "period": "Targeted (Jun 09 - Nov 10)"
+    }
+  ],
+  "cap3_mass": {
+    "calls_saved_share": 0.2807,
+    "subscriptions_lost_share": 0.158,
+    "kept_low": 0.8325,
+    "kept_high": 0.8517
+  },
+  "cap3_targeted": {
+    "calls_saved_share": 0.1005,
+    "subscriptions_lost_share": 0.0774
+  },
+  "calls_per_extra_sale_beyond_3": {
+    "All calls": 50.5279,
+    "Mass calling (May 08 - May 09)": 70.651,
+    "Targeted (Jun 09 - Nov 10)": 5.3392
+  },
+  "odds_ratios": [
+    {
+      "feature": "default_yes or unknown",
+      "odds_ratio": 0.6394,
+      "ci_low": 0.5737,
+      "ci_high": 0.7126,
+      "p_value": 0.0
+    },
+    {
+      "feature": "prev_outcome_Said no last time",
+      "odds_ratio": 0.6549,
+      "ci_low": 0.5923,
+      "ci_high": 0.7242,
+      "p_value": 0.0
+    },
+    {
+      "feature": "euribor_pct",
+      "odds_ratio": 0.6672,
+      "ci_low": 0.6523,
+      "ci_high": 0.6826,
+      "p_value": 0.0
+    },
+    {
+      "feature": "calls_this_campaign",
+      "odds_ratio": 0.9439,
+      "ci_low": 0.9265,
+      "ci_high": 0.9615,
+      "p_value": 0.0
+    },
+    {
+      "feature": "has_any_loan",
+      "odds_ratio": 0.9585,
+      "ci_low": 0.8951,
+      "ci_high": 1.0264,
+      "p_value": 0.2253
+    },
+    {
+      "feature": "age_band_45-54",
+      "odds_ratio": 1.1121,
+      "ci_low": 1.0033,
+      "ci_high": 1.2327,
+      "p_value": 0.0432
+    },
+    {
+      "feature": "age_band_25-34",
+      "odds_ratio": 1.2196,
+      "ci_low": 1.1201,
+      "ci_high": 1.3279,
+      "p_value": 0.0
+    },
+    {
+      "feature": "student_or_retired",
+      "odds_ratio": 1.367,
+      "ci_low": 1.1959,
+      "ci_high": 1.5627,
+      "p_value": 0.0
+    },
+    {
+      "feature": "contact_cellular",
+      "odds_ratio": 1.3914,
+      "ci_low": 1.2708,
+      "ci_high": 1.5236,
+      "p_value": 0.0
+    },
+    {
+      "feature": "age_band_55-64",
+      "odds_ratio": 1.4225,
+      "ci_low": 1.2484,
+      "ci_high": 1.6208,
+      "p_value": 0.0
+    },
+    {
+      "feature": "age_band_18-24",
+      "odds_ratio": 1.5552,
+      "ci_low": 1.2967,
+      "ci_high": 1.8653,
+      "p_value": 0.0
+    },
+    {
+      "feature": "age_band_65+",
+      "odds_ratio": 2.1982,
+      "ci_low": 1.7819,
+      "ci_high": 2.7116,
+      "p_value": 0.0
+    },
+    {
+      "feature": "prev_outcome_Said yes last time",
+      "odds_ratio": 5.6081,
+      "ci_low": 4.9467,
+      "ci_high": 6.3579,
+      "p_value": 0.0
+    }
+  ],
+  "lead_models": [
+    {
+      "model": "Logistic regression (customer only)",
+      "features": "Customer only",
+      "algorithm": "Logistic regression",
+      "auc": 0.6551,
+      "avg_precision": 0.6118,
+      "brier": 0.2911,
+      "top_decile_rate": 0.7284,
+      "mean_predicted": 0.1958,
+      "actual_rate": 0.445,
+      "train_rows": 36214,
+      "test_rows": 4962,
+      "top_decile_lift": 1.6369,
+      "selected": true,
+      "auc_random_cv_all_periods": 0.7359,
+      "recal_logit_shift": 1.3241,
+      "recal_total_error_after": -0.1073,
+      "raw_total_error_after": -0.5548,
+      "recal_monthly_mape_after": 0.1152
+    },
+    {
+      "model": "Gradient boosting (customer only)",
+      "features": "Customer only",
+      "algorithm": "Gradient boosting",
+      "auc": 0.6395,
+      "avg_precision": 0.5695,
+      "brier": 0.3088,
+      "top_decile_rate": 0.664,
+      "mean_predicted": 0.1705,
+      "actual_rate": 0.445,
+      "train_rows": 36214,
+      "test_rows": 4962,
+      "top_decile_lift": 1.4922,
+      "selected": false,
+      "auc_random_cv_all_periods": NaN,
+      "recal_logit_shift": NaN,
+      "recal_total_error_after": NaN,
+      "raw_total_error_after": NaN,
+      "recal_monthly_mape_after": NaN
+    },
+    {
+      "model": "Logistic regression (customer + economy)",
+      "features": "Customer + economy",
+      "algorithm": "Logistic regression",
+      "auc": 0.6421,
+      "avg_precision": 0.5795,
+      "brier": 0.2972,
+      "top_decile_rate": 0.662,
+      "mean_predicted": 0.2089,
+      "actual_rate": 0.445,
+      "train_rows": 36214,
+      "test_rows": 4962,
+      "top_decile_lift": 1.4876,
+      "selected": false,
+      "auc_random_cv_all_periods": NaN,
+      "recal_logit_shift": NaN,
+      "recal_total_error_after": NaN,
+      "raw_total_error_after": NaN,
+      "recal_monthly_mape_after": NaN
+    },
+    {
+      "model": "Gradient boosting (customer + economy)",
+      "features": "Customer + economy",
+      "algorithm": "Gradient boosting",
+      "auc": 0.6221,
+      "avg_precision": 0.5686,
+      "brier": 0.3297,
+      "top_decile_rate": 0.662,
+      "mean_predicted": 0.1382,
+      "actual_rate": 0.445,
+      "train_rows": 36214,
+      "test_rows": 4962,
+      "top_decile_lift": 1.4876,
+      "selected": false,
+      "auc_random_cv_all_periods": NaN,
+      "recal_logit_shift": NaN,
+      "recal_total_error_after": NaN,
+      "raw_total_error_after": NaN,
+      "recal_monthly_mape_after": NaN
+    }
+  ],
+  "gains_at_30pct": 0.4339,
+  "lead_tiers": [
+    {
+      "lead_tier": "Hot",
+      "calls": 1309,
+      "subscribed": 863,
+      "rate": 0.6593,
+      "avg_score": 0.6747,
+      "share_of_subscribers": 0.186,
+      "share_of_calls": 0.0318
+    },
+    {
+      "lead_tier": "Warm",
+      "calls": 1455,
+      "subscribed": 512,
+      "rate": 0.3519,
+      "avg_score": 0.3191,
+      "share_of_subscribers": 0.1104,
+      "share_of_calls": 0.0353
+    },
+    {
+      "lead_tier": "Cold",
+      "calls": 38412,
+      "subscribed": 3264,
+      "rate": 0.085,
+      "avg_score": 0.0858,
+      "share_of_subscribers": 0.7036,
+      "share_of_calls": 0.9329
+    }
+  ],
+  "forecast_check": [
+    {
+      "year_month": "2009-06",
+      "calls": 715,
+      "actual": 264,
+      "expected_raw": 89.1491,
+      "expected_recalibrated": 228.6617,
+      "used_for_recalibration": 1,
+      "error_raw": -0.6623,
+      "error_recalibrated": -0.1339
+    },
+    {
+      "year_month": "2009-07",
+      "calls": 177,
+      "actual": 65,
+      "expected_raw": 20.8035,
+      "expected_recalibrated": 54.148,
+      "used_for_recalibration": 1,
+      "error_raw": -0.6799,
+      "error_recalibrated": -0.167
+    },
+    {
+      "year_month": "2009-08",
+      "calls": 770,
+      "actual": 264,
+      "expected_raw": 142.6243,
+      "expected_recalibrated": 310.1903,
+      "used_for_recalibration": 1,
+      "error_raw": -0.4598,
+      "error_recalibrated": 0.175
+    },
+    {
+      "year_month": "2009-09",
+      "calls": 267,
+      "actual": 106,
+      "expected_raw": 51.6104,
+      "expected_recalibrated": 108.4683,
+      "used_for_recalibration": 0,
+      "error_raw": -0.5131,
+      "error_recalibrated": 0.0233
+    },
+    {
+      "year_month": "2009-10",
+      "calls": 446,
+      "actual": 180,
+      "expected_raw": 81.2699,
+      "expected_recalibrated": 177.0385,
+      "used_for_recalibration": 0,
+      "error_raw": -0.5485,
+      "error_recalibrated": -0.0165
+    },
+    {
+      "year_month": "2009-11",
+      "calls": 357,
+      "actual": 168,
+      "expected_raw": 76.5826,
+      "expected_recalibrated": 154.5396,
+      "used_for_recalibration": 0,
+      "error_raw": -0.5442,
+      "error_recalibrated": -0.0801
+    },
+    {
+      "year_month": "2009-12",
+      "calls": 172,
+      "actual": 88,
+      "expected_raw": 35.6163,
+      "expected_recalibrated": 73.4892,
+      "used_for_recalibration": 0,
+      "error_raw": -0.5953,
+      "error_recalibrated": -0.1649
+    },
+    {
+      "year_month": "2010-03",
+      "calls": 264,
+      "actual": 150,
+      "expected_raw": 55.449,
+      "expected_recalibrated": 112.5475,
+      "used_for_recalibration": 0,
+      "error_raw": -0.6303,
+      "error_recalibrated": -0.2497
+    },
+    {
+      "year_month": "2010-04",
+      "calls": 174,
+      "actual": 97,
+      "expected_raw": 37.7817,
+      "expected_recalibrated": 76.7976,
+      "used_for_recalibration": 0,
+      "error_raw": -0.6105,
+      "error_recalibrated": -0.2083
+    },
+    {
+      "year_month": "2010-05",
+      "calls": 212,
+      "actual": 122,
+      "expected_raw": 56.2267,
+      "expected_recalibrated": 103.0327,
+      "used_for_recalibration": 0,
+      "error_raw": -0.5391,
+      "error_recalibrated": -0.1555
+    },
+    {
+      "year_month": "2010-06",
+      "calls": 229,
+      "actual": 107,
+      "expected_raw": 49.1393,
+      "expected_recalibrated": 98.2199,
+      "used_for_recalibration": 0,
+      "error_raw": -0.5408,
+      "error_recalibrated": -0.0821
+    },
+    {
+      "year_month": "2010-07",
+      "calls": 311,
+      "actual": 176,
+      "expected_raw": 69.2133,
+      "expected_recalibrated": 138.3431,
+      "used_for_recalibration": 0,
+      "error_raw": -0.6067,
+      "error_recalibrated": -0.214
+    },
+    {
+      "year_month": "2010-08",
+      "calls": 233,
+      "actual": 120,
+      "expected_raw": 56.3008,
+      "expected_recalibrated": 107.6497,
+      "used_for_recalibration": 0,
+      "error_raw": -0.5308,
+      "error_recalibrated": -0.1029
+    },
+    {
+      "year_month": "2010-09",
+      "calls": 303,
+      "actual": 150,
+      "expected_raw": 71.6485,
+      "expected_recalibrated": 138.3899,
+      "used_for_recalibration": 0,
+      "error_raw": -0.5223,
+      "error_recalibrated": -0.0774
+    },
+    {
+      "year_month": "2010-10",
+      "calls": 204,
+      "actual": 93,
+      "expected_raw": 51.8654,
+      "expected_recalibrated": 98.6985,
+      "used_for_recalibration": 0,
+      "error_raw": -0.4423,
+      "error_recalibrated": 0.0613
+    },
+    {
+      "year_month": "2010-11",
+      "calls": 128,
+      "actual": 58,
+      "expected_raw": 26.2512,
+      "expected_recalibrated": 54.4312,
+      "used_for_recalibration": 0,
+      "error_raw": -0.5474,
+      "error_recalibrated": -0.0615
+    }
+  ],
+  "forecast_summary": {
+    "raw_total_error_after": -0.5548,
+    "recal_total_error_after": -0.1073,
+    "recal_monthly_mape_after": 0.1152,
+    "logit_shift": 1.3241
+  },
+  "duration": {
+    "median_sec_subscribed": 449.0,
+    "median_sec_not": 164.0,
+    "rate_under_2min": 0.0128,
+    "rate_over_10min": 0.4861
+  },
+  "by_contact": {
+    "cellular": 0.1474,
+    "telephone": 0.0523
+  },
+  "by_prev_outcome": {
+    "Never contacted": 0.0883,
+    "Said no last time": 0.1423,
+    "Said yes last time": 0.6511
+  },
+  "by_job": {
+    "blue-collar": 0.069,
+    "services": 0.0814,
+    "entrepreneur": 0.0852,
+    "housemaid": 0.1,
+    "self-employed": 0.1049,
+    "technician": 0.1083,
+    "Not recorded": 0.1121,
+    "management": 0.1122,
+    "admin.": 0.1297,
+    "unemployed": 0.142,
+    "retired": 0.2526,
+    "student": 0.3143
+  },
+  "chi2_p_job": 3.27e-199
+}

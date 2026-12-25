@@ -1,0 +1,155 @@
+// Marketing Campaigns & A/B Test - DAX
+// Measures sit in an empty table called _Measures.
+
+
+// Calculated table: Month  (the bank data is monthly; mark as date table)
+Month =
+ADDCOLUMNS (
+    CALENDAR ( DATE ( 2008, 5, 1 ), DATE ( 2010, 11, 30 ) ),
+    "Year", YEAR ( [Date] ),
+    "Year Month", FORMAT ( [Date], "yyyy-mm" ),
+    "Month Label", FORMAT ( [Date], "mmm yy" ),
+    "Month Sort", YEAR ( [Date] ) * 100 + MONTH ( [Date] ),
+    "Quarter", YEAR ( [Date] ) & "-Q" & QUARTER ( [Date] )
+)
+
+
+// Parameter tables
+Call Cap = GENERATESERIES ( 1, 10, 1 )
+Call Cap Value = SELECTEDVALUE ( 'Call Cap'[Value], 3 )
+
+Lead Score Cutoff = GENERATESERIES ( 0.05, 0.8, 0.05 )
+Lead Score Cutoff Value = SELECTEDVALUE ( 'Lead Score Cutoff'[Value], 0.2 )
+
+Rollout Users = GENERATESERIES ( 100000, 5000000, 100000 )
+Rollout Users Value = SELECTEDVALUE ( 'Rollout Users'[Value], 1000000 )
+
+// Field parameter: one chart, any customer attribute
+Segment = {
+    ( "Previous outcome", NAMEOF ( fact_bank_call[prev_outcome] ), 0 ),
+    ( "Age band",         NAMEOF ( fact_bank_call[age_band] ),     1 ),
+    ( "Job",              NAMEOF ( fact_bank_call[job] ),          2 ),
+    ( "Channel",          NAMEOF ( fact_bank_call[contact] ),      3 ),
+    ( "Calls so far",     NAMEOF ( fact_bank_call[calls_band] ),   4 ),
+    ( "Euribor band",     NAMEOF ( fact_bank_call[rate_band] ),    5 ),
+    ( "Lead tier",        NAMEOF ( fact_bank_call[lead_tier] ),    6 ),
+    ( "Default status",   NAMEOF ( fact_bank_call[default] ),      7 )
+}
+
+
+// MEASURES - A/B TEST (all from the cube, so they slice by day, hour and exposure)
+Users = SUM ( fact_ab_cube[users] )
+Conversions = SUM ( fact_ab_cube[conversions] )
+Conversion Rate = DIVIDE ( [Conversions], [Users] )
+
+Users (Ad) = CALCULATE ( [Users], fact_ab_cube[group] = "ad" )
+Users (PSA) = CALCULATE ( [Users], fact_ab_cube[group] = "psa" )
+Conv Rate (Ad) = CALCULATE ( [Conversion Rate], fact_ab_cube[group] = "ad" )
+Conv Rate (PSA) = CALCULATE ( [Conversion Rate], fact_ab_cube[group] = "psa" )
+
+Abs Lift = [Conv Rate (Ad)] - [Conv Rate (PSA)]
+Relative Lift = DIVIDE ( [Conv Rate (Ad)], [Conv Rate (PSA)] ) - 1
+
+// Two-proportion z-test, live for whatever slice is selected
+Lift Z =
+VAR ca = CALCULATE ( [Conversions], fact_ab_cube[group] = "ad" )
+VAR na = [Users (Ad)]
+VAR cb = CALCULATE ( [Conversions], fact_ab_cube[group] = "psa" )
+VAR nb = [Users (PSA)]
+VAR p = DIVIDE ( ca + cb, na + nb )
+RETURN DIVIDE ( DIVIDE ( ca, na ) - DIVIDE ( cb, nb ), SQRT ( p * ( 1 - p ) * ( 1 / na + 1 / nb ) ) )
+
+Lift P-Value = 2 * ( 1 - NORM.S.DIST ( ABS ( [Lift Z] ), TRUE ) )
+
+Lift Significant = IF ( [Lift P-Value] < 0.05, "Significant", "Not significant" )
+
+Lift CI Low =
+VAR pa = [Conv Rate (Ad)]
+VAR pb = [Conv Rate (PSA)]
+RETURN ( pa - pb ) - 1.96 * SQRT ( pa * ( 1 - pa ) / [Users (Ad)] + pb * ( 1 - pb ) / [Users (PSA)] )
+
+Lift CI High =
+VAR pa = [Conv Rate (Ad)]
+VAR pb = [Conv Rate (PSA)]
+RETURN ( pa - pb ) + 1.96 * SQRT ( pa * ( 1 - pa ) / [Users (Ad)] + pb * ( 1 - pb ) / [Users (PSA)] )
+
+Incremental Conversions = [Abs Lift] * [Users (Ad)]
+
+// What-if: extra conversions if the ad reached this many users
+Rollout Extra Conversions = [Abs Lift] * [Rollout Users Value]
+Rollout Extra Low = [Lift CI Low] * [Rollout Users Value]
+Rollout Extra High = [Lift CI High] * [Rollout Users Value]
+
+Share of Incremental =
+DIVIDE ( [Incremental Conversions],
+         CALCULATE ( [Incremental Conversions], REMOVEFILTERS ( fact_ab_cube[ads_band] ) ) )
+
+
+// MEASURES - BANK TELEMARKETING
+Customers Called = COUNTROWS ( fact_bank_call )
+Total Dials = SUM ( fact_bank_call[calls_this_campaign] )
+Subscriptions = SUM ( fact_bank_call[subscribed] )
+Subscription Rate = DIVIDE ( [Subscriptions], [Customers Called] )
+Subscriptions per 100 Dials = DIVIDE ( [Subscriptions], [Total Dials] ) * 100
+Avg Calls per Customer = AVERAGE ( fact_bank_call[calls_this_campaign] )
+Avg Euribor = AVERAGE ( fact_bank_call[euribor3m] )
+
+// Rate vs the whole file, for any segment
+Rate Index (all = 100) =
+DIVIDE ( [Subscription Rate], CALCULATE ( [Subscription Rate], REMOVEFILTERS ( fact_bank_call ) ) ) * 100
+
+// Call-cap what-if (from the row data, so it slices by segment and period)
+Dials With Cap = SUMX ( fact_bank_call, MIN ( fact_bank_call[calls_this_campaign], [Call Cap Value] ) )
+
+Subscriptions With Cap =
+CALCULATE ( [Subscriptions], fact_bank_call[calls_this_campaign] <= [Call Cap Value] )
+
+Dials Saved % = 1 - DIVIDE ( [Dials With Cap], [Total Dials] )
+Subscriptions Lost % = 1 - DIVIDE ( [Subscriptions With Cap], [Subscriptions] )
+
+// Lead score
+Avg Lead Score = AVERAGE ( fact_bank_call[lead_score] )
+Expected Subscriptions (Score) = SUM ( fact_bank_call[lead_score] )
+
+Calls Above Cutoff = CALCULATE ( [Customers Called], fact_bank_call[lead_score] >= [Lead Score Cutoff Value] )
+Share of List Called = DIVIDE ( [Calls Above Cutoff], [Customers Called] )
+Subscribers Reached % =
+DIVIDE ( CALCULATE ( [Subscriptions], fact_bank_call[lead_score] >= [Lead Score Cutoff Value] ), [Subscriptions] )
+Hit Rate Above Cutoff = CALCULATE ( [Subscription Rate], fact_bank_call[lead_score] >= [Lead Score Cutoff Value] )
+
+// Forecast check (out of time)
+Actual Subs (Test) = SUM ( fact_bank_forecast_check[actual] )
+Expected Subs (Model) = SUM ( fact_bank_forecast_check[expected_raw] )
+Expected Subs (Re-levelled) = SUM ( fact_bank_forecast_check[expected_recalibrated] )
+Forecast Error (Model) = DIVIDE ( [Expected Subs (Model)], [Actual Subs (Test)] ) - 1
+Forecast Error (Re-levelled) = DIVIDE ( [Expected Subs (Re-levelled)], [Actual Subs (Test)] ) - 1
+
+// Dynamic titles
+Title AB =
+"Ad converts at " & FORMAT ( [Conv Rate (Ad)], "0.00%" ) & " vs " & FORMAT ( [Conv Rate (PSA)], "0.00%" )
+    & " (" & FORMAT ( [Relative Lift], "+0%;-0%" ) & ", " & [Lift Significant] & ")"
+
+Title Cap =
+"Cap at " & [Call Cap Value] & " calls: save " & FORMAT ( [Dials Saved %], "0%" ) & " of dials, lose "
+    & FORMAT ( [Subscriptions Lost %], "0%" ) & " of sales"
+
+Title Cutoff =
+"Call scores above " & FORMAT ( [Lead Score Cutoff Value], "0.00" ) & ": " & FORMAT ( [Share of List Called], "0%" )
+    & " of the list, " & FORMAT ( [Subscribers Reached %], "0%" ) & " of subscribers"
+
+
+// Calculation group: Period View  (column: Period)
+// "All"              SELECTEDMEASURE ()
+// "Mass calling"     CALCULATE ( SELECTEDMEASURE (), fact_bank_call[period] = "Mass calling (May 08 - May 09)" )
+// "Targeted"         CALCULATE ( SELECTEDMEASURE (), fact_bank_call[period] = "Targeted (Jun 09 - Nov 10)" )
+// "Change"           [Targeted] - [Mass calling], written out with the two CALCULATEs
+// Format string: SELECTEDMEASUREFORMATSTRING ()
+
+
+// Row-level security
+// Role "Channel team" on dim_contact_team:
+[team_email] = USERPRINCIPALNAME ()
+// dim_contact_team filters fact_bank_call (contact). The A/B tables aren't related to it, so they stay visible:
+// test results are shared with everyone.
+// Role "Marketing lead": no filter.
+// Test: View as > mobile.team@bank-demo.pt  (26,135 customers, 14.7% subscribed)

@@ -1,0 +1,4 @@
+lead_tier,calls,subscribed,rate,avg_score,share_of_subscribers,share_of_calls
+Hot,1309,863,0.6593,0.6747,0.186,0.0318
+Warm,1455,512,0.3519,0.3191,0.1104,0.0353
+Cold,38412,3264,0.085,0.0858,0.7036,0.9329

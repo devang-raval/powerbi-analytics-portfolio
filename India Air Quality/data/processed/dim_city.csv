@@ -1,0 +1,27 @@
+City,State,stations,region,forecast_city,tier_2019,first_valid_day,last_valid_day
+Ahmedabad,Gujarat,1,West & Central,1,Moderate,2015-01-29,2020-06-30
+Aizawl,Mizoram,1,North-East,0,No 2019 data,2020-03-12,2020-06-30
+Amaravati,Andhra Pradesh,1,South,0,Satisfactory,2017-11-25,2020-06-30
+Amritsar,Punjab,1,North,0,Satisfactory,2017-02-28,2020-06-30
+Bengaluru,Karnataka,10,South,1,Satisfactory,2015-03-21,2020-06-30
+Bhopal,Madhya Pradesh,1,West & Central,0,Moderate,2019-09-18,2020-06-30
+Brajrajnagar,Odisha,1,East,0,Not enough data,2017-12-08,2020-06-11
+Chandigarh,Chandigarh,1,North,0,Moderate,2019-09-03,2020-06-30
+Chennai,Tamil Nadu,4,South,1,Satisfactory,2015-03-26,2020-06-30
+Coimbatore,Tamil Nadu,1,South,0,Satisfactory,2019-06-13,2020-06-29
+Delhi,Delhi,38,North,1,Moderate,2015-01-01,2020-06-30
+Ernakulam,Kerala,1,South,0,No 2019 data,2020-01-25,2020-06-30
+Gurugram,Haryana,4,North,1,Moderate,2016-01-23,2020-06-30
+Guwahati,Assam,1,North-East,0,Satisfactory,2019-02-17,2020-06-30
+Hyderabad,Telangana,6,South,1,Satisfactory,2015-03-31,2020-06-30
+Jaipur,Rajasthan,3,North,1,Moderate,2017-06-20,2020-06-30
+Jorapokhar,Jharkhand,1,East,0,Moderate,2017-04-21,2020-06-30
+Kochi,Kerala,1,South,0,No 2019 data,2020-01-23,2020-06-30
+Kolkata,West Bengal,7,East,0,Satisfactory,2018-04-11,2020-06-30
+Lucknow,Uttar Pradesh,5,North,1,Moderate,2015-03-21,2020-06-30
+Mumbai,Maharashtra,10,West & Central,0,Satisfactory,2018-05-07,2020-06-30
+Patna,Bihar,6,East,1,Moderate,2015-10-03,2020-06-30
+Shillong,Meghalaya,1,North-East,0,Not enough data,2019-08-28,2020-06-30
+Talcher,Odisha,1,East,0,Not enough data,2018-02-08,2020-06-30
+Thiruvananthapuram,Kerala,2,South,0,Satisfactory,2017-06-23,2020-06-30
+Visakhapatnam,Andhra Pradesh,1,South,0,Moderate,2016-07-07,2020-06-30

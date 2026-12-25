@@ -1,0 +1,205 @@
+// AdventureWorks Sales vs Target - DAX
+// Measures sit in an empty table called _Measures.
+
+
+// Calculated table: Date  (fiscal year Jul-Jun; mark as date table)
+Date =
+VAR FyStart = 7
+RETURN
+ADDCOLUMNS (
+    CALENDAR ( DATE ( 2017, 7, 1 ), DATE ( 2021, 12, 31 ) ),
+    "Month Start", DATE ( YEAR ( [Date] ), MONTH ( [Date] ), 1 ),
+    "Month", FORMAT ( [Date], "mmm yy" ),
+    "Month Sort", YEAR ( [Date] ) * 100 + MONTH ( [Date] ),
+    "Fiscal Year", "FY" & ( YEAR ( [Date] ) + IF ( MONTH ( [Date] ) >= FyStart, 1, 0 ) ),
+    "Fiscal Year No", YEAR ( [Date] ) + IF ( MONTH ( [Date] ) >= FyStart, 1, 0 ),
+    "Fiscal Month No", MOD ( MONTH ( [Date] ) - FyStart, 12 ) + 1,
+    "Fiscal Quarter", "Q" & ( INT ( MOD ( MONTH ( [Date] ) - FyStart, 12 ) / 3 ) + 1 ),
+    "Month in Quarter", MOD ( MONTH ( [Date] ) - 1, 3 ) + 1,
+    "Has Actuals", [Date] <= DATE ( 2020, 5, 31 )
+)
+
+
+// Parameter tables
+Price Increase = GENERATESERIES ( 0, 0.2, 0.01 )
+Price Increase Value = SELECTEDVALUE ( 'Price Increase'[Value], 0.05 )
+
+Target Scale = GENERATESERIES ( 0.5, 1.5, 0.05 )
+Target Scale Value = SELECTEDVALUE ( 'Target Scale'[Value], 1 )
+
+// Six targets look like they have an extra zero (see reports/analysis_findings.md, section 1).
+// This calculated column on fact_target removes it. The recorded value stays in [target].
+target_fixed = IF ( fact_target[target] >= 9000000, fact_target[target] / 10, fact_target[target] )
+
+// Slicer table: use the corrected targets (the default) or the recorded ones. Sort Basis by Order.
+Target Basis = DATATABLE ( "Basis", STRING, "Order", INTEGER, { { "Extra zeros fixed", 1 }, { "As recorded", 2 } } )
+
+// Field parameter: switch the breakdown of any chart
+Breakdown = {
+    ( "Salesperson",    NAMEOF ( dim_salesperson[Salesperson] ),   0 ),
+    ( "Region",         NAMEOF ( dim_region[Region] ),             1 ),
+    ( "Country",        NAMEOF ( dim_region[Country] ),            2 ),
+    ( "Category",       NAMEOF ( dim_product[Category] ),          3 ),
+    ( "Subcategory",    NAMEOF ( dim_product[Subcategory] ),       4 ),
+    ( "Business type",  NAMEOF ( dim_reseller[Business Type] ),    5 ),
+    ( "Reseller status", NAMEOF ( dim_reseller[status] ),          6 ),
+    ( "Discount band",  NAMEOF ( fact_sales[discount_band] ),      7 )
+}
+
+
+// Measures
+
+// Sales
+Sales = SUM ( fact_sales[sales] )
+Cost = SUM ( fact_sales[cost] )
+Gross Margin = [Sales] - [Cost]
+Gross Margin % = DIVIDE ( [Gross Margin], [Sales] )
+Orders = DISTINCTCOUNT ( fact_sales[SalesOrderNumber] )
+Units = SUM ( fact_sales[Quantity] )
+Avg Order Value = DIVIDE ( [Sales], [Orders] )
+Lines Below Cost % = DIVIDE ( CALCULATE ( COUNTROWS ( fact_sales ), fact_sales[below_cost] = 1 ), COUNTROWS ( fact_sales ) )
+Avg Discount = AVERAGEX ( fact_sales, fact_sales[discount_pct] )
+
+// Revenue the business gave away vs list price
+Discount Given = SUMX ( fact_sales, ( fact_sales[list_price] - fact_sales[unit_price] ) * fact_sales[Quantity] )
+
+// Time intelligence (fiscal year ends 30 June)
+Sales FYTD = TOTALYTD ( [Sales], 'Date'[Date], "6-30" )
+Sales PY = CALCULATE ( [Sales], SAMEPERIODLASTYEAR ( 'Date'[Date] ) )
+Sales FYTD PY = CALCULATE ( [Sales FYTD], SAMEPERIODLASTYEAR ( 'Date'[Date] ) )
+Sales YoY % = DIVIDE ( [Sales] - [Sales PY], [Sales PY] )
+Sales FYTD YoY % = DIVIDE ( [Sales FYTD] - [Sales FYTD PY], [Sales FYTD PY] )
+Sales Rolling 12M =
+CALCULATE ( [Sales], DATESINPERIOD ( 'Date'[Date], MAX ( 'Date'[Date] ), -12, MONTH ) )
+
+// Targets
+// Rep quotas exclude the Director's company-level number
+// SELECTEDVALUE falls back to 1, so every page uses the corrected targets unless the switch says otherwise
+Target =
+VAR b = SELECTEDVALUE ( 'Target Basis'[Order], 1 )
+RETURN
+    CALCULATE (
+        IF ( b = 1, SUM ( fact_target[target_fixed] ), SUM ( fact_target[target] ) ),
+        fact_target[is_company_target] = 0
+    ) * [Target Scale Value]
+
+Company Target =
+VAR b = SELECTEDVALUE ( 'Target Basis'[Order], 1 )
+RETURN
+    CALCULATE (
+        IF ( b = 1, SUM ( fact_target[target_fixed] ), SUM ( fact_target[target] ) ),
+        fact_target[is_company_target] = 1
+    ) * [Target Scale Value]
+
+// Rep quotas added up, against the company target (about 2.3 to 2.5)
+Quota vs Company Target = DIVIDE ( [Target], [Company Target] )
+
+// Only compare with months that have actuals (targets run to Dec 2021, sales stop May 2020)
+Target (Months With Actuals) = CALCULATE ( [Target], 'Date'[Has Actuals] = TRUE () )
+Company Target (Months With Actuals) = CALCULATE ( [Company Target], 'Date'[Has Actuals] = TRUE () )
+
+Attainment = DIVIDE ( [Sales], [Target (Months With Actuals)] )
+Company Attainment = DIVIDE ( [Sales], [Company Target (Months With Actuals)] )
+Variance to Target = [Sales] - [Target (Months With Actuals)]
+
+Attainment Tier =
+SWITCH (
+    TRUE (),
+    ISBLANK ( [Attainment] ), BLANK (),
+    [Attainment] >= 1, "On or above target",
+    [Attainment] >= 0.8, "Near target",
+    "Below target"
+)
+
+// Status colour for conditional formatting (field value)
+Attainment Colour =
+SWITCH ( [Attainment Tier], "On or above target", "#1baf7a", "Near target", "#2a78d6", "Below target", "#eb6834" )
+
+// Rank reps by attainment within the current filter
+Attainment Rank =
+IF (
+    HASONEVALUE ( dim_salesperson[Salesperson] ),
+    RANKX (
+        FILTER ( ALLSELECTED ( dim_salesperson[Salesperson] ), NOT ISBLANK ( [Attainment] ) ),
+        [Attainment], , DESC
+    )
+)
+
+// Forecast
+Forecast = SUM ( fact_sales_forecast[forecast] )
+Forecast Low = SUM ( fact_sales_forecast[low] )
+Forecast High = SUM ( fact_sales_forecast[high] )
+Rep Forecast = SUM ( fact_rep_forecast[forecast] )
+
+// One line for actuals then forecast on the same Date axis
+Sales Actual or Forecast = IF ( MAX ( 'Date'[Date] ) <= DATE ( 2020, 5, 31 ), [Sales], [Forecast] )
+
+// Fiscal-year landing = actuals so far + forecast for the rest
+FY Landing = [Sales] + CALCULATE ( [Forecast], 'Date'[Has Actuals] = FALSE () )
+FY Landing vs Company Target = DIVIDE ( [FY Landing], [Company Target] )
+Rep FY Landing vs Target = DIVIDE ( [Sales] + [Rep Forecast], [Target] )
+
+// What-if: list price increase on loss-making products
+Margin After Price Increase =
+SUMX (
+    fact_sales,
+    fact_sales[sales] * ( 1 + [Price Increase Value] ) - fact_sales[cost]
+)
+Margin % After Price Increase = DIVIDE ( [Margin After Price Increase], [Sales] * ( 1 + [Price Increase Value] ) )
+
+// Resellers
+Resellers Buying = DISTINCTCOUNT ( fact_sales[ResellerKey] )
+Quiet A-List Resellers =
+CALCULATE ( COUNTROWS ( dim_reseller ), dim_reseller[abc] = "A", dim_reseller[status] IN { "Dormant", "Overdue" } )
+Run Rate at Risk =
+CALCULATE ( SUM ( dim_reseller[annual_run_rate] ), dim_reseller[status] IN { "Dormant", "Overdue" } )
+
+// Territory
+Sales Outside Mapped Region = CALCULATE ( [Sales], fact_sales[in_assigned_territory] = 0 )
+Outside Mapped Region % = DIVIDE ( [Sales Outside Mapped Region], [Sales] )
+
+// Dynamic titles
+Title Attainment =
+VAR who = SELECTEDVALUE ( dim_salesperson[Salesperson], "All reps" )
+RETURN
+    who & ": " & FORMAT ( [Sales], "$#,0,,.0M" ) & " vs " & FORMAT ( [Target (Months With Actuals)], "$#,0,,.0M" )
+        & " target (" & FORMAT ( [Attainment], "0%" ) & ")"
+
+Title Margin =
+"Gross margin " & FORMAT ( [Gross Margin %], "0.0%" ) & "; " & FORMAT ( [Lines Below Cost %], "0%" )
+    & " of lines sold below cost"
+
+Title Price =
+"A " & FORMAT ( [Price Increase Value], "0%" ) & " price rise would lift margin to "
+    & FORMAT ( [Margin % After Price Increase], "0.0%" ) & " (if volume held)"
+
+
+// Calculation group: Time Comparison  (column: Period)
+// "Current"     SELECTEDMEASURE ()
+// "FYTD"        TOTALYTD ( SELECTEDMEASURE (), 'Date'[Date], "6-30" )
+// "PY"          CALCULATE ( SELECTEDMEASURE (), SAMEPERIODLASTYEAR ( 'Date'[Date] ) )
+// "YoY %"       VAR c = SELECTEDMEASURE ()  VAR p = CALCULATE ( SELECTEDMEASURE (), SAMEPERIODLASTYEAR ( 'Date'[Date] ) )
+//               RETURN DIVIDE ( c - p, p )
+// Format string: SELECTEDMEASUREFORMATSTRING (); "0.0%" for "YoY %"
+
+
+// Row-level security  (three roles, compared in reports/analysis_findings.md)
+
+// Role "Salesperson - own sales"  (on dim_salesperson)
+[UPN] = USERPRINCIPALNAME ()
+// dim_salesperson filters fact_sales, fact_target and fact_rep_forecast by EmployeeKey.
+
+// Role "Salesperson - mapped regions"  (on dim_salesperson_security)
+[UPN] = USERPRINCIPALNAME ()
+// dim_salesperson_security -> bridge_salesperson_region -> dim_region -> fact_sales.
+// Both bridge relationships: cross-filter BOTH, with "Apply security filter in both directions" ticked.
+
+// Role "Salesperson - own sales + mapped regions" (RECOMMENDED; a single filter on fact_sales)
+VAR me = LOOKUPVALUE ( dim_salesperson[EmployeeKey], dim_salesperson[UPN], USERPRINCIPALNAME () )
+VAR myRegions = CALCULATETABLE ( VALUES ( bridge_salesperson_region[SalesTerritoryKey] ),
+                                 bridge_salesperson_region[EmployeeKey] = me )
+RETURN fact_sales[EmployeeKey] = me || fact_sales[SalesTerritoryKey] IN myRegions
+
+// Role "Sales leadership": no filter.
+// Test with View as > jae-pak@adventureworks.com:
+//   own sales $8,099,817 | mapped regions (France, UK) $8,410,883 | combined $16,510,700

@@ -1,0 +1,24 @@
+rule_id,table,check,rows_affected,action,impact
+DQ-01,orders,orders outside 1 Jan 2017 - 19 Aug 2018 (sparse 2016; extract tails off from 22 Aug 2018),1550,"Kept, flagged in_analysis_window = False; excluded from trends, rates and forecasts. Including the tail would show a fake 70% collapse in the last week",High
+DQ-02,orders,handed to carrier before it was purchased,166,Carrier date set to NULL so handling time isn't negative; delivery date kept,Low
+DQ-03,orders,delivered to customer before carrier pickup,23,Carrier date set to NULL; total delivery time still valid,Low
+DQ-04,orders,status 'delivered' but no delivery date,8,No delivery time can be measured; treated like an undelivered order (overdue if past its promised date),Low
+DQ-05,orders,never delivered and already past promised date at extract,1725,Classed as 'Not delivered (overdue)' and counted as a delivery failure. Dropping them would hide the worst customer experiences and flatter recent months,High
+DQ-06,orders,canceled / unavailable,1234,"Kept for order counts, excluded from delivery metrics",Low
+DQ-07,reviews,orders with more than one review,547,Kept the most recently answered review per order (customers can update a review),Medium
+DQ-08,reviews,same review_id attached to several orders,1139,Kept on each order: one review written for a multi-order checkout applies to all of them,Low
+DQ-09,reviews,no title and no comment text,56194,Kept for score metrics; excluded from complaint-topic labelling,Low
+DQ-10,products,column names misspelled ('lenght'),2,Renamed to *_length,Low
+DQ-11,products,"categories missing from translation file: pc_gamer, portateis_cozinha_e_preparadores_de_alimentos",13,Translated manually in config.EXTRA_TRANSLATIONS,Low
+DQ-12,products,product with no category,610,Category set to 'unknown',Medium
+DQ-13,products,weight missing or 0 g,6,Set to NULL (a product can't weigh 0 g); filled with category median for modelling only,Low
+DQ-14,geolocation,coordinates outside Brazil,42,Removed,Low
+DQ-15,geolocation,many points per zip prefix (up to hundreds),981111,"Collapsed 1,000,121 points to 19,010 zip prefixes using the median point (robust to stray pins)",Low
+DQ-16,customers,zip prefix not found in geolocation table,279,"Used the median location of that state, flagged geo_is_approx",Low
+DQ-17,customers,customer_id is per-order; real person is customer_unique_id,2997,Customer dimension built on customer_unique_id; these people ordered more than once,Low
+DQ-18,sellers,zip prefix not found in geolocation table,7,"Used the median location of that state, flagged geo_is_approx",Low
+DQ-19,items,item with free shipping (freight = 0),383,Kept; valid promotional shipping,Low
+DQ-20,payments,payment_type 'not_defined',3,Relabelled 'unknown' (all on canceled orders),Low
+DQ-21,payments,0 installments on a card payment,2,Set to 1,Low
+DQ-22,payments,amount paid differs from items + freight by more than R$1,249,"Kept; mostly card interest on installment plans. Revenue metrics use item price, not payments",Low
+DQ-23,orders,order with no items,775,Kept for status counts; no revenue,Low

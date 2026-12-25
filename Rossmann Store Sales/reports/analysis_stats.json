@@ -1,0 +1,266 @@
+{
+  "headline": {
+    "stores": 1115,
+    "days": 942,
+    "total_sales": 5873180623.0,
+    "avg_sales_per_open_day": 6955.9591,
+    "avg_customers_per_open_day": 762.7772,
+    "avg_basket": 9.1193,
+    "forecast_stores": 856,
+    "forecast_total": 241665877.2383,
+    "forecast_low": 211295695.071,
+    "forecast_high": 277143091.2359
+  },
+  "gap_effect": {
+    "gap_stores": 180,
+    "drop_all_stores_h2_2014_vs_h2_2013": -0.1643,
+    "change_steady_stores_same": -0.0149,
+    "raw_yoy_2014": -0.053,
+    "lfl_yoy_2014": 0.0284
+  },
+  "promo_share_of_sales": 0.528,
+  "promo_share_of_open_days": 0.4464,
+  "weekday_promo": {
+    "1": {
+      "no_promo": 6222.7278,
+      "promo": 9772.9109
+    },
+    "2": {
+      "no_promo": 5716.4121,
+      "promo": 8277.6309
+    },
+    "3": {
+      "no_promo": 5617.729,
+      "promo": 7685.6825
+    },
+    "4": {
+      "no_promo": 5750.8827,
+      "promo": 7598.7884
+    },
+    "5": {
+      "no_promo": 6344.4118,
+      "promo": 7744.3882
+    },
+    "6": {
+      "no_promo": 5875.0849,
+      "promo": null
+    },
+    "7": {
+      "no_promo": 8224.7239,
+      "promo": null
+    }
+  },
+  "promo_lift": {
+    "median_sales_lift": 0.3921,
+    "median_customer_lift": 0.2037,
+    "median_basket_lift": 0.1524,
+    "p10_sales_lift": 0.2496,
+    "p90_sales_lift": 0.5515,
+    "by_store_type": {
+      "a": 0.3644,
+      "b": 0.14,
+      "c": 0.4023,
+      "d": 0.423
+    },
+    "share_of_lift_from_customers": 0.5606
+  },
+  "promo_lift_vs_store_size_spearman": {
+    "rho": -0.0851,
+    "p": 0.00446
+  },
+  "promo2": {
+    "stores_enrolled": 571,
+    "cross_section_gap": -0.1077,
+    "within_store_median_effect": -0.0105,
+    "within_store_stores": 571,
+    "wilcoxon_p": 1.56e-28
+  },
+  "closure_effect": {
+    "after_reopening_index": {
+      "1": 1.3999,
+      "2": 1.2329,
+      "3": 1.3111,
+      "4": 1.2949,
+      "5": 1.1706,
+      "6": 1.2259,
+      "7": 1.0881
+    },
+    "before_closure_index": {
+      "1": 0.7916,
+      "2": 0.9414,
+      "3": 1.0131,
+      "4": 0.7764,
+      "5": 0.955,
+      "6": 1.0074,
+      "7": 1.1115
+    }
+  },
+  "december_vs_rest": 0.2566,
+  "peak_pre_christmas_index": 1.9141,
+  "competition": {
+    "distance_vs_sales_spearman": -0.0281,
+    "distance_p": 0.349,
+    "events": 160,
+    "median_change_events": -0.0677,
+    "median_change_placebo": 0.0049,
+    "placebo_p05": -0.0636,
+    "placebo_p95": 0.0742,
+    "share_events_below_noise": 0.5437,
+    "mann_whitney_p": 1.75e-32,
+    "lost_10pct_plus": 55,
+    "impact_counts": {
+      "No opening in window": 955,
+      "Within normal noise": 66,
+      "Lost >10%": 55,
+      "Lost (beyond normal noise)": 32,
+      "Gained (beyond normal noise)": 7
+    },
+    "median_change_near_half": -0.1374,
+    "median_change_far_half": -0.0367,
+    "median_distance_events_m": 2265.0
+  },
+  "backtest": [
+    {
+      "model": "Gradient boosting (global)",
+      "scope": "All stores",
+      "rmspe": 0.117,
+      "wape": 0.0849,
+      "bias_pct": -0.0103
+    },
+    {
+      "model": "Store x weekday x promo median, last 3 months",
+      "scope": "All stores",
+      "rmspe": 0.1381,
+      "wape": 0.0986,
+      "bias_pct": 0.0077
+    },
+    {
+      "model": "Store x weekday average, all history",
+      "scope": "All stores",
+      "rmspe": 0.2356,
+      "wape": 0.1797,
+      "bias_pct": -0.0051
+    },
+    {
+      "model": "Gradient boosting (global)",
+      "scope": "Store type a",
+      "rmspe": 0.1208,
+      "wape": 0.0857,
+      "bias_pct": -0.0084
+    },
+    {
+      "model": "Gradient boosting (global)",
+      "scope": "Store type b",
+      "rmspe": 0.1071,
+      "wape": 0.076,
+      "bias_pct": -0.0285
+    },
+    {
+      "model": "Gradient boosting (global)",
+      "scope": "Store type c",
+      "rmspe": 0.1209,
+      "wape": 0.0865,
+      "bias_pct": -0.0145
+    },
+    {
+      "model": "Gradient boosting (global)",
+      "scope": "Store type d",
+      "rmspe": 0.1089,
+      "wape": 0.0836,
+      "bias_pct": -0.0103
+    }
+  ],
+  "forecast_vs_last_year": {
+    "forecast_weeks_sum": 167091185.984,
+    "same_weeks_2014": 162841515.0,
+    "change": 0.0261,
+    "stores_compared": 676
+  },
+  "growth": {
+    "median_yoy": 0.0355,
+    "tiers": {
+      "Stable": 631,
+      "Growing": 410,
+      "Declining": 74
+    },
+    "by_store_type": {
+      "a": 0.0268,
+      "b": 0.0554,
+      "c": 0.0399,
+      "d": 0.0499
+    }
+  },
+  "store_type": [
+    {
+      "StoreType": "a",
+      "stores": 602,
+      "sales_per_day": 6925.7,
+      "customers_per_day": 795.42
+    },
+    {
+      "StoreType": "b",
+      "stores": 17,
+      "sales_per_day": 10233.38,
+      "customers_per_day": 2022.21
+    },
+    {
+      "StoreType": "c",
+      "stores": 148,
+      "sales_per_day": 6933.13,
+      "customers_per_day": 815.54
+    },
+    {
+      "StoreType": "d",
+      "stores": 348,
+      "sales_per_day": 6822.3,
+      "customers_per_day": 606.35
+    }
+  ],
+  "forecast_reliability": {
+    "Fair (6-12%)": 883,
+    "Reliable (<6% error)": 124,
+    "Volatile (>12%)": 108
+  },
+  "feature_importance_top": [
+    {
+      "feature": "store_dow_log_sales",
+      "rmse_increase": 0.3835
+    },
+    {
+      "feature": "Promo",
+      "rmse_increase": 0.1283
+    },
+    {
+      "feature": "day",
+      "rmse_increase": 0.0218
+    },
+    {
+      "feature": "DayOfWeek",
+      "rmse_increase": 0.0217
+    },
+    {
+      "feature": "store_promo_lift",
+      "rmse_increase": 0.0159
+    },
+    {
+      "feature": "log_competitor_distance",
+      "rmse_increase": 0.0072
+    },
+    {
+      "feature": "competitor_months_open",
+      "rmse_increase": 0.0071
+    },
+    {
+      "feature": "store_log_sales",
+      "rmse_increase": 0.0066
+    }
+  ],
+  "promo_planner_5_days": {
+    "extra_sales": 13310280.0497,
+    "high_responder_share": 0.4167
+  },
+  "competitor_annual_sales_at_risk": 26369571.5827,
+  "competitor_hurt_stores": 87,
+  "lfl_jan_jul_2015_vs_2014": 0.0321,
+  "forecast_vs_same_days_ly_lfl": 0.0278
+}

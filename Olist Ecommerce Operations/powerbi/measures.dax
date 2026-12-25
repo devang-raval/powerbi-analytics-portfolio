@@ -1,0 +1,299 @@
+// Olist E-commerce Operations - DAX
+// Measures sit in an empty table called _Measures.
+
+
+// Calculated table: Date  (mark as date table)
+Date =
+VAR _start = MIN ( fact_order[purchase_date] )
+VAR _end   = MAX ( fact_order_forecast[week_start] ) + 6
+RETURN
+    ADDCOLUMNS (
+        CALENDAR ( DATE ( YEAR ( _start ), 1, 1 ), DATE ( YEAR ( _end ), 12, 31 ) ),
+        "Year", YEAR ( [Date] ),
+        "Month Start", DATE ( YEAR ( [Date] ), MONTH ( [Date] ), 1 ),
+        "Month", FORMAT ( [Date], "mmm yy" ),
+        "Month Sort", YEAR ( [Date] ) * 100 + MONTH ( [Date] ),
+        "Week Start", [Date] - WEEKDAY ( [Date], 3 ),
+        "Weekday", FORMAT ( [Date], "ddd" ),
+        "Weekday Sort", WEEKDAY ( [Date], 2 ),
+        "Quarter", "Q" & QUARTER ( [Date] ) & " " & YEAR ( [Date] )
+    )
+
+
+// Calculated table: KPI Selector (field parameter over MEASURES)
+// One trend chart; the viewer picks which KPI it shows.
+KPI Selector = {
+    ( "Orders",               NAMEOF ( [Orders (Window)] ),          0 ),
+    ( "Late or undelivered %", NAMEOF ( [Late or Undelivered %] ),   1 ),
+    ( "Average review",       NAMEOF ( [Avg Review] ),               2 ),
+    ( "1-2 star review %",    NAMEOF ( [Negative Review %] ),        3 ),
+    ( "Avg delivery days",    NAMEOF ( [Avg Delivery Days] ),        4 ),
+    ( "GMV",                  NAMEOF ( [GMV] ),                      5 )
+}
+
+
+// Calculated table: Promise Tightening (what-if parameter, 0-15 days)
+Promise Tightening = GENERATESERIES ( 0, 15, 1 )
+Promise Tightening Value = SELECTEDVALUE ( 'Promise Tightening'[Value], 0 )
+
+
+// Measures
+
+// Volume
+Orders = COUNTROWS ( fact_order )
+
+Orders (Window) =
+// Excludes sparse 2016 and the partially-loaded tail after 19 Aug 2018
+CALCULATE ( [Orders], fact_order[in_analysis_window] = TRUE () )
+
+GMV =
+// Item value (excl. freight). fact_order carries it per order, so every order-level slicer applies.
+CALCULATE ( SUM ( fact_order[items_value] ), fact_order[in_analysis_window] = TRUE () )
+
+Item GMV (Item Grain) =
+// For product and seller pages, where the item's own category/seller matters
+SUM ( fact_order_item[price] )
+
+Freight = CALCULATE ( SUM ( fact_order[freight_value] ), fact_order[in_analysis_window] = TRUE () )
+
+Freight % of Item Value =
+DIVIDE ( [Freight], CALCULATE ( SUM ( fact_order[items_value] ), fact_order[in_analysis_window] = TRUE () ) )
+
+Avg Order Value =
+DIVIDE ( CALCULATE ( SUM ( fact_order[items_value] ), fact_order[in_analysis_window] = TRUE () ), [Orders (Window)] )
+
+Customers = CALCULATE ( DISTINCTCOUNT ( fact_order[customer_key] ), fact_order[in_analysis_window] = TRUE () )
+
+Repeat Customer % =
+VAR _custs =
+    CALCULATETABLE (
+        ADDCOLUMNS ( VALUES ( fact_order[customer_key] ), "@n", CALCULATE ( COUNTROWS ( fact_order ) ) ),
+        fact_order[in_analysis_window] = TRUE ()
+    )
+RETURN
+    DIVIDE ( COUNTROWS ( FILTER ( _custs, [@n] > 1 ) ), COUNTROWS ( _custs ) )
+
+
+// Delivery
+Delivery-Scored Orders =
+// On time + late + never delivered. Canceled and in-progress orders have no delivery result.
+CALCULATE ( [Orders (Window)], fact_order[is_delivery_scored] = TRUE () )
+
+Late Orders = CALCULATE ( [Delivery-Scored Orders], fact_order[is_late] = TRUE () )
+
+Late or Undelivered % = DIVIDE ( [Late Orders], [Delivery-Scored Orders] )
+
+On-Time % = 1 - [Late or Undelivered %]
+
+Never Delivered = CALCULATE ( [Orders (Window)], fact_order[delivery_outcome] = "Not delivered (overdue)" )
+
+Late % (Delivered Only) =
+// The number most dashboards show - it quietly drops the ~1,700 orders that never arrived
+DIVIDE (
+    CALCULATE ( [Orders (Window)], fact_order[delivery_outcome] = "Late" ),
+    CALCULATE ( [Orders (Window)], fact_order[delivery_outcome] IN { "On time", "Late" } )
+)
+
+Avg Delivery Days =
+CALCULATE ( AVERAGE ( fact_order[delivery_days] ), fact_order[in_analysis_window] = TRUE () )
+
+Median Delivery Days =
+CALCULATE ( MEDIAN ( fact_order[delivery_days] ), fact_order[in_analysis_window] = TRUE () )
+
+Avg Promised Days =
+CALCULATE ( AVERAGE ( fact_order[promised_days] ), fact_order[in_analysis_window] = TRUE (),
+            NOT ISBLANK ( fact_order[delivered_customer_date] ) )
+
+Avg Days Early =
+CALCULATE ( -AVERAGE ( fact_order[days_vs_promise] ), fact_order[in_analysis_window] = TRUE () )
+
+Avg Seller Handling Days =
+CALCULATE ( AVERAGE ( fact_order[handling_days] ), fact_order[in_analysis_window] = TRUE () )
+
+Avg Carrier Transit Days =
+CALCULATE ( AVERAGE ( fact_order[transit_days] ), fact_order[in_analysis_window] = TRUE () )
+
+Carrier Share of Delivery Time =
+DIVIDE ( [Avg Carrier Transit Days], [Avg Seller Handling Days] + [Avg Carrier Transit Days] )
+
+Missed Ship Limit % =
+DIVIDE (
+    CALCULATE ( [Orders (Window)], fact_order[missed_ship_limit] = TRUE () ),
+    CALCULATE ( [Orders (Window)], NOT ISBLANK ( fact_order[handling_days] ) )
+)
+
+Late % When Seller Missed Limit =
+CALCULATE ( [Late or Undelivered %], fact_order[missed_ship_limit] = TRUE () )
+
+Late % When Seller Shipped On Time =
+CALCULATE ( [Late or Undelivered %], fact_order[missed_ship_limit] = FALSE (),
+            NOT ISBLANK ( fact_order[handling_days] ) )
+
+Late % by Seller State =
+// Same measure, but the state slicer/map now means "where the seller ships from"
+CALCULATE ( [Late or Undelivered %], USERELATIONSHIP ( dim_state[state], fact_order[main_seller_state] ) )
+
+Late Orders Delivered by Date =
+// Switch the date axis from "purchased" to "delivered"
+CALCULATE ( [Late Orders], USERELATIONSHIP ( 'Date'[Date], fact_order[delivered_customer_date] ) )
+
+
+// Promise what-if
+Late % if Promise Tightened =
+// "If we promised N days sooner, how many orders would miss?" Recomputed live, so it
+// respects every slicer (state, category, month) - not a lookup from a static table.
+VAR _n = [Promise Tightening Value]
+VAR _lateDelivered =
+    CALCULATE (
+        [Orders (Window)],
+        fact_order[delivery_outcome] IN { "On time", "Late" },
+        FILTER ( VALUES ( fact_order[days_vs_promise] ), fact_order[days_vs_promise] + _n > 0 )
+    )
+RETURN
+    DIVIDE ( _lateDelivered + [Never Delivered], [Delivery-Scored Orders] )
+
+Late % Increase from Tightening = [Late % if Promise Tightened] - [Late or Undelivered %]
+
+
+// Reviews
+Reviews = CALCULATE ( COUNT ( fact_order[review_score] ), fact_order[in_analysis_window] = TRUE () )
+
+Avg Review = CALCULATE ( AVERAGE ( fact_order[review_score] ), fact_order[in_analysis_window] = TRUE () )
+
+Negative Review % =
+DIVIDE ( CALCULATE ( [Reviews], fact_order[review_score] <= 2 ), [Reviews] )
+
+Review-Based NPS =
+// 5 stars = promoter, 1-3 = detractor. A rough proxy, labelled as such on the page.
+VAR _r = [Reviews]
+RETURN
+    DIVIDE ( CALCULATE ( [Reviews], fact_order[review_score] = 5 )
+             - CALCULATE ( [Reviews], fact_order[review_score] <= 3 ), _r ) * 100
+
+Avg Review - On Time =
+CALCULATE ( [Avg Review], fact_order[is_delivery_scored] = TRUE (), fact_order[is_late] = FALSE () )
+
+Avg Review - Late =
+CALCULATE ( [Avg Review], fact_order[is_delivery_scored] = TRUE (), fact_order[is_late] = TRUE () )
+
+Review Penalty for Lateness = [Avg Review - On Time] - [Avg Review - Late]
+
+Late Share of Negative Reviews =
+DIVIDE (
+    CALCULATE ( [Reviews], fact_order[review_score] <= 2, fact_order[is_late] = TRUE () ),
+    CALCULATE ( [Reviews], fact_order[review_score] <= 2 )
+)
+
+Negative Reviews Avoidable by On-Time Delivery =
+// If late orders had scored like on-time orders, how many 1-2 star reviews disappear?
+VAR _lateReviews = CALCULATE ( [Reviews], fact_order[is_late] = TRUE (), fact_order[is_delivery_scored] = TRUE () )
+VAR _negLate     = CALCULATE ( [Negative Review %], fact_order[is_late] = TRUE (), fact_order[is_delivery_scored] = TRUE () )
+VAR _negOnTime   = CALCULATE ( [Negative Review %], fact_order[is_late] = FALSE (), fact_order[is_delivery_scored] = TRUE () )
+RETURN
+    _lateReviews * ( _negLate - _negOnTime )
+
+
+// Complaint topics
+Negative Commented Reviews =
+CALCULATE ( [Reviews], fact_order[review_score] <= 2, fact_order[has_comment] = TRUE () )
+
+Topic: Not Received % = DIVIDE ( CALCULATE ( SUM ( fact_order[topic_not_received] ), fact_order[review_score] <= 2, fact_order[in_analysis_window] = TRUE () ), [Negative Commented Reviews] )
+Topic: Late Delivery % = DIVIDE ( CALCULATE ( SUM ( fact_order[topic_late_delivery] ), fact_order[review_score] <= 2, fact_order[in_analysis_window] = TRUE () ), [Negative Commented Reviews] )
+Topic: Wrong or Missing Item % = DIVIDE ( CALCULATE ( SUM ( fact_order[topic_wrong_or_missing_item] ), fact_order[review_score] <= 2, fact_order[in_analysis_window] = TRUE () ), [Negative Commented Reviews] )
+Topic: Damaged or Defective % = DIVIDE ( CALCULATE ( SUM ( fact_order[topic_damaged_or_defective] ), fact_order[review_score] <= 2, fact_order[in_analysis_window] = TRUE () ), [Negative Commented Reviews] )
+Topic: Poor Quality % = DIVIDE ( CALCULATE ( SUM ( fact_order[topic_poor_quality] ), fact_order[review_score] <= 2, fact_order[in_analysis_window] = TRUE () ), [Negative Commented Reviews] )
+Topic: Seller or Support % = DIVIDE ( CALCULATE ( SUM ( fact_order[topic_seller_or_support] ), fact_order[review_score] <= 2, fact_order[in_analysis_window] = TRUE () ), [Negative Commented Reviews] )
+
+Strike Mentions = CALCULATE ( SUM ( fact_order[mentions_strike] ), fact_order[in_analysis_window] = TRUE () )
+
+
+// Late-risk model
+High-Risk Orders = CALCULATE ( [Delivery-Scored Orders], fact_order[late_risk_tier] = "High" )
+
+High-Risk Share of Orders = DIVIDE ( [High-Risk Orders], [Delivery-Scored Orders] )
+
+Late % - High Risk = CALCULATE ( [Late or Undelivered %], fact_order[late_risk_tier] = "High" )
+
+Late Orders Caught (High + Medium) =
+DIVIDE ( CALCULATE ( [Late Orders], fact_order[late_risk_tier] IN { "High", "Medium" } ), [Late Orders] )
+
+Avg Late Risk Score = CALCULATE ( AVERAGE ( fact_order[late_risk_score] ), fact_order[in_analysis_window] = TRUE () )
+
+Test-Period Late % =
+// Validation view: only orders the model never trained on
+CALCULATE ( [Late or Undelivered %], fact_order[risk_sample] = "Test" )
+
+
+// Forecast
+Selected Series = SELECTEDVALUE ( fact_order_forecast[series], "All orders" )
+
+Weekly Orders (Actual) =
+VAR _s = [Selected Series]
+RETURN CALCULATE ( SUM ( fact_order_forecast[actual] ), fact_order_forecast[series] = _s )
+
+Weekly Orders (Forecast) =
+VAR _s = [Selected Series]
+RETURN CALCULATE ( SUM ( fact_order_forecast[forecast] ), fact_order_forecast[series] = _s )
+
+Weekly Orders (Low) =
+VAR _s = [Selected Series]
+RETURN CALCULATE ( SUM ( fact_order_forecast[forecast_low] ), fact_order_forecast[series] = _s )
+
+Weekly Orders (High) =
+VAR _s = [Selected Series]
+RETURN CALCULATE ( SUM ( fact_order_forecast[forecast_high] ), fact_order_forecast[series] = _s )
+
+Forecast Model Used =
+VAR _s = [Selected Series]
+RETURN CALCULATE ( MAX ( fact_order_forecast[model] ), fact_order_forecast[series] = _s, NOT ISBLANK ( fact_order_forecast[forecast] ) )
+
+Forecast WAPE (Holdout) =
+VAR _s = [Selected Series]
+RETURN CALCULATE ( MAX ( forecast_backtest_scores[wape] ), forecast_backtest_scores[series] = _s,
+                   forecast_backtest_scores[selected] = TRUE () )
+
+Next 12 Weeks Orders =
+VAR _s = [Selected Series]
+RETURN CALCULATE ( SUM ( fact_order_forecast[forecast] ), fact_order_forecast[series] = _s, REMOVEFILTERS ( 'Date' ) )
+
+
+// Data quality
+DQ Rules Applied = COUNTROWS ( data_quality_log )
+Orders Outside Window = CALCULATE ( [Orders], fact_order[in_analysis_window] = FALSE () )
+
+
+// Dynamic titles
+Title Delivery =
+VAR _where =
+    IF ( ISFILTERED ( dim_state[state] ),
+         CONCATENATEX ( VALUES ( dim_state[state] ), dim_state[state], ", " ), "Brazil" )
+RETURN
+    _where & ": " & FORMAT ( [Late or Undelivered %], "0.0%" ) & " of orders late or never delivered, "
+        & FORMAT ( [Avg Days Early], "0" ) & " days early on average when on time"
+
+Title What-If =
+"Promising " & [Promise Tightening Value] & " days sooner would push late orders from "
+    & FORMAT ( [Late or Undelivered %], "0.0%" ) & " to " & FORMAT ( [Late % if Promise Tightened], "0.0%" )
+
+Title Forecast =
+[Selected Series] & ": about " & FORMAT ( DIVIDE ( [Next 12 Weeks Orders], 12 ), "#,0" )
+    & " orders a week expected (" & [Forecast Model Used] & ", holdout error "
+    & FORMAT ( [Forecast WAPE (Holdout)], "0%" ) & ")"
+
+
+// Calculation group: Time Comparison  (column: Comparison)
+// "Current"          SELECTEDMEASURE ()
+// "Prior Month"      CALCULATE ( SELECTEDMEASURE (), DATEADD ( 'Date'[Date], -1, MONTH ) )
+// "Same Month LY"    CALCULATE ( SELECTEDMEASURE (), SAMEPERIODLASTYEAR ( 'Date'[Date] ) )
+// "YoY Change"       VAR _c = SELECTEDMEASURE ()
+//                    VAR _p = CALCULATE ( SELECTEDMEASURE (), SAMEPERIODLASTYEAR ( 'Date'[Date] ) )
+//                    RETURN IF ( NOT ISBLANK ( _p ), _c - _p )
+// "Rolling 3 Months" CALCULATE ( SELECTEDMEASURE (), DATESINPERIOD ( 'Date'[Date], MAX ( 'Date'[Date] ), -3, MONTH ) )
+
+
+// Row-level security - Modeling > Manage roles
+// Role "Regional Manager" on dim_region_manager:
+[manager_email] = USERPRINCIPALNAME ()
+// Filter flows dim_region_manager -> dim_state -> fact_order (customer state).
+// Role "Head Office": no filter.
+// Test: View as > Other user > northeast.manager@olist-demo.com

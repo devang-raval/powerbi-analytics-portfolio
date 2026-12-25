@@ -1,0 +1,800 @@
+{
+  "headline": {
+    "orders_in_window": 97891,
+    "delivery_scored": 96733,
+    "late_or_undelivered_rate": 0.0849,
+    "late_rate_delivered_only": 0.0685,
+    "overdue_undelivered": 1700,
+    "avg_review": 4.085,
+    "negative_review_share": 0.147,
+    "median_delivery_days": 10.2947,
+    "median_promised_days": 23.2718,
+    "median_days_early": 12.0
+  },
+  "monthly_late_rate": {
+    "2017-01": 0.075,
+    "2017-02": 0.0664,
+    "2017-03": 0.0715,
+    "2017-04": 0.0947,
+    "2017-05": 0.0552,
+    "2017-06": 0.0515,
+    "2017-07": 0.0461,
+    "2017-08": 0.0471,
+    "2017-09": 0.0613,
+    "2017-10": 0.0563,
+    "2017-11": 0.14,
+    "2017-12": 0.0922,
+    "2018-01": 0.0725,
+    "2018-02": 0.1503,
+    "2018-03": 0.2083,
+    "2018-04": 0.0617,
+    "2018-05": 0.0771,
+    "2018-06": 0.0195,
+    "2018-07": 0.0457,
+    "2018-08": 0.0826
+  },
+  "strike_mentions_by_month": {
+    "2017-04": 11,
+    "2017-05": 2,
+    "2017-09": 13,
+    "2017-10": 3,
+    "2017-11": 1,
+    "2018-02": 10,
+    "2018-03": 6,
+    "2018-04": 4,
+    "2018-05": 57,
+    "2018-06": 1
+  },
+  "review_by_delivery_bucket": [
+    {
+      "bucket": "10+ days early",
+      "orders": 60870,
+      "avg_score": 4.3239,
+      "negative": 0.0887
+    },
+    {
+      "bucket": "1-9 days early",
+      "orders": 25941,
+      "avg_score": 4.2197,
+      "negative": 0.1007
+    },
+    {
+      "bucket": "On the day",
+      "orders": 1225,
+      "avg_score": 4.0261,
+      "negative": 0.1249
+    },
+    {
+      "bucket": "1-3 days late",
+      "orders": 1836,
+      "avg_score": 3.2832,
+      "negative": 0.3235
+    },
+    {
+      "bucket": "4-7 days late",
+      "orders": 1743,
+      "avg_score": 2.1038,
+      "negative": 0.677
+    },
+    {
+      "bucket": "8-14 days late",
+      "orders": 1444,
+      "avg_score": 1.6676,
+      "negative": 0.8026
+    },
+    {
+      "bucket": "15+ days late",
+      "orders": 1333,
+      "avg_score": 1.7247,
+      "negative": 0.7832
+    },
+    {
+      "bucket": "Never arrived",
+      "orders": 1614,
+      "avg_score": 1.8086,
+      "negative": 0.7596
+    }
+  ],
+  "review_late_vs_ontime": {
+    "avg_on_time": 4.2891,
+    "avg_late": 2.1733,
+    "neg_on_time": 0.0928,
+    "neg_late": 0.6528,
+    "mann_whitney_p": 0.0,
+    "late_share_of_orders": 0.083,
+    "late_share_of_negative_reviews": 0.3892
+  },
+  "time_split_median_days": {
+    "on_time": {
+      "handling_days": 2.1604,
+      "transit_days": 6.9836
+    },
+    "late": {
+      "handling_days": 3.4972,
+      "transit_days": 26.2252
+    }
+  },
+  "missed_ship_limit": {
+    "share_of_orders": 0.0899,
+    "late_rate_missed": 0.2111,
+    "late_rate_met": 0.0545,
+    "share_of_late_orders": 0.2769,
+    "chi2_p": 0.0
+  },
+  "state_late_rate": [
+    {
+      "customer_state": "RO",
+      "n": 246,
+      "k": 10,
+      "rate": 0.0407,
+      "lo": 0.0222,
+      "hi": 0.0732,
+      "region": "North"
+    },
+    {
+      "customer_state": "AM",
+      "n": 147,
+      "k": 6,
+      "rate": 0.0408,
+      "lo": 0.0188,
+      "hi": 0.0862,
+      "region": "North"
+    },
+    {
+      "customer_state": "AP",
+      "n": 68,
+      "k": 3,
+      "rate": 0.0441,
+      "lo": 0.0151,
+      "hi": 0.1219,
+      "region": "North"
+    },
+    {
+      "customer_state": "AC",
+      "n": 80,
+      "k": 4,
+      "rate": 0.05,
+      "lo": 0.0196,
+      "hi": 0.1216,
+      "region": "North"
+    },
+    {
+      "customer_state": "PR",
+      "n": 4911,
+      "k": 259,
+      "rate": 0.0527,
+      "lo": 0.0468,
+      "hi": 0.0593,
+      "region": "South"
+    },
+    {
+      "customer_state": "MG",
+      "n": 11327,
+      "k": 656,
+      "rate": 0.0579,
+      "lo": 0.0538,
+      "hi": 0.0624,
+      "region": "Southeast"
+    },
+    {
+      "customer_state": "SP",
+      "n": 40282,
+      "k": 2417,
+      "rate": 0.06,
+      "lo": 0.0577,
+      "hi": 0.0624,
+      "region": "Southeast"
+    },
+    {
+      "customer_state": "RS",
+      "n": 5364,
+      "k": 394,
+      "rate": 0.0735,
+      "lo": 0.0668,
+      "hi": 0.0807,
+      "region": "South"
+    },
+    {
+      "customer_state": "MT",
+      "n": 895,
+      "k": 67,
+      "rate": 0.0749,
+      "lo": 0.0594,
+      "hi": 0.094,
+      "region": "Center-West"
+    },
+    {
+      "customer_state": "DF",
+      "n": 2095,
+      "k": 159,
+      "rate": 0.0759,
+      "lo": 0.0653,
+      "hi": 0.088,
+      "region": "Center-West"
+    },
+    {
+      "customer_state": "GO",
+      "n": 1980,
+      "k": 168,
+      "rate": 0.0848,
+      "lo": 0.0734,
+      "hi": 0.0979,
+      "region": "Center-West"
+    },
+    {
+      "customer_state": "SC",
+      "n": 3564,
+      "k": 344,
+      "rate": 0.0965,
+      "lo": 0.0873,
+      "hi": 0.1067,
+      "region": "South"
+    },
+    {
+      "customer_state": "MS",
+      "n": 707,
+      "k": 75,
+      "rate": 0.1061,
+      "lo": 0.0855,
+      "hi": 0.1309,
+      "region": "Center-West"
+    },
+    {
+      "customer_state": "RN",
+      "n": 475,
+      "k": 52,
+      "rate": 0.1095,
+      "lo": 0.0845,
+      "hi": 0.1407,
+      "region": "Northeast"
+    },
+    {
+      "customer_state": "TO",
+      "n": 278,
+      "k": 31,
+      "rate": 0.1115,
+      "lo": 0.0797,
+      "hi": 0.1539,
+      "region": "North"
+    },
+    {
+      "customer_state": "ES",
+      "n": 2002,
+      "k": 236,
+      "rate": 0.1179,
+      "lo": 0.1045,
+      "hi": 0.1327,
+      "region": "Southeast"
+    },
+    {
+      "customer_state": "PE",
+      "n": 1631,
+      "k": 202,
+      "rate": 0.1239,
+      "lo": 0.1087,
+      "hi": 0.1407,
+      "region": "Northeast"
+    },
+    {
+      "customer_state": "PB",
+      "n": 527,
+      "k": 68,
+      "rate": 0.129,
+      "lo": 0.1031,
+      "hi": 0.1604,
+      "region": "Northeast"
+    },
+    {
+      "customer_state": "PA",
+      "n": 965,
+      "k": 129,
+      "rate": 0.1337,
+      "lo": 0.1137,
+      "hi": 0.1566,
+      "region": "North"
+    },
+    {
+      "customer_state": "BA",
+      "n": 3329,
+      "k": 481,
+      "rate": 0.1445,
+      "lo": 0.133,
+      "hi": 0.1568,
+      "region": "Northeast"
+    },
+    {
+      "customer_state": "RJ",
+      "n": 12536,
+      "k": 1838,
+      "rate": 0.1466,
+      "lo": 0.1405,
+      "hi": 0.1529,
+      "region": "Southeast"
+    },
+    {
+      "customer_state": "PI",
+      "n": 488,
+      "k": 80,
+      "rate": 0.1639,
+      "lo": 0.1337,
+      "hi": 0.1994,
+      "region": "Northeast"
+    },
+    {
+      "customer_state": "CE",
+      "n": 1313,
+      "k": 219,
+      "rate": 0.1668,
+      "lo": 0.1476,
+      "hi": 0.1879,
+      "region": "Northeast"
+    },
+    {
+      "customer_state": "SE",
+      "n": 342,
+      "k": 61,
+      "rate": 0.1784,
+      "lo": 0.1414,
+      "hi": 0.2224,
+      "region": "Northeast"
+    },
+    {
+      "customer_state": "RR",
+      "n": 43,
+      "k": 8,
+      "rate": 0.186,
+      "lo": 0.0974,
+      "hi": 0.3262,
+      "region": "North"
+    },
+    {
+      "customer_state": "MA",
+      "n": 729,
+      "k": 143,
+      "rate": 0.1962,
+      "lo": 0.169,
+      "hi": 0.2265,
+      "region": "Northeast"
+    },
+    {
+      "customer_state": "AL",
+      "n": 409,
+      "k": 98,
+      "rate": 0.2396,
+      "lo": 0.2008,
+      "hi": 0.2833,
+      "region": "Northeast"
+    }
+  ],
+  "state_chi2_p": 0.0,
+  "region_late_rate": {
+    "Center-West": {
+      "rate": 0.0826,
+      "orders": 5677
+    },
+    "North": {
+      "rate": 0.1045,
+      "orders": 1827
+    },
+    "Northeast": {
+      "rate": 0.1519,
+      "orders": 9243
+    },
+    "South": {
+      "rate": 0.072,
+      "orders": 13839
+    },
+    "Southeast": {
+      "rate": 0.0778,
+      "orders": 66147
+    }
+  },
+  "promise_padding": {
+    "median_days_early": 12.0,
+    "share_10plus_early": 0.6439,
+    "p25_days_early": 7.0,
+    "p75_days_early": 17.0
+  },
+  "promise_whatif": [
+    {
+      "days_removed_from_promise": 0,
+      "late_rate": 0.0849,
+      "avg_promised_days": 23.2718
+    },
+    {
+      "days_removed_from_promise": 1,
+      "late_rate": 0.0976,
+      "avg_promised_days": 22.2718
+    },
+    {
+      "days_removed_from_promise": 2,
+      "late_rate": 0.1118,
+      "avg_promised_days": 21.2718
+    },
+    {
+      "days_removed_from_promise": 3,
+      "late_rate": 0.1268,
+      "avg_promised_days": 20.2718
+    },
+    {
+      "days_removed_from_promise": 4,
+      "late_rate": 0.144,
+      "avg_promised_days": 19.2718
+    },
+    {
+      "days_removed_from_promise": 5,
+      "late_rate": 0.163,
+      "avg_promised_days": 18.2718
+    },
+    {
+      "days_removed_from_promise": 6,
+      "late_rate": 0.185,
+      "avg_promised_days": 17.2718
+    },
+    {
+      "days_removed_from_promise": 7,
+      "late_rate": 0.2215,
+      "avg_promised_days": 16.2718
+    },
+    {
+      "days_removed_from_promise": 8,
+      "late_rate": 0.2706,
+      "avg_promised_days": 15.2718
+    },
+    {
+      "days_removed_from_promise": 9,
+      "late_rate": 0.32,
+      "avg_promised_days": 14.2718
+    },
+    {
+      "days_removed_from_promise": 10,
+      "late_rate": 0.3674,
+      "avg_promised_days": 13.2718
+    },
+    {
+      "days_removed_from_promise": 11,
+      "late_rate": 0.4152,
+      "avg_promised_days": 12.2718
+    },
+    {
+      "days_removed_from_promise": 12,
+      "late_rate": 0.4627,
+      "avg_promised_days": 11.2718
+    },
+    {
+      "days_removed_from_promise": 13,
+      "late_rate": 0.5093,
+      "avg_promised_days": 10.2718
+    },
+    {
+      "days_removed_from_promise": 14,
+      "late_rate": 0.5704,
+      "avg_promised_days": 9.2718
+    },
+    {
+      "days_removed_from_promise": 15,
+      "late_rate": 0.6435,
+      "avg_promised_days": 8.2718
+    }
+  ],
+  "sp_to_sp_route": {
+    "orders": 30481,
+    "share_of_orders": 0.3151,
+    "median_promised_days": 17.2072,
+    "median_delivery_days": 6.6798,
+    "late_rate_now": 0.0612,
+    "late_rate_if_5_days_tighter": 0.162,
+    "p95_delivery_days": 18.364
+  },
+  "largest_late_piles": [
+    {
+      "state": "SP",
+      "late_orders": 2417,
+      "late_rate": 0.06,
+      "orders": 40282
+    },
+    {
+      "state": "RJ",
+      "late_orders": 1838,
+      "late_rate": 0.1466,
+      "orders": 12536
+    },
+    {
+      "state": "MG",
+      "late_orders": 656,
+      "late_rate": 0.0579,
+      "orders": 11327
+    },
+    {
+      "state": "BA",
+      "late_orders": 481,
+      "late_rate": 0.1445,
+      "orders": 3329
+    },
+    {
+      "state": "RS",
+      "late_orders": 394,
+      "late_rate": 0.0735,
+      "orders": 5364
+    }
+  ],
+  "negative_review_topics": {
+    "commented_negative_reviews": 10758,
+    "shares": {
+      "poor_quality": 0.025,
+      "damaged_or_defective": 0.0672,
+      "late_delivery": 0.08,
+      "seller_or_support": 0.1206,
+      "wrong_or_missing_item": 0.1717,
+      "not_received": 0.3286
+    },
+    "any_delivery_topic": 0.3858,
+    "any_product_topic": 0.2513,
+    "untagged": 0.3536
+  },
+  "category_negative_on_time": [
+    {
+      "main_category": "Stationery",
+      "n": 2060,
+      "neg": 0.0607
+    },
+    {
+      "main_category": "Fashion Bags Accessories",
+      "n": 1671,
+      "neg": 0.0682
+    },
+    {
+      "main_category": "Health Beauty",
+      "n": 7751,
+      "neg": 0.0738
+    },
+    {
+      "main_category": "Sports Leisure",
+      "n": 6858,
+      "neg": 0.0748
+    },
+    {
+      "main_category": "Toys",
+      "n": 3473,
+      "neg": 0.0754
+    },
+    {
+      "main_category": "Cool Stuff",
+      "n": 3269,
+      "neg": 0.0762
+    },
+    {
+      "main_category": "Perfumery",
+      "n": 2781,
+      "neg": 0.0787
+    },
+    {
+      "main_category": "Pet Shop",
+      "n": 1560,
+      "neg": 0.0808
+    },
+    {
+      "main_category": "Garden Tools",
+      "n": 3139,
+      "neg": 0.0819
+    },
+    {
+      "main_category": "Housewares",
+      "n": 5239,
+      "neg": 0.0872
+    },
+    {
+      "main_category": "Auto",
+      "n": 3433,
+      "neg": 0.09
+    },
+    {
+      "main_category": "Baby",
+      "n": 2475,
+      "neg": 0.0905
+    },
+    {
+      "main_category": "Electronics",
+      "n": 2277,
+      "neg": 0.0918
+    },
+    {
+      "main_category": "Watches Gifts",
+      "n": 4979,
+      "neg": 0.0978
+    },
+    {
+      "main_category": "Telephony",
+      "n": 3722,
+      "neg": 0.1072
+    },
+    {
+      "main_category": "Furniture Decor",
+      "n": 5606,
+      "neg": 0.1131
+    },
+    {
+      "main_category": "Computers Accessories",
+      "n": 6004,
+      "neg": 0.1139
+    },
+    {
+      "main_category": "Bed Bath Table",
+      "n": 8326,
+      "neg": 0.1202
+    },
+    {
+      "main_category": "Unknown",
+      "n": 1250,
+      "neg": 0.1256
+    },
+    {
+      "main_category": "Office Furniture",
+      "n": 1135,
+      "neg": 0.1824
+    }
+  ],
+  "category_chi2_p": 2.61e-73,
+  "repeat_after_first_order": {
+    "customers": 56202,
+    "repeat_rate_on_time": 0.0446,
+    "repeat_rate_late": 0.0383,
+    "overall_repeat_rate": 0.0441,
+    "chi2_p": 0.0487
+  },
+  "seller_concentration": {
+    "sellers": 2994,
+    "top5pct_sellers": 150,
+    "top5pct_share_of_late": 0.5617,
+    "top5pct_share_of_orders": 0.5017
+  },
+  "forecast": {
+    "weekly_avg_next_12": 1915.8109,
+    "total_next_12": 22989.7307,
+    "low": 15100.0602,
+    "high": 30879.4012,
+    "selected_models": [
+      {
+        "series": "All other categories",
+        "model": "Holt damped trend",
+        "wape": 0.2449,
+        "bias_pct": -0.1583,
+        "abs_pct_err_p80": 0.3267,
+        "selected": true
+      },
+      {
+        "series": "Bed Bath Table",
+        "model": "Holt damped trend",
+        "wape": 0.2087,
+        "bias_pct": 0.1231,
+        "abs_pct_err_p80": 0.3553,
+        "selected": true
+      },
+      {
+        "series": "Computers Accessories",
+        "model": "Holt damped trend",
+        "wape": 0.1838,
+        "bias_pct": -0.0612,
+        "abs_pct_err_p80": 0.2619,
+        "selected": true
+      },
+      {
+        "series": "Furniture Decor",
+        "model": "Holt damped trend",
+        "wape": 0.2723,
+        "bias_pct": -0.1756,
+        "abs_pct_err_p80": 0.3288,
+        "selected": true
+      },
+      {
+        "series": "Health Beauty",
+        "model": "Holt damped trend",
+        "wape": 0.1778,
+        "bias_pct": 0.14,
+        "abs_pct_err_p80": 0.4039,
+        "selected": true
+      },
+      {
+        "series": "Housewares",
+        "model": "Holt damped trend",
+        "wape": 0.3041,
+        "bias_pct": -0.1767,
+        "abs_pct_err_p80": 0.4123,
+        "selected": true
+      },
+      {
+        "series": "Sports Leisure",
+        "model": "Holt damped trend",
+        "wape": 0.2159,
+        "bias_pct": -0.1192,
+        "abs_pct_err_p80": 0.306,
+        "selected": true
+      },
+      {
+        "series": "Telephony",
+        "model": "Naive (last week)",
+        "wape": 0.3245,
+        "bias_pct": 0.0066,
+        "abs_pct_err_p80": 0.6526,
+        "selected": true
+      },
+      {
+        "series": "Watches Gifts",
+        "model": "Holt damped trend",
+        "wape": 0.1203,
+        "bias_pct": -0.0532,
+        "abs_pct_err_p80": 0.2407,
+        "selected": true
+      },
+      {
+        "series": "All orders",
+        "model": "Holt damped trend",
+        "wape": 0.2029,
+        "bias_pct": -0.0763,
+        "abs_pct_err_p80": 0.264,
+        "selected": true
+      }
+    ]
+  },
+  "late_risk_tiers": [
+    {
+      "tier": "High",
+      "orders": 948,
+      "late": 177,
+      "late_rate": 0.1867,
+      "share_of_late_orders": 0.0988,
+      "lift_vs_average": 3.2689,
+      "test_auc": 0.6732,
+      "test_avg_precision": 0.1164,
+      "test_base_rate": 0.0571
+    },
+    {
+      "tier": "Medium",
+      "orders": 8156,
+      "late": 753,
+      "late_rate": 0.0923,
+      "share_of_late_orders": 0.4202,
+      "lift_vs_average": 1.6164,
+      "test_auc": 0.6732,
+      "test_avg_precision": 0.1164,
+      "test_base_rate": 0.0571
+    },
+    {
+      "tier": "Low",
+      "orders": 22270,
+      "late": 862,
+      "late_rate": 0.0387,
+      "share_of_late_orders": 0.481,
+      "lift_vs_average": 0.6777,
+      "test_auc": 0.6732,
+      "test_avg_precision": 0.1164,
+      "test_base_rate": 0.0571
+    }
+  ],
+  "late_risk_top_features": [
+    {
+      "feature": "promised_days",
+      "auc_drop": 0.102
+    },
+    {
+      "feature": "customer_state",
+      "auc_drop": 0.0484
+    },
+    {
+      "feature": "main_category",
+      "auc_drop": 0.0121
+    },
+    {
+      "feature": "freight_value",
+      "auc_drop": 0.0106
+    },
+    {
+      "feature": "n_items",
+      "auc_drop": 0.0095
+    },
+    {
+      "feature": "purchase_month",
+      "auc_drop": 0.0087
+    }
+  ]
+}

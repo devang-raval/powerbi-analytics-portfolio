@@ -1,0 +1,1024 @@
+{
+  "steady_start": "2016-03-28",
+  "headline": {
+    "events": 141712,
+    "incidents": 24918,
+    "in_window": 24437,
+    "steady_tickets": 17052,
+    "stabilisation_tickets": 7385,
+    "sla_window": 0.6339,
+    "sla_steady": 0.7631,
+    "sla_stabilisation": 0.3355,
+    "median_res_steady_h": 4.4333,
+    "median_res_stabilisation_h": 76.55,
+    "breaches_steady": 4040
+  },
+  "weekly": [
+    {
+      "opened_week": "2016-02-29",
+      "tickets": 1651,
+      "sla": 0.4149,
+      "median_res_h": 96.15,
+      "reassign": 1.195,
+      "backlog_end_of_week": 1028
+    },
+    {
+      "opened_week": "2016-03-07",
+      "tickets": 2073,
+      "sla": 0.0425,
+      "median_res_h": 99.125,
+      "reassign": 1.5649,
+      "backlog_end_of_week": 1717
+    },
+    {
+      "opened_week": "2016-03-14",
+      "tickets": 1975,
+      "sla": 0.3443,
+      "median_res_h": 57.9333,
+      "reassign": 1.2881,
+      "backlog_end_of_week": 1999
+    },
+    {
+      "opened_week": "2016-03-21",
+      "tickets": 1686,
+      "sla": 0.6079,
+      "median_res_h": 49.3917,
+      "reassign": 1.067,
+      "backlog_end_of_week": 1743
+    },
+    {
+      "opened_week": "2016-03-28",
+      "tickets": 2174,
+      "sla": 0.7167,
+      "median_res_h": 28.7,
+      "reassign": 0.9338,
+      "backlog_end_of_week": 1749
+    },
+    {
+      "opened_week": "2016-04-04",
+      "tickets": 2008,
+      "sla": 0.756,
+      "median_res_h": 11.4083,
+      "reassign": 0.8825,
+      "backlog_end_of_week": 1467
+    },
+    {
+      "opened_week": "2016-04-11",
+      "tickets": 1995,
+      "sla": 0.792,
+      "median_res_h": 4.25,
+      "reassign": 0.788,
+      "backlog_end_of_week": 1404
+    },
+    {
+      "opened_week": "2016-04-18",
+      "tickets": 1401,
+      "sla": 0.6574,
+      "median_res_h": 4.2083,
+      "reassign": 0.8437,
+      "backlog_end_of_week": 1367
+    },
+    {
+      "opened_week": "2016-04-25",
+      "tickets": 2046,
+      "sla": 0.8226,
+      "median_res_h": 1.2333,
+      "reassign": 0.6975,
+      "backlog_end_of_week": 1348
+    },
+    {
+      "opened_week": "2016-05-02",
+      "tickets": 2064,
+      "sla": 0.7733,
+      "median_res_h": 2.6167,
+      "reassign": 0.8319,
+      "backlog_end_of_week": 1374
+    },
+    {
+      "opened_week": "2016-05-09",
+      "tickets": 1736,
+      "sla": 0.7673,
+      "median_res_h": 4.8,
+      "reassign": 0.7258,
+      "backlog_end_of_week": 1387
+    },
+    {
+      "opened_week": "2016-05-16",
+      "tickets": 1779,
+      "sla": 0.7948,
+      "median_res_h": 2.7,
+      "reassign": 0.6661,
+      "backlog_end_of_week": 1310
+    },
+    {
+      "opened_week": "2016-05-23",
+      "tickets": 1177,
+      "sla": 0.7426,
+      "median_res_h": 2.1667,
+      "reassign": 0.7179,
+      "backlog_end_of_week": 1259
+    },
+    {
+      "opened_week": "2016-05-30",
+      "tickets": 672,
+      "sla": 0.7976,
+      "median_res_h": 2.2667,
+      "reassign": 0.7128,
+      "backlog_end_of_week": 1272
+    }
+  ],
+  "stabilisation": {
+    "worst_week": "2016-03-07",
+    "worst_week_sla": 0.0425,
+    "worst_week_median_res_h": 99.125,
+    "backlog_peak": 2119,
+    "backlog_peak_date": "2016-03-21",
+    "backlog_steady_median": 1374,
+    "late_may_median_res_h": 2.2667
+  },
+  "volume": {
+    "working_day_median": 368.0,
+    "weekend_median": 42.0,
+    "holidays": [
+      {
+        "date": "2016-03-25",
+        "day_type": "Holiday",
+        "opened": 55
+      },
+      {
+        "date": "2016-04-21",
+        "day_type": "Holiday",
+        "opened": 43
+      },
+      {
+        "date": "2016-04-22",
+        "day_type": "Bridge day",
+        "opened": 100
+      },
+      {
+        "date": "2016-05-01",
+        "day_type": "Holiday",
+        "opened": 80
+      },
+      {
+        "date": "2016-05-26",
+        "day_type": "Holiday",
+        "opened": 73
+      },
+      {
+        "date": "2016-05-27",
+        "day_type": "Bridge day",
+        "opened": 81
+      }
+    ],
+    "by_dow_working_median": {
+      "Fri": 350.0,
+      "Mon": 411.5,
+      "Thu": 365.0,
+      "Tue": 343.0,
+      "Wed": 368.0
+    },
+    "weekday_holiday_drop": 0.8087,
+    "monday_uplift": 0.151
+  },
+  "priority_steady": [
+    {
+      "priority": "1 - Critical",
+      "tickets": 115,
+      "sla": 0.1739,
+      "median_res_h": 38.9
+    },
+    {
+      "priority": "2 - High",
+      "tickets": 211,
+      "sla": 0.0332,
+      "median_res_h": 27.35
+    },
+    {
+      "priority": "3 - Moderate",
+      "tickets": 16311,
+      "sla": 0.7716,
+      "median_res_h": 4.3833
+    },
+    {
+      "priority": "4 - Low",
+      "tickets": 415,
+      "sla": 0.9639,
+      "median_res_h": 0.2917
+    }
+  ],
+  "chi2_p_priority": 8.33e-204,
+  "handoffs": [
+    {
+      "reassign_band": 0,
+      "tickets": 10169,
+      "sla": 0.8779
+    },
+    {
+      "reassign_band": 1,
+      "tickets": 3940,
+      "sla": 0.7145
+    },
+    {
+      "reassign_band": 2,
+      "tickets": 1375,
+      "sla": 0.5069
+    },
+    {
+      "reassign_band": 3,
+      "tickets": 713,
+      "sla": 0.4488
+    },
+    {
+      "reassign_band": 4,
+      "tickets": 371,
+      "sla": 0.4043
+    },
+    {
+      "reassign_band": 5,
+      "tickets": 484,
+      "sla": 0.2128
+    }
+  ],
+  "ping_pong": {
+    "tickets": 1568,
+    "share_of_tickets": 0.092,
+    "breach_rate": 0.6346,
+    "breach_rate_others": 0.1967,
+    "share_of_breaches": 0.2463,
+    "median_res_h": 164.275,
+    "sla_points_per_handoff": -0.1213
+  },
+  "routing": {
+    "via_group70_share": 0.5318,
+    "via_group70_breach": 0.1107,
+    "direct_breach": 0.3803,
+    "group70_resolves_own_share": 0.7276,
+    "changed_group_breach": 0.4172,
+    "same_group_breach": 0.1361
+  },
+  "awaiting_user": {
+    "share": 0.1761,
+    "breach": 0.5881,
+    "breach_others": 0.1619
+  },
+  "callers": {
+    "callers": 5178,
+    "frequent_callers": 107,
+    "frequent_share_of_tickets": 0.1476,
+    "frequent_breach": 0.2869,
+    "others_breach": 0.228,
+    "top_caller_tickets": 438
+  },
+  "by_dow_steady": [
+    {
+      "opened_dow": "Fri",
+      "tickets": 2686,
+      "breached": 514,
+      "sla_rate": 0.8086,
+      "median_res_hours": 3.15
+    },
+    {
+      "opened_dow": "Mon",
+      "tickets": 4185,
+      "breached": 854,
+      "sla_rate": 0.7959,
+      "median_res_hours": 4.3083
+    },
+    {
+      "opened_dow": "Sat",
+      "tickets": 455,
+      "breached": 63,
+      "sla_rate": 0.8615,
+      "median_res_hours": 2.3
+    },
+    {
+      "opened_dow": "Sun",
+      "tickets": 375,
+      "breached": 61,
+      "sla_rate": 0.8373,
+      "median_res_hours": 1.925
+    },
+    {
+      "opened_dow": "Thu",
+      "tickets": 2632,
+      "breached": 671,
+      "sla_rate": 0.7451,
+      "median_res_hours": 3.575
+    },
+    {
+      "opened_dow": "Tue",
+      "tickets": 3435,
+      "breached": 857,
+      "sla_rate": 0.7505,
+      "median_res_hours": 7.1333
+    },
+    {
+      "opened_dow": "Wed",
+      "tickets": 3284,
+      "breached": 1020,
+      "sla_rate": 0.6894,
+      "median_res_hours": 4.725
+    }
+  ],
+  "by_contact_steady": [
+    {
+      "contact_type": "Phone",
+      "tickets": 17052,
+      "breached": 4040,
+      "sla_rate": 0.7631,
+      "median_res_hours": 4.4333
+    }
+  ],
+  "model_scores": [
+    {
+      "model": "Priority only (baseline)",
+      "auc": 0.5508,
+      "avg_precision": 0.2828,
+      "brier": 0.1652,
+      "top_decile_breach_rate": 0.2312,
+      "mean_predicted": 0.2404,
+      "actual_rate": 0.2252,
+      "top_decile_lift": 1.0265,
+      "train_tickets": 11688,
+      "test_tickets": 5364,
+      "selected": false
+    },
+    {
+      "model": "Logistic regression",
+      "auc": 0.7985,
+      "avg_precision": 0.5564,
+      "brier": 0.1376,
+      "top_decile_breach_rate": 0.622,
+      "mean_predicted": 0.2352,
+      "actual_rate": 0.2252,
+      "top_decile_lift": 2.7618,
+      "train_tickets": 11688,
+      "test_tickets": 5364,
+      "selected": true
+    },
+    {
+      "model": "Gradient boosting",
+      "auc": 0.7933,
+      "avg_precision": 0.5541,
+      "brier": 0.1419,
+      "top_decile_breach_rate": 0.6369,
+      "mean_predicted": 0.2695,
+      "actual_rate": 0.2252,
+      "top_decile_lift": 2.828,
+      "train_tickets": 11688,
+      "test_tickets": 5364,
+      "selected": false
+    }
+  ],
+  "feature_importance": [
+    {
+      "feature": "first_group",
+      "auc_drop": 0.193,
+      "auc_drop_sd": 0.0049
+    },
+    {
+      "feature": "u_symptom",
+      "auc_drop": 0.0663,
+      "auc_drop_sd": 0.0046
+    },
+    {
+      "feature": "priority",
+      "auc_drop": 0.029,
+      "auc_drop_sd": 0.0016
+    },
+    {
+      "feature": "opened_dow",
+      "auc_drop": 0.0145,
+      "auc_drop_sd": 0.0019
+    },
+    {
+      "feature": "category",
+      "auc_drop": 0.0132,
+      "auc_drop_sd": 0.0013
+    },
+    {
+      "feature": "location",
+      "auc_drop": 0.0083,
+      "auc_drop_sd": 0.0015
+    },
+    {
+      "feature": "subcategory",
+      "auc_drop": 0.0061,
+      "auc_drop_sd": 0.0018
+    },
+    {
+      "feature": "group_backlog_at_open",
+      "auc_drop": 0.003,
+      "auc_drop_sd": 0.0014
+    },
+    {
+      "feature": "caller_prior_tickets",
+      "auc_drop": 0.0021,
+      "auc_drop_sd": 0.0009
+    },
+    {
+      "feature": "opened_hour",
+      "auc_drop": 0.0005,
+      "auc_drop_sd": 0.0001
+    },
+    {
+      "feature": "day_type",
+      "auc_drop": 0.0004,
+      "auc_drop_sd": 0.0009
+    },
+    {
+      "feature": "caller_tickets_7d",
+      "auc_drop": 0.0001,
+      "auc_drop_sd": 0.0003
+    },
+    {
+      "feature": "business_hours",
+      "auc_drop": 0.0001,
+      "auc_drop_sd": 0.0001
+    },
+    {
+      "feature": "contact_type",
+      "auc_drop": 0.0,
+      "auc_drop_sd": 0.0
+    },
+    {
+      "feature": "first_assignee_missing",
+      "auc_drop": -0.0001,
+      "auc_drop_sd": 0.0
+    },
+    {
+      "feature": "backlog_at_open",
+      "auc_drop": -0.0005,
+      "auc_drop_sd": 0.0002
+    }
+  ],
+  "risk_tiers_steady_oof": [
+    {
+      "risk_tier": "High",
+      "tickets": 2047,
+      "breached": 1392,
+      "breach_rate": 0.68,
+      "avg_score": 0.6876,
+      "share_of_breaches": 0.3446
+    },
+    {
+      "risk_tier": "Medium",
+      "tickets": 4053,
+      "breached": 1438,
+      "breach_rate": 0.3548,
+      "avg_score": 0.3603,
+      "share_of_breaches": 0.3559
+    },
+    {
+      "risk_tier": "Low",
+      "tickets": 10952,
+      "breached": 1210,
+      "breach_rate": 0.1105,
+      "avg_score": 0.1074,
+      "share_of_breaches": 0.2995
+    }
+  ],
+  "gains_at_20pct": {
+    "model": 0.4743,
+    "priority_only": 0.245
+  },
+  "forecast_scores": [
+    {
+      "model": "Calendar GLM + trend",
+      "wape": 0.1023,
+      "mae": 22.9566,
+      "mae_working_days": 30.9612,
+      "mae_holiday_bridge": 19.5344,
+      "bias_pct": 0.0787,
+      "selected": true,
+      "holdout_80pct_coverage": 0.8095
+    },
+    {
+      "model": "Calendar GLM",
+      "wape": 0.1739,
+      "mae": 39.0223,
+      "mae_working_days": 55.0538,
+      "mae_holiday_bridge": 21.4231,
+      "bias_pct": 0.1614,
+      "selected": false,
+      "holdout_80pct_coverage": NaN
+    },
+    {
+      "model": "Holt-Winters",
+      "wape": 0.1821,
+      "mae": 40.8604,
+      "mae_working_days": 27.6721,
+      "mae_holiday_bridge": 232.0757,
+      "bias_pct": 0.1447,
+      "selected": false,
+      "holdout_80pct_coverage": NaN
+    },
+    {
+      "model": "Weekday median",
+      "wape": 0.2737,
+      "mae": 61.4048,
+      "mae_working_days": 50.5769,
+      "mae_holiday_bridge": 285.25,
+      "bias_pct": 0.2688,
+      "selected": false,
+      "holdout_80pct_coverage": NaN
+    },
+    {
+      "model": "Seasonal naive",
+      "wape": 0.2762,
+      "mae": 61.9524,
+      "mae_working_days": 46.1538,
+      "mae_holiday_bridge": 299.5,
+      "bias_pct": 0.201,
+      "selected": false,
+      "holdout_80pct_coverage": NaN
+    }
+  ],
+  "forecast": {
+    "forecast": 3309.9516,
+    "low": 3053.2308,
+    "high": 3566.6723,
+    "overdispersion": 3.8388,
+    "holdout_coverage": 0.8095,
+    "expected_breaches": 763.66,
+    "working_day_mean": 314.642
+  },
+  "group_scorecard_counts": {
+    "Below resolver average": 16,
+    "Above resolver average": 12,
+    "In line": 7,
+    "Service desk (L1)": 1
+  },
+  "resolver_avg_sla": 0.6285,
+  "group_scorecard": [
+    {
+      "final_group": "Group 70",
+      "tickets": 7605,
+      "met": 6930,
+      "median_res_hours": 0.2833,
+      "ping_pong_rate": 0.0523,
+      "share_moderate": 0.9671,
+      "sla_rate": 0.9112,
+      "ci_low": 0.9046,
+      "ci_high": 0.9174,
+      "scorecard": "Service desk (L1)",
+      "resolver_avg_sla": 0.6285
+    },
+    {
+      "final_group": "Group 39",
+      "tickets": 831,
+      "met": 669,
+      "median_res_hours": 8.0333,
+      "ping_pong_rate": 0.1456,
+      "share_moderate": 0.9326,
+      "sla_rate": 0.8051,
+      "ci_low": 0.7767,
+      "ci_high": 0.8306,
+      "scorecard": "Above resolver average",
+      "resolver_avg_sla": 0.6285
+    },
+    {
+      "final_group": "Group 25",
+      "tickets": 791,
+      "met": 435,
+      "median_res_hours": 96.9,
+      "ping_pong_rate": 0.0872,
+      "share_moderate": 0.976,
+      "sla_rate": 0.5499,
+      "ci_low": 0.5151,
+      "ci_high": 0.5843,
+      "scorecard": "Below resolver average",
+      "resolver_avg_sla": 0.6285
+    },
+    {
+      "final_group": "Group 24",
+      "tickets": 663,
+      "met": 514,
+      "median_res_hours": 22.7333,
+      "ping_pong_rate": 0.0875,
+      "share_moderate": 0.9804,
+      "sla_rate": 0.7753,
+      "ci_low": 0.742,
+      "ci_high": 0.8054,
+      "scorecard": "Above resolver average",
+      "resolver_avg_sla": 0.6285
+    },
+    {
+      "final_group": "Group 23",
+      "tickets": 505,
+      "met": 373,
+      "median_res_hours": 15.2333,
+      "ping_pong_rate": 0.1624,
+      "share_moderate": 0.9901,
+      "sla_rate": 0.7386,
+      "ci_low": 0.6986,
+      "ci_high": 0.775,
+      "scorecard": "Above resolver average",
+      "resolver_avg_sla": 0.6285
+    },
+    {
+      "final_group": "Group 64",
+      "tickets": 461,
+      "met": 455,
+      "median_res_hours": 0.0333,
+      "ping_pong_rate": 0.0,
+      "share_moderate": 0.8395,
+      "sla_rate": 0.987,
+      "ci_low": 0.9719,
+      "ci_high": 0.994,
+      "scorecard": "Above resolver average",
+      "resolver_avg_sla": 0.6285
+    },
+    {
+      "final_group": "Group 73",
+      "tickets": 366,
+      "met": 265,
+      "median_res_hours": 28.85,
+      "ping_pong_rate": 0.0765,
+      "share_moderate": 0.9754,
+      "sla_rate": 0.724,
+      "ci_low": 0.6761,
+      "ci_high": 0.7673,
+      "scorecard": "Above resolver average",
+      "resolver_avg_sla": 0.6285
+    },
+    {
+      "final_group": "Group 27",
+      "tickets": 306,
+      "met": 224,
+      "median_res_hours": 26.0083,
+      "ping_pong_rate": 0.0882,
+      "share_moderate": 0.9771,
+      "sla_rate": 0.732,
+      "ci_low": 0.6797,
+      "ci_high": 0.7786,
+      "scorecard": "Above resolver average",
+      "resolver_avg_sla": 0.6285
+    },
+    {
+      "final_group": "Group 28",
+      "tickets": 292,
+      "met": 202,
+      "median_res_hours": 44.1667,
+      "ping_pong_rate": 0.1541,
+      "share_moderate": 0.9658,
+      "sla_rate": 0.6918,
+      "ci_low": 0.6366,
+      "ci_high": 0.742,
+      "scorecard": "Above resolver average",
+      "resolver_avg_sla": 0.6285
+    },
+    {
+      "final_group": "Group 72",
+      "tickets": 261,
+      "met": 130,
+      "median_res_hours": 52.8667,
+      "ping_pong_rate": 0.2375,
+      "share_moderate": 0.8659,
+      "sla_rate": 0.4981,
+      "ci_low": 0.4379,
+      "ci_high": 0.5583,
+      "scorecard": "Below resolver average",
+      "resolver_avg_sla": 0.6285
+    },
+    {
+      "final_group": "Group 20",
+      "tickets": 256,
+      "met": 126,
+      "median_res_hours": 70.7833,
+      "ping_pong_rate": 0.2539,
+      "share_moderate": 0.9336,
+      "sla_rate": 0.4922,
+      "ci_low": 0.4315,
+      "ci_high": 0.5531,
+      "scorecard": "Below resolver average",
+      "resolver_avg_sla": 0.6285
+    },
+    {
+      "final_group": "Group 66",
+      "tickets": 223,
+      "met": 73,
+      "median_res_hours": 208.6167,
+      "ping_pong_rate": 0.0673,
+      "share_moderate": 0.9596,
+      "sla_rate": 0.3274,
+      "ci_low": 0.2691,
+      "ci_high": 0.3914,
+      "scorecard": "Below resolver average",
+      "resolver_avg_sla": 0.6285
+    },
+    {
+      "final_group": "Group 65",
+      "tickets": 204,
+      "met": 102,
+      "median_res_hours": 77.1083,
+      "ping_pong_rate": 0.0735,
+      "share_moderate": 0.9314,
+      "sla_rate": 0.5,
+      "ci_low": 0.432,
+      "ci_high": 0.568,
+      "scorecard": "Below resolver average",
+      "resolver_avg_sla": 0.6285
+    },
+    {
+      "final_group": "Group 57",
+      "tickets": 187,
+      "met": 74,
+      "median_res_hours": 154.75,
+      "ping_pong_rate": 0.1123,
+      "share_moderate": 0.9626,
+      "sla_rate": 0.3957,
+      "ci_low": 0.3284,
+      "ci_high": 0.4672,
+      "scorecard": "Below resolver average",
+      "resolver_avg_sla": 0.6285
+    },
+    {
+      "final_group": "Group 10",
+      "tickets": 175,
+      "met": 79,
+      "median_res_hours": 167.25,
+      "ping_pong_rate": 0.1829,
+      "share_moderate": 0.9829,
+      "sla_rate": 0.4514,
+      "ci_low": 0.3795,
+      "ci_high": 0.5254,
+      "scorecard": "Below resolver average",
+      "resolver_avg_sla": 0.6285
+    },
+    {
+      "final_group": "Group 55",
+      "tickets": 172,
+      "met": 127,
+      "median_res_hours": 4.9667,
+      "ping_pong_rate": 0.1047,
+      "share_moderate": 0.8488,
+      "sla_rate": 0.7384,
+      "ci_low": 0.668,
+      "ci_high": 0.7983,
+      "scorecard": "Above resolver average",
+      "resolver_avg_sla": 0.6285
+    },
+    {
+      "final_group": "Group 29",
+      "tickets": 170,
+      "met": 84,
+      "median_res_hours": 119.1333,
+      "ping_pong_rate": 0.1353,
+      "share_moderate": 0.9941,
+      "sla_rate": 0.4941,
+      "ci_low": 0.4199,
+      "ci_high": 0.5686,
+      "scorecard": "Below resolver average",
+      "resolver_avg_sla": 0.6285
+    },
+    {
+      "final_group": "Group 6",
+      "tickets": 168,
+      "met": 94,
+      "median_res_hours": 88.5,
+      "ping_pong_rate": 0.2024,
+      "share_moderate": 0.9464,
+      "sla_rate": 0.5595,
+      "ci_low": 0.484,
+      "ci_high": 0.6324,
+      "scorecard": "In line",
+      "resolver_avg_sla": 0.6285
+    },
+    {
+      "final_group": "Group 30",
+      "tickets": 153,
+      "met": 110,
+      "median_res_hours": 23.4667,
+      "ping_pong_rate": 0.098,
+      "share_moderate": 0.9739,
+      "sla_rate": 0.719,
+      "ci_low": 0.643,
+      "ci_high": 0.7841,
+      "scorecard": "Above resolver average",
+      "resolver_avg_sla": 0.6285
+    },
+    {
+      "final_group": "Group 22",
+      "tickets": 150,
+      "met": 94,
+      "median_res_hours": 27.6167,
+      "ping_pong_rate": 0.06,
+      "share_moderate": 0.9267,
+      "sla_rate": 0.6267,
+      "ci_low": 0.547,
+      "ci_high": 0.7,
+      "scorecard": "In line",
+      "resolver_avg_sla": 0.6285
+    },
+    {
+      "final_group": "Group 76",
+      "tickets": 137,
+      "met": 61,
+      "median_res_hours": 117.1167,
+      "ping_pong_rate": 0.0657,
+      "share_moderate": 0.9416,
+      "sla_rate": 0.4453,
+      "ci_low": 0.3647,
+      "ci_high": 0.5288,
+      "scorecard": "Below resolver average",
+      "resolver_avg_sla": 0.6285
+    },
+    {
+      "final_group": "Group 56",
+      "tickets": 123,
+      "met": 87,
+      "median_res_hours": 26.4,
+      "ping_pong_rate": 0.252,
+      "share_moderate": 0.8618,
+      "sla_rate": 0.7073,
+      "ci_low": 0.6216,
+      "ci_high": 0.7805,
+      "scorecard": "In line",
+      "resolver_avg_sla": 0.6285
+    },
+    {
+      "final_group": "Group 37",
+      "tickets": 116,
+      "met": 40,
+      "median_res_hours": 157.3667,
+      "ping_pong_rate": 0.0862,
+      "share_moderate": 0.9138,
+      "sla_rate": 0.3448,
+      "ci_low": 0.2646,
+      "ci_high": 0.435,
+      "scorecard": "Below resolver average",
+      "resolver_avg_sla": 0.6285
+    },
+    {
+      "final_group": "Group 54",
+      "tickets": 116,
+      "met": 50,
+      "median_res_hours": 124.9667,
+      "ping_pong_rate": 0.3362,
+      "share_moderate": 0.9138,
+      "sla_rate": 0.431,
+      "ci_low": 0.3446,
+      "ci_high": 0.5219,
+      "scorecard": "Below resolver average",
+      "resolver_avg_sla": 0.6285
+    },
+    {
+      "final_group": "Group 12",
+      "tickets": 113,
+      "met": 9,
+      "median_res_hours": 331.7667,
+      "ping_pong_rate": 0.115,
+      "share_moderate": 0.9115,
+      "sla_rate": 0.0796,
+      "ci_low": 0.0425,
+      "ci_high": 0.1445,
+      "scorecard": "Below resolver average",
+      "resolver_avg_sla": 0.6285
+    },
+    {
+      "final_group": "Group 33",
+      "tickets": 111,
+      "met": 60,
+      "median_res_hours": 74.7,
+      "ping_pong_rate": 0.1441,
+      "share_moderate": 0.955,
+      "sla_rate": 0.5405,
+      "ci_low": 0.448,
+      "ci_high": 0.6303,
+      "scorecard": "In line",
+      "resolver_avg_sla": 0.6285
+    },
+    {
+      "final_group": "Group 31",
+      "tickets": 111,
+      "met": 44,
+      "median_res_hours": 74.4167,
+      "ping_pong_rate": 0.1171,
+      "share_moderate": 0.955,
+      "sla_rate": 0.3964,
+      "ci_low": 0.3103,
+      "ci_high": 0.4894,
+      "scorecard": "Below resolver average",
+      "resolver_avg_sla": 0.6285
+    },
+    {
+      "final_group": "Group 48",
+      "tickets": 105,
+      "met": 78,
+      "median_res_hours": 42.0833,
+      "ping_pong_rate": 0.0286,
+      "share_moderate": 0.9905,
+      "sla_rate": 0.7429,
+      "ci_low": 0.6517,
+      "ci_high": 0.8168,
+      "scorecard": "Above resolver average",
+      "resolver_avg_sla": 0.6285
+    },
+    {
+      "final_group": "Group 46",
+      "tickets": 104,
+      "met": 90,
+      "median_res_hours": 1.7667,
+      "ping_pong_rate": 0.0096,
+      "share_moderate": 0.9615,
+      "sla_rate": 0.8654,
+      "ci_low": 0.7866,
+      "ci_high": 0.9181,
+      "scorecard": "Above resolver average",
+      "resolver_avg_sla": 0.6285
+    },
+    {
+      "final_group": "Group 5",
+      "tickets": 92,
+      "met": 59,
+      "median_res_hours": 25.2417,
+      "ping_pong_rate": 0.0326,
+      "share_moderate": 1.0,
+      "sla_rate": 0.6413,
+      "ci_low": 0.5395,
+      "ci_high": 0.7318,
+      "scorecard": "In line",
+      "resolver_avg_sla": 0.6285
+    },
+    {
+      "final_group": "Group 58",
+      "tickets": 85,
+      "met": 62,
+      "median_res_hours": 16.9333,
+      "ping_pong_rate": 0.0588,
+      "share_moderate": 0.9412,
+      "sla_rate": 0.7294,
+      "ci_low": 0.6266,
+      "ci_high": 0.8124,
+      "scorecard": "In line",
+      "resolver_avg_sla": 0.6285
+    },
+    {
+      "final_group": "Group 49",
+      "tickets": 75,
+      "met": 65,
+      "median_res_hours": 4.95,
+      "ping_pong_rate": 0.0533,
+      "share_moderate": 1.0,
+      "sla_rate": 0.8667,
+      "ci_low": 0.7717,
+      "ci_high": 0.9259,
+      "scorecard": "Above resolver average",
+      "resolver_avg_sla": 0.6285
+    },
+    {
+      "final_group": "Group 53",
+      "tickets": 64,
+      "met": 35,
+      "median_res_hours": 32.475,
+      "ping_pong_rate": 0.0938,
+      "share_moderate": 0.8125,
+      "sla_rate": 0.5469,
+      "ci_low": 0.4257,
+      "ci_high": 0.6627,
+      "scorecard": "In line",
+      "resolver_avg_sla": 0.6285
+    },
+    {
+      "final_group": "Group 74",
+      "tickets": 61,
+      "met": 27,
+      "median_res_hours": 126.9333,
+      "ping_pong_rate": 0.082,
+      "share_moderate": 1.0,
+      "sla_rate": 0.4426,
+      "ci_low": 0.3251,
+      "ci_high": 0.567,
+      "scorecard": "Below resolver average",
+      "resolver_avg_sla": 0.6285
+    },
+    {
+      "final_group": "Group 9",
+      "tickets": 60,
+      "met": 2,
+      "median_res_hours": 4551.3,
+      "ping_pong_rate": 0.2333,
+      "share_moderate": 1.0,
+      "sla_rate": 0.0333,
+      "ci_low": 0.0092,
+      "ci_high": 0.1136,
+      "scorecard": "Below resolver average",
+      "resolver_avg_sla": 0.6285
+    },
+    {
+      "final_group": "Group 3",
+      "tickets": 55,
+      "met": 8,
+      "median_res_hours": 863.0333,
+      "ping_pong_rate": 0.1273,
+      "share_moderate": 0.9091,
+      "sla_rate": 0.1455,
+      "ci_low": 0.0756,
+      "ci_high": 0.2616,
+      "scorecard": "Below resolver average",
+      "resolver_avg_sla": 0.6285
+    }
+  ]
+}

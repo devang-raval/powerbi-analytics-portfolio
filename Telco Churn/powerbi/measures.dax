@@ -1,0 +1,191 @@
+// Telco Churn & Revenue at Risk - DAX
+// Measures sit in an empty table called _Measures.
+// No Date table: the source is a single snapshot, so time lives in tenure months
+// and in the forecast's "months from now".
+
+
+// Parameter tables
+Offer Acceptance = GENERATESERIES ( 0, 1, 0.05 )
+Offer Acceptance Value = SELECTEDVALUE ( 'Offer Acceptance'[Value], 0.3 )
+
+Risk Threshold = GENERATESERIES ( 0.3, 0.8, 0.05 )
+Risk Threshold Value = SELECTEDVALUE ( 'Risk Threshold'[Value], 0.5 )
+
+// Field parameter: one bar chart, any driver
+Churn Driver = {
+    ( "Contract",            NAMEOF ( dim_customer[Contract] ),         0 ),
+    ( "Tenure",              NAMEOF ( dim_customer[tenure_band] ),      1 ),
+    ( "Internet service",    NAMEOF ( dim_customer[InternetService] ),  2 ),
+    ( "Payment method",      NAMEOF ( dim_customer[PaymentMethod] ),    3 ),
+    ( "Protective add-ons",  NAMEOF ( dim_customer[n_addons] ),         4 ),
+    ( "Monthly charge band", NAMEOF ( dim_customer[charge_band] ),      5 ),
+    ( "Senior citizen",      NAMEOF ( dim_customer[SeniorCitizen] ),    6 ),
+    ( "Paperless billing",   NAMEOF ( dim_customer[PaperlessBilling] ), 7 )
+}
+
+
+// Measures
+
+// Base
+Customers = COUNTROWS ( dim_customer )
+
+Churned Customers = CALCULATE ( COUNTROWS ( dim_customer ), dim_customer[churned] = 1 )
+
+Active Customers = CALCULATE ( COUNTROWS ( dim_customer ), dim_customer[churned] = 0 )
+
+Churn Rate = DIVIDE ( [Churned Customers], [Customers] )
+
+Avg Tenure (months) = AVERAGE ( dim_customer[tenure] )
+
+Avg Monthly Charge = AVERAGE ( dim_customer[MonthlyCharges] )
+
+// Revenue
+Active MRR = CALCULATE ( SUM ( dim_customer[MonthlyCharges] ), dim_customer[churned] = 0 )
+
+MRR Lost to Churn = CALCULATE ( SUM ( dim_customer[MonthlyCharges] ), dim_customer[churned] = 1 )
+
+MRR Lost Share = DIVIDE ( [MRR Lost to Churn], [MRR Lost to Churn] + [Active MRR] )
+
+// Probability-weighted: what the score says this month's bill is worth at risk
+Expected MRR at Risk =
+SUMX (
+    FILTER ( dim_customer, dim_customer[churned] = 0 ),
+    dim_customer[MonthlyCharges] * dim_customer[churn_score]
+)
+
+Expected MRR at Risk % = DIVIDE ( [Expected MRR at Risk], [Active MRR] )
+
+Expected Revenue Next 12m = CALCULATE ( SUM ( dim_customer[exp_revenue_12m] ), dim_customer[churned] = 0 )
+
+Avg P(Still Active in 12m) = CALCULATE ( AVERAGE ( dim_customer[p_active_in_12m] ), dim_customer[churned] = 0 )
+
+// Model & labels
+Avg Churn Score = AVERAGE ( dim_customer[churn_score] )
+
+Avg Churn Score (Active) = CALCULATE ( [Avg Churn Score], dim_customer[churned] = 0 )
+
+High-Risk Active Customers =
+CALCULATE ( [Active Customers], dim_customer[risk_tier] = "High" )
+
+High-Risk Active MRR =
+CALCULATE ( [Active MRR], dim_customer[risk_tier] = "High" )
+
+// What-if: move the risk cut-off and see the call list change size
+Customers Above Threshold =
+CALCULATE ( [Active Customers], dim_customer[churn_score] >= [Risk Threshold Value] )
+
+MRR Above Threshold =
+CALCULATE ( [Active MRR], dim_customer[churn_score] >= [Risk Threshold Value] )
+
+// Out-of-fold scores, so the model never trained on these customers
+Churn Rate Above Threshold =
+CALCULATE ( [Churn Rate], dim_customer[churn_score] >= [Risk Threshold Value] )
+
+Share of Churners Above Threshold =
+DIVIDE (
+    CALCULATE ( [Churned Customers], dim_customer[churn_score] >= [Risk Threshold Value] ),
+    CALCULATE ( [Churned Customers], REMOVEFILTERS ( dim_customer[churn_score] ) )
+)
+
+Save Now Customers = CALCULATE ( [Active Customers], dim_customer[action] = "Save now" )
+
+Save Now MRR = CALCULATE ( [Active MRR], dim_customer[action] = "Save now" )
+
+// Retention offer what-if (switch high-risk month-to-month to one-year)
+Offer Target Customers =
+CALCULATE ( COUNTROWS ( dim_customer ), NOT ISBLANK ( dim_customer[scenario_score_drop] ) )
+
+Offer Target MRR =
+CALCULATE ( SUM ( dim_customer[MonthlyCharges] ), NOT ISBLANK ( dim_customer[scenario_score_drop] ) )
+
+Churners Avoided (Offer) =
+[Offer Acceptance Value] * SUM ( dim_customer[scenario_score_drop] )
+
+MRR Protected (Offer) =
+[Offer Acceptance Value]
+    * SUMX (
+        FILTER ( dim_customer, NOT ISBLANK ( dim_customer[scenario_score_drop] ) ),
+        dim_customer[MonthlyCharges] * dim_customer[scenario_score_drop]
+    )
+
+// Break-even discount: the most you could give away per accepting customer per month
+Max Discount per Acceptor =
+DIVIDE ( [MRR Protected (Offer)], [Offer Acceptance Value] * [Offer Target Customers] )
+
+// Services (long fact)
+Service Holders =
+CALCULATE ( DISTINCTCOUNT ( fact_customer_service[customer_key] ), fact_customer_service[has_service] = 1 )
+
+Adoption Rate = DIVIDE ( [Service Holders], [Customers] )
+
+// Fact filters the customer dimension only inside this measure (no bidirectional relationship in the model)
+Churn Rate (Service Holders) =
+CALCULATE (
+    [Churn Rate],
+    CROSSFILTER ( dim_customer[customer_key], fact_customer_service[customer_key], BOTH ),
+    fact_customer_service[has_service] = 1
+)
+
+Churn Rate (Non-holders) =
+CALCULATE (
+    [Churn Rate],
+    CROSSFILTER ( dim_customer[customer_key], fact_customer_service[customer_key], BOTH ),
+    fact_customer_service[has_service] = 0
+)
+
+// Forecast & survival (disconnected tables)
+Expected MRR (Forecast) = SUM ( fact_mrr_forecast[expected_mrr] )
+MRR Low = SUM ( fact_mrr_forecast[mrr_low] )
+MRR High = SUM ( fact_mrr_forecast[mrr_high] )
+
+MRR in 12 Months = CALCULATE ( [Expected MRR (Forecast)], fact_mrr_forecast[month] = 12 )
+
+// Compare against company-wide active MRR: the forecast table is not filtered by customer slicers
+MRR Change 12m % =
+DIVIDE ( [MRR in 12 Months], CALCULATE ( [Active MRR], REMOVEFILTERS ( dim_customer ) ) ) - 1
+
+Revenue Next 12m (Forecast) = CALCULATE ( [Expected MRR (Forecast)], REMOVEFILTERS ( fact_mrr_forecast ) )
+
+Survival % = AVERAGE ( fact_survival_curve[survival] )
+
+// Holdout check of the survival model; defaults to the "All" row unless a contract is picked
+Survival Check Error =
+VAR c = SELECTEDVALUE ( survival_validation[contract], "All" )
+RETURN
+    CALCULATE (
+        DIVIDE ( SUM ( survival_validation[expected_churners] ), SUM ( survival_validation[actual_churners] ) ) - 1,
+        survival_validation[contract] = c
+    )
+
+// Dynamic titles
+Title Overview =
+"Churn is " & FORMAT ( [Churn Rate], "0.0%" ) & " and took " & FORMAT ( [MRR Lost Share], "0%" )
+    & " of monthly revenue with it"
+
+Title Driver =
+VAR d = SELECTEDVALUE ( 'Churn Driver'[Churn Driver], "driver" )
+RETURN "Churn rate by " & LOWER ( d )
+
+Title Offer =
+"If " & FORMAT ( [Offer Acceptance Value], "0%" ) & " accept a one-year contract: "
+    & FORMAT ( [Churners Avoided (Offer)], "0" ) & " fewer leavers, "
+    & FORMAT ( [MRR Protected (Offer)], "$#,0" ) & " a month kept"
+
+
+// Calculation group: Benchmark  (column: View)
+// Put it on a matrix with [Churn Rate] or [Avg Churn Score] to compare any segment to the base
+// "Value"                SELECTEDMEASURE ()
+// "vs All Customers"     SELECTEDMEASURE () - CALCULATE ( SELECTEDMEASURE (), REMOVEFILTERS ( dim_customer ) )
+// "Index (all = 100)"    DIVIDE ( SELECTEDMEASURE (), CALCULATE ( SELECTEDMEASURE (), REMOVEFILTERS ( dim_customer ) ) ) * 100
+// Format string for "Index": "0"; for the others: SELECTEDMEASUREFORMATSTRING ()
+
+
+// Row-level security
+// Role "Team" on dim_team:
+[team_email] = USERPRINCIPALNAME ()
+// dim_team filters dim_customer (on team), which filters fact_customer_service.
+// Retention desk owns month-to-month customers; account management owns contract customers.
+// Role "Head Office": no filter.
+// The survival, forecast and model tables are aggregates with no customer key, so they show
+// company-wide figures under every role. Say so in the page subtitle.
+// Test: View as > retention.desk@telco-demo.com  (3,875 customers, 2,220 active, $136,447 active MRR)

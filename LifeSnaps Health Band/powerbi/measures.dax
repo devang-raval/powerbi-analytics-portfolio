@@ -1,0 +1,181 @@
+// LifeSnaps Health Band - DAX
+// Measures sit in an empty table called _Measures.
+
+
+// CALCULATED TABLES
+// Date (mark as date table)
+Date =
+ADDCOLUMNS (
+    CALENDAR ( DATE ( 2021, 5, 1 ), DATE ( 2022, 1, 31 ) ),
+    "Month", FORMAT ( [Date], "mmm yy" ),
+    "Month Sort", YEAR ( [Date] ) * 100 + MONTH ( [Date] ),
+    "Week Start", [Date] - WEEKDAY ( [Date], 2 ) + 1,
+    "Weekday", FORMAT ( [Date], "ddd" ),
+    "Weekday No", WEEKDAY ( [Date], 2 ),
+    "Is Weekend", WEEKDAY ( [Date], 2 ) >= 6
+)
+
+// Study Day: the participant's own clock (day 1 = first valid day). Relates to fact_day and the forecast.
+Study Day =
+ADDCOLUMNS (
+    GENERATESERIES ( 1, 250, 1 ),
+    "Study Week", INT ( ( [Value] - 1 ) / 7 ) + 1,
+    "In 8-Week Window", [Value] <= 56
+)
+
+
+// Parameter tables (what-ifs)
+// How many hours of heart-rate signal make a day count?
+Valid Day Hours = GENERATESERIES ( 4, 20, 1 )
+Valid Day Hours Value = SELECTEDVALUE ( 'Valid Day Hours'[Value], 10 )
+
+// Planning a new study
+Cohort Size = GENERATESERIES ( 20, 500, 10 )
+Cohort Size Value = SELECTEDVALUE ( 'Cohort Size'[Value], 100 )
+Study Weeks = GENERATESERIES ( 1, 8, 1 )
+Study Weeks Value = SELECTEDVALUE ( 'Study Weeks'[Value], 8 )
+
+// Field parameter: switch the health metric on any trend chart
+Health Metric = {
+    ( "Steps",                NAMEOF ( [Avg Steps] ),              0 ),
+    ( "Resting heart rate",   NAMEOF ( [Avg Resting HR] ),         1 ),
+    ( "Sleep (hours)",        NAMEOF ( [Avg Sleep Hours] ),        2 ),
+    ( "Stress score",         NAMEOF ( [Avg Stress Score] ),       3 ),
+    ( "Hours worn",           NAMEOF ( [Avg Hours Worn] ),         4 ),
+    ( "Felt tired %",         NAMEOF ( [Felt Tired %] ),           5 )
+}
+
+
+// Measures
+
+// Wear and engagement
+Participants = DISTINCTCOUNT ( fact_day[participant] )
+Participant Days = COUNTROWS ( fact_day )
+Valid Days = SUM ( fact_day[valid_day] )
+Wear Rate = DIVIDE ( [Valid Days], [Participant Days] )
+
+// The 8-week window makes rounds and late starters comparable
+Wear Rate (8-Week Window) = CALCULATE ( [Wear Rate], fact_day[in_window] = 1 )
+Avg Hours Worn = AVERAGEX ( FILTER ( fact_day, fact_day[hours_worn] > 0 ), fact_day[hours_worn] )
+
+// Sensitivity: how many days survive a different wear rule?
+Valid Days at Threshold =
+COUNTROWS ( FILTER ( fact_day, fact_day[hours_worn] >= [Valid Day Hours Value] ) )
+Valid Days Change vs 10h % =
+DIVIDE ( [Valid Days at Threshold] - CALCULATE ( COUNTROWS ( fact_day ), fact_day[hours_worn] >= 10 ),
+         CALCULATE ( COUNTROWS ( fact_day ), fact_day[hours_worn] >= 10 ) )
+
+Adherence = AVERAGE ( dim_participant[adherence] )
+Dropped Out = CALCULATE ( COUNTROWS ( dim_participant ), dim_participant[dropped_out] = 1 )
+Dropout Rate = DIVIDE ( [Dropped Out], CALCULATE ( COUNTROWS ( dim_participant ), NOT ISBLANK ( dim_participant[adherence] ) ) )
+Check-in Days = SUM ( fact_day[ema_answered] )
+Check-in Rate = DIVIDE ( [Check-in Days], [Participant Days] )
+
+// Activity, sleep, heart (valid days only: the columns are blank otherwise)
+Avg Steps = AVERAGE ( fact_day[steps] )
+Median Steps = MEDIAN ( fact_day[steps] )
+Active Days % (10k+) = DIVIDE ( COUNTROWS ( FILTER ( fact_day, fact_day[steps] >= 10000 ) ), COUNT ( fact_day[steps] ) )
+Avg Resting HR = AVERAGE ( fact_day[resting_hr] )
+Avg Sleep Hours = AVERAGE ( fact_day[sleep_hours] )
+Short Night % = AVERAGE ( fact_day[short_sleep] )
+Avg Stress Score = AVERAGE ( fact_day[stress_score] )          // 1-100, higher = calmer
+
+// Mood check-ins: blank means "not answered", never "no"
+Felt Tired % = DIVIDE ( SUM ( fact_day[felt_tired] ), CALCULATE ( COUNTROWS ( fact_day ), fact_day[ema_answered] = 1 ) )
+Felt Rested % = DIVIDE ( SUM ( fact_day[felt_rested] ), CALCULATE ( COUNTROWS ( fact_day ), fact_day[ema_answered] = 1 ) )
+
+// Personal baselines
+Avg Resting HR vs Own Baseline (bpm) = AVERAGE ( fact_day[rhr_dev] )
+Raised HR Days = CALCULATE ( COUNTROWS ( fact_day ),
+                             fact_day[day_status] IN { "Raised resting heart rate", "Raised heart rate + short night" } )
+Raised HR Days % = DIVIDE ( [Raised HR Days], CALCULATE ( COUNTROWS ( fact_day ), NOT ISBLANK ( fact_day[rhr_z] ) ) )
+Steps vs Own Baseline % =
+AVERAGEX ( FILTER ( fact_day, NOT ISBLANK ( fact_day[steps] ) && fact_day[steps_baseline] > 0 ),
+           DIVIDE ( fact_day[steps], fact_day[steps_baseline] ) - 1 )
+
+// Short-night gap for the people in the current filter: tired % after short nights minus after normal nights
+Tired Gap After Short Night (pts) =
+CALCULATE ( [Felt Tired %], fact_day[short_sleep] = 1 ) - CALCULATE ( [Felt Tired %], fact_day[short_sleep] = 0 )
+
+// Fading risk
+High Fading Risk Days = CALCULATE ( COUNTROWS ( fact_day ), fact_day[fading_tier] = "High" )
+Latest Fading Risk =
+VAR lastDay = CALCULATE ( MAX ( fact_day[date] ), NOT ISBLANK ( fact_day[fading_risk] ) )
+RETURN CALCULATE ( AVERAGE ( fact_day[fading_risk] ), fact_day[date] = lastDay )
+Days Since Last Valid Day =
+VAR lastDay = MAX ( fact_day[date] )
+RETURN CALCULATE ( MAX ( fact_day[days_since_valid] ), fact_day[date] = lastDay )
+
+// Planning forecast
+Expected Share Wearing = AVERAGE ( fact_engagement_forecast[expected_share_wearing] )
+Expected Share Low = AVERAGE ( fact_engagement_forecast[low] )
+Expected Share High = AVERAGE ( fact_engagement_forecast[high] )
+
+// Valid participant-days a new study should budget for (the plan most teams make assumes week-1 wear holds)
+Expected Valid Participant-Days =
+CALCULATE ( SUM ( fact_engagement_forecast[expected_share_wearing] ),
+            fact_engagement_forecast[study_week] <= [Study Weeks Value] ) * [Cohort Size Value]
+Max Participant-Days = [Cohort Size Value] * [Study Weeks Value] * 7
+Expected Data Yield % = DIVIDE ( [Expected Valid Participant-Days], [Max Participant-Days] )
+
+// Actual vs forecast on the same Study Day axis
+Wear Rate by Study Day = CALCULATE ( [Wear Rate], fact_day[in_window] = 1 )
+
+// Hourly
+Hourly Wear Share = CALCULATE ( AVERAGE ( fact_hour[worn] ), fact_hour[valid_day] = 1 )
+Avg Steps per Worn Hour = CALCULATE ( AVERAGE ( fact_hour[steps] ), fact_hour[worn] = 1, fact_hour[valid_day] = 1 )
+
+// Surveys
+Avg Survey Score = AVERAGE ( fact_survey[score] )
+Survey Responses = COUNTROWS ( fact_survey )
+
+// Colour helpers and titles
+Day Status Colour =
+SWITCH ( SELECTEDVALUE ( fact_day[day_status] ),
+    "Raised heart rate + short night", "#eb6834", "Raised resting heart rate", "#8fb8ea",
+    "Short night", "#8fb8ea", "Normal", "#a3a29c", "#ecebe7" )
+Adherence Colour =
+SWITCH ( TRUE (), ISBLANK ( [Adherence] ), BLANK (), [Adherence] >= 0.8, "#1baf7a", [Adherence] >= 0.5, "#a3a29c", "#eb6834" )
+
+Title Engagement =
+"Wear rate " & FORMAT ( [Wear Rate (8-Week Window)], "0%" ) & " over 8 weeks; " & FORMAT ( [Dropped Out], "0" )
+    & " of " & FORMAT ( CALCULATE ( COUNTROWS ( dim_participant ), NOT ISBLANK ( dim_participant[adherence] ) ), "0" )
+    & " participants stopped"
+
+Title Participant =
+VAR p = SELECTEDVALUE ( dim_participant[participant], "All participants" )
+RETURN
+    p & ": " & FORMAT ( [Avg Steps], "#,0" ) & " steps, resting HR " & FORMAT ( [Avg Resting HR], "0" ) & " bpm, "
+        & FORMAT ( [Avg Sleep Hours], "0.0" ) & " h sleep on valid days"
+
+Title Planning =
+"A " & [Cohort Size Value] & "-person, " & [Study Weeks Value] & "-week study should expect about "
+    & FORMAT ( [Expected Valid Participant-Days], "#,0" ) & " valid days, " & FORMAT ( [Expected Data Yield %], "0%" )
+    & " of the maximum"
+
+
+// Calculation group: Period  (column: Period)
+// "This period"          SELECTEDMEASURE ()
+// "Previous week"        CALCULATE ( SELECTEDMEASURE (), DATEADD ( 'Date'[Date], -7, DAY ) )
+// "Change vs prev week"  SELECTEDMEASURE () - CALCULATE ( SELECTEDMEASURE (), DATEADD ( 'Date'[Date], -7, DAY ) )
+// "Rolling 7 days"       CALCULATE ( SELECTEDMEASURE (), DATESINPERIOD ( 'Date'[Date], MAX ( 'Date'[Date] ), -7, DAY ) )
+// Format string: SELECTEDMEASUREFORMATSTRING ()
+
+
+// Row-level security  (health data: everyone sees only who they should)
+
+// Role "Participant"  (on dim_participant): a participant sees only themselves
+[participant_upn] = USERPRINCIPALNAME ()
+
+// Role "Study coordinator"  (on dim_participant): a coordinator sees their own participants
+[coordinator_upn] = USERPRINCIPALNAME ()
+
+// dim_participant filters fact_day, fact_hour and fact_survey (single direction), so one rule covers all three.
+// The forecast and model tables are study-level aggregates with no participant column, so they stay visible.
+// Test with View as:
+//   p01@example.com            -> 1 participant, 69 valid days (adherence 100% in the 8-week window)
+//   coordinator.a@example.com  -> 24 participants, 1,266 valid days
+//   coordinator.b@example.com  -> 24 participants, 1,417 valid days
+//   coordinator.c@example.com  -> 23 participants, 1,533 valid days
+
+// Role "Principal investigator": no filter.

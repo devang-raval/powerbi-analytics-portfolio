@@ -1,0 +1,292 @@
+{
+  "changed_rows": [
+    {
+      "Salesperson": "Brian Welcker",
+      "month_start": "2019-09",
+      "target": 30000000,
+      "fixed": 3000000
+    },
+    {
+      "Salesperson": "Shu Ito",
+      "month_start": "2019-08",
+      "target": 9000000,
+      "fixed": 900000
+    },
+    {
+      "Salesperson": "Brian Welcker",
+      "month_start": "2020-09",
+      "target": 33000000,
+      "fixed": 3300000
+    },
+    {
+      "Salesperson": "Shu Ito",
+      "month_start": "2020-08",
+      "target": 10000000,
+      "fixed": 1000000
+    },
+    {
+      "Salesperson": "Brian Welcker",
+      "month_start": "2021-09",
+      "target": 36500000,
+      "fixed": 3650000
+    },
+    {
+      "Salesperson": "Shu Ito",
+      "month_start": "2021-08",
+      "target": 11000000,
+      "fixed": 1100000
+    }
+  ],
+  "median_sales_vs_target_other_months": 1.0929,
+  "sep_2019_sales_vs_target": {
+    "target": 0.1384,
+    "fixed": 1.3845
+  },
+  "company": {
+    "2018": {
+      "sales_or_landing": 16429043,
+      "target": 16100000,
+      "fixed": 16100000,
+      "attainment_as_recorded": 1.0204,
+      "attainment_fixed": 1.0204
+    },
+    "2019": {
+      "sales_or_landing": 27979780,
+      "target": 24600000,
+      "fixed": 24600000,
+      "attainment_as_recorded": 1.1374,
+      "attainment_fixed": 1.1374
+    },
+    "2020": {
+      "sales_or_landing": 36377298,
+      "target": 60000000,
+      "fixed": 33000000,
+      "attainment_as_recorded": 0.6063,
+      "attainment_fixed": 1.1023
+    },
+    "2021": {
+      "sales_or_landing": 43076776,
+      "target": 66000000,
+      "fixed": 36300000,
+      "attainment_as_recorded": 0.6527,
+      "attainment_fixed": 1.1867
+    }
+  },
+  "fy2020_to_may": {
+    "target": 0.5865,
+    "fixed": 1.1234
+  },
+  "fy2021_range_fixed": [
+    1.0471,
+    1.3263
+  ],
+  "rep_quotas_vs_company": {
+    "2018": {
+      "target": 2.36,
+      "fixed": 2.36
+    },
+    "2019": {
+      "target": 2.46,
+      "fixed": 2.46
+    },
+    "2020": {
+      "target": 1.39,
+      "fixed": 2.28
+    },
+    "2021": {
+      "target": 1.48,
+      "fixed": 2.44
+    }
+  },
+  "target_vs_prev_sales_rep_years": {
+    "rho": -0.1186,
+    "p": 0.5991,
+    "rep_years": 22
+  },
+  "target_multiple_of_prev_sales": {
+    "2019": 3.51,
+    "2020": 2.64
+  },
+  "fy2020_stretch_vs_attainment": {
+    "rho": -0.8531,
+    "p": 0.0004,
+    "reps": 12
+  },
+  "fy2020_reps": [
+    {
+      "Salesperson": "Michael Blythe",
+      "actual": 3404327.74,
+      "prev": 3937627.84,
+      "full_year_target": 6300000,
+      "attainment": 0.619,
+      "stretch": 1.5999
+    },
+    {
+      "Salesperson": "Linda Mitchell",
+      "actual": 4008064.8,
+      "prev": 3863404.96,
+      "full_year_target": 9650000,
+      "attainment": 0.4555,
+      "stretch": 2.4978
+    },
+    {
+      "Salesperson": "Jillian Carson",
+      "actual": 2865627.87,
+      "prev": 4145708.86,
+      "full_year_target": 2925000,
+      "attainment": 1.0917,
+      "stretch": 0.7055
+    },
+    {
+      "Salesperson": "Garrett Vargas",
+      "actual": 1319455.84,
+      "prev": 1230237.77,
+      "full_year_target": 5450000,
+      "attainment": 0.2562,
+      "stretch": 4.43
+    },
+    {
+      "Salesperson": "Tsvi Reiter",
+      "actual": 2096648.71,
+      "prev": 2212993.42,
+      "full_year_target": 2450000,
+      "attainment": 0.9318,
+      "stretch": 1.1071
+    },
+    {
+      "Salesperson": "Pamela Ansman-Wolfe",
+      "actual": 1213498.84,
+      "prev": 747752.15,
+      "full_year_target": 13000000,
+      "attainment": 0.1033,
+      "stretch": 17.3854
+    },
+    {
+      "Salesperson": "Shu Ito",
+      "actual": 2268185.03,
+      "prev": 2380968.11,
+      "full_year_target": 8400000,
+      "attainment": 0.3024,
+      "stretch": 3.528
+    },
+    {
+      "Salesperson": "José Saraiva",
+      "actual": 2204468.25,
+      "prev": 1236013.39,
+      "full_year_target": 5000000,
+      "attainment": 0.4899,
+      "stretch": 4.0453
+    },
+    {
+      "Salesperson": "David Campbell",
+      "actual": 1447475.8,
+      "prev": 1143047.95,
+      "full_year_target": 6200000,
+      "attainment": 0.2585,
+      "stretch": 5.4241
+    },
+    {
+      "Salesperson": "Jae Pak",
+      "actual": 3705937.4,
+      "prev": 4393879.55,
+      "full_year_target": 5150000,
+      "attainment": 0.8423,
+      "stretch": 1.1721
+    },
+    {
+      "Salesperson": "Ranjit Varkey Chudukatil",
+      "actual": 3036959.32,
+      "prev": 1392409.13,
+      "full_year_target": 2950000,
+      "attainment": 1.146,
+      "stretch": 2.1186
+    },
+    {
+      "Salesperson": "Tete Mensa-Annan",
+      "actual": 1448208.54,
+      "prev": 736002.61,
+      "full_year_target": 5000000,
+      "attainment": 0.3218,
+      "stretch": 6.7935
+    },
+    {
+      "Salesperson": "Rachel Valdez",
+      "actual": 1681207.53,
+      "prev": null,
+      "full_year_target": 1950000,
+      "attainment": 0.9607,
+      "stretch": null
+    },
+    {
+      "Salesperson": "Lynn Tsoflias",
+      "actual": 1216916.52,
+      "prev": null,
+      "full_year_target": 885000,
+      "attainment": 1.5502,
+      "stretch": null
+    }
+  ],
+  "fy2020_tiers": {
+    "on_target": 3,
+    "near": 3,
+    "below": 8
+  },
+  "fy2021_rep_projection": [
+    {
+      "Salesperson": "Pamela Ansman-Wolfe",
+      "att": 0.1091
+    },
+    {
+      "Salesperson": "David Campbell",
+      "att": 0.254
+    },
+    {
+      "Salesperson": "Garrett Vargas",
+      "att": 0.2747
+    },
+    {
+      "Salesperson": "Shu Ito",
+      "att": 0.3235
+    },
+    {
+      "Salesperson": "Tete Mensa-Annan",
+      "att": 0.3308
+    },
+    {
+      "Salesperson": "José Saraiva",
+      "att": 0.4667
+    },
+    {
+      "Salesperson": "Linda Mitchell",
+      "att": 0.4989
+    },
+    {
+      "Salesperson": "Lynn Tsoflias",
+      "att": 0.6418
+    },
+    {
+      "Salesperson": "Michael Blythe",
+      "att": 0.6538
+    },
+    {
+      "Salesperson": "Ranjit Varkey Chudukatil",
+      "att": 0.7661
+    },
+    {
+      "Salesperson": "Jae Pak",
+      "att": 0.8213
+    },
+    {
+      "Salesperson": "Tsvi Reiter",
+      "att": 0.8473
+    },
+    {
+      "Salesperson": "Rachel Valdez",
+      "att": 0.9478
+    },
+    {
+      "Salesperson": "Jillian Carson",
+      "att": 0.9637
+    }
+  ]
+}

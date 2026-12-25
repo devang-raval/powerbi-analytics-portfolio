@@ -1,0 +1,205 @@
+// USAID Supply Chain Shipments - DAX
+// Measures sit in an empty table called _Measures.
+
+
+// Calculated table: Date  (mark as date table)
+// Active relationship: Date[Date] -> fact_shipment[scheduled]; inactive -> fact_shipment[delivered]
+Date =
+ADDCOLUMNS (
+    CALENDAR ( DATE ( 2006, 1, 1 ), DATE ( 2016, 12, 31 ) ),
+    "Year", YEAR ( [Date] ),
+    "Quarter", "Q" & QUARTER ( [Date] ),
+    "Month Start", DATE ( YEAR ( [Date] ), MONTH ( [Date] ), 1 ),
+    "Month", FORMAT ( [Date], "mmm yy" ),
+    "Month Sort", YEAR ( [Date] ) * 100 + MONTH ( [Date] ),
+    "Month Name", FORMAT ( [Date], "mmm" ),
+    "Month No", MONTH ( [Date] ),
+    "Has Actuals", [Date] <= DATE ( 2015, 8, 31 )      // last complete delivery month
+)
+
+
+// Parameter tables (what-ifs)
+// Share of air freight moved to ocean
+Mode Shift = GENERATESERIES ( 0, 0.5, 0.05 )
+Mode Shift Value = SELECTEDVALUE ( 'Mode Shift'[Value], 0.2 )
+
+// Share of shipments merged in pairs (same country, same month)
+Consolidation = GENERATESERIES ( 0, 0.5, 0.05 )
+Consolidation Value = SELECTEDVALUE ( 'Consolidation'[Value], 0.2 )
+
+// Field parameter: switch the breakdown of any chart
+Breakdown = {
+    ( "Region",          NAMEOF ( dim_country[region] ),              0 ),
+    ( "Country",         NAMEOF ( dim_country[country] ),             1 ),
+    ( "Route",           NAMEOF ( fact_shipment[fulfill_via] ),       2 ),
+    ( "Mode",            NAMEOF ( fact_shipment[mode] ),              3 ),
+    ( "Vendor",          NAMEOF ( dim_vendor[vendor] ),               4 ),
+    ( "INCO term",       NAMEOF ( fact_shipment[inco_term] ),         5 ),
+    ( "Product group",   NAMEOF ( fact_shipment[main_product_group] ), 6 ),
+    ( "Risk tier",       NAMEOF ( fact_shipment[risk_tier] ),         7 ),
+    ( "Freight tier",    NAMEOF ( fact_shipment[freight_tier] ),      8 )
+}
+
+
+// Measures
+
+// Volume
+Shipments = COUNTROWS ( fact_shipment )
+Lines = COUNTROWS ( fact_line )
+Commodity Value = SUM ( fact_line[line_value] )
+Packs = SUM ( fact_line[packs] )
+Countries Served = DISTINCTCOUNT ( fact_shipment[country] )
+
+// Shipments by the month they ARRIVED (the Date table is joined on scheduled date)
+Shipments Delivered = CALCULATE ( [Shipments], USERELATIONSHIP ( 'Date'[Date], fact_shipment[delivered] ) )
+Value Delivered =
+CALCULATE ( SUM ( fact_shipment[shipment_value] ), USERELATIONSHIP ( 'Date'[Date], fact_shipment[delivered] ) )
+
+// Delivery performance
+// Shipments delivered 90+ days before schedule have a stale schedule (DQ-19) and are left out of the denominator
+Scored Shipments = CALCULATE ( [Shipments], fact_shipment[schedule_suspect] = 0 )
+Late Shipments = CALCULATE ( SUM ( fact_shipment[late] ), fact_shipment[schedule_suspect] = 0 )
+Late % = DIVIDE ( [Late Shipments], [Scored Shipments] )
+On Time % = 1 - [Late %]
+Materially Late % =
+DIVIDE ( CALCULATE ( SUM ( fact_shipment[late_material] ), fact_shipment[schedule_suspect] = 0 ), [Scored Shipments] )
+On Exact Day % = DIVIDE ( SUM ( fact_shipment[on_exact_day] ), [Shipments] )
+Avg Days Late (When Late) =
+CALCULATE ( AVERAGE ( fact_shipment[delay_days] ), fact_shipment[late] = 1, fact_shipment[schedule_suspect] = 0 )
+Median PO to Delivery (Days) = MEDIAN ( fact_shipment[po_to_delivery_days] )
+
+// Line-level late rate, for product slicing (dim_product filters fact_line only)
+Line Late % = DIVIDE ( SUM ( fact_line[late] ), CALCULATE ( [Lines], fact_line[delay_days] > -90 ) )
+
+// What the late rate WOULD be if every route x mode combination performed at its overall average.
+// Comparing it with Late % separates "this country is badly served" from "this country is served by slow routes".
+Late % Expected From Mix =
+VAR combos =
+    SUMMARIZE (
+        FILTER ( fact_shipment, fact_shipment[schedule_suspect] = 0 ),
+        fact_shipment[fulfill_via], fact_shipment[mode]
+    )
+VAR expectedLate =
+    SUMX (
+        combos,
+        VAR n = CALCULATE ( [Scored Shipments] )
+        VAR overallRate =
+            CALCULATE ( [Late %], REMOVEFILTERS ( dim_country ), REMOVEFILTERS ( dim_vendor ),
+                        REMOVEFILTERS ( 'Date' ), REMOVEFILTERS ( dim_product ) )
+        RETURN n * overallRate
+    )
+RETURN DIVIDE ( expectedLate, [Scored Shipments] )
+Late % Gap vs Mix = [Late %] - [Late % Expected From Mix]
+
+// Freight
+// Freight is a shipment-level number (DQ-06). Never SUM fact_line[freight] from the raw file.
+Freight = SUM ( fact_shipment[freight] )
+Freight Allocated to Lines = SUM ( fact_line[freight_alloc] )      // use with product slicers; ties back to [Freight]
+
+// Only shipments whose freight is in the file and that have a value: 'Included in commodity cost' isn't zero
+Freight % of Value =
+VAR known = FILTER ( fact_shipment, fact_shipment[freight_status] = "Recorded" && fact_shipment[shipment_value] > 0 )
+RETURN DIVIDE ( SUMX ( known, fact_shipment[freight] ), SUMX ( known, fact_shipment[shipment_value] ) )
+
+Freight per kg =
+VAR known = FILTER ( fact_shipment, fact_shipment[weight_plausible] = "OK" && NOT ISBLANK ( fact_shipment[freight] ) )
+RETURN DIVIDE ( SUMX ( known, fact_shipment[freight] ), SUMX ( known, fact_shipment[weight_kg] ) )
+
+Freight Not In File Value % =
+DIVIDE (
+    CALCULATE ( SUM ( fact_shipment[shipment_value] ), fact_shipment[freight_status] <> "Recorded" ),
+    SUM ( fact_shipment[shipment_value] )
+)
+
+// What-ifs
+// Like-for-like air premium over ocean from the step 6 regression (same weight, year, region): 1.648x.
+// Using the raw 6x per-kg gap would overstate the saving almost fourfold.
+Air Premium (Like-for-Like) = 1.648
+Air Freight = CALCULATE ( [Freight], fact_shipment[mode] = "Air" )
+Mode Shift Saving = [Air Freight] * [Mode Shift Value] * ( 1 - 1 / [Air Premium (Like-for-Like)] )
+// The price of that saving is time: median PO-to-delivery for direct drops is 95 days by air, 174 by ocean
+Extra Transit Days (Ocean vs Air) =
+CALCULATE ( [Median PO to Delivery (Days)], fact_shipment[mode] = "Ocean", fact_shipment[fulfill_via] = "Direct Drop" )
+    - CALCULATE ( [Median PO to Delivery (Days)], fact_shipment[mode] = "Air", fact_shipment[fulfill_via] = "Direct Drop" )
+
+// Freight scales with weight^0.519 (step 6): two shipments merged cost 2^0.519 = 1.433x one, not 2x
+Weight Elasticity = 0.519
+Consolidation Saving =
+[Freight] * [Consolidation Value] * ( 1 - POWER ( 2, [Weight Elasticity] ) / 2 )
+
+// Risk
+High Risk Shipments = CALCULATE ( [Shipments], fact_shipment[risk_tier] = "High" )
+High Risk Late % = CALCULATE ( [Late %], fact_shipment[risk_tier] = "High" )
+Avg Late Risk Score = AVERAGE ( fact_shipment[late_risk_score] )
+Share of Late in High Tier =
+DIVIDE ( CALCULATE ( [Late Shipments], fact_shipment[risk_tier] = "High" ), [Late Shipments] )
+
+// Forecast (fact_forecast is long: one row per series x month)
+Forecast Shipments = CALCULATE ( SUM ( fact_forecast[forecast] ), fact_forecast[series] = "Shipments delivered" )
+Forecast Shipments Low = CALCULATE ( SUM ( fact_forecast[low] ), fact_forecast[series] = "Shipments delivered" )
+Forecast Shipments High = CALCULATE ( SUM ( fact_forecast[high] ), fact_forecast[series] = "Shipments delivered" )
+Forecast Value = CALCULATE ( SUM ( fact_forecast[forecast] ), fact_forecast[series] = "Commodity value delivered (USD)" )
+Forecast Freight Bill = CALCULATE ( SUM ( fact_forecast[forecast] ), fact_forecast[series] = "Indicative freight bill (USD)" )
+Monthly Shipments Actual = SUM ( fact_monthly[shipments] )
+
+// One line: actuals through Aug 2015, forecast after
+Shipments Actual or Forecast =
+IF ( MAX ( 'Date'[Date] ) <= DATE ( 2015, 8, 31 ), [Monthly Shipments Actual], [Forecast Shipments] )
+
+// Time intelligence
+Shipments PY = CALCULATE ( [Shipments], SAMEPERIODLASTYEAR ( 'Date'[Date] ) )
+Shipments YoY % = DIVIDE ( [Shipments] - [Shipments PY], [Shipments PY] )
+Late % PY = CALCULATE ( [Late %], SAMEPERIODLASTYEAR ( 'Date'[Date] ) )
+Late % Change (pts) = [Late %] - [Late % PY]
+Late % Rolling 3M = CALCULATE ( [Late %], DATESINPERIOD ( 'Date'[Date], MAX ( 'Date'[Date] ), -3, MONTH ) )
+
+// Formatting helpers
+Late % Colour =
+SWITCH ( TRUE (), ISBLANK ( [Late %] ), BLANK (), [Late %] >= 0.2, "#eb6834", [Late %] >= 0.1, "#a3a29c", "#1baf7a" )
+Mix Gap Colour =
+SWITCH ( TRUE (), ISBLANK ( [Late % Gap vs Mix] ), BLANK (), [Late % Gap vs Mix] > 0.03, "#eb6834",
+         [Late % Gap vs Mix] < -0.03, "#1baf7a", "#a3a29c" )
+
+Vendor Late Rank =
+IF (
+    HASONEVALUE ( dim_vendor[vendor] ),
+    RANKX ( FILTER ( ALLSELECTED ( dim_vendor[vendor] ), [Scored Shipments] >= 30 ), [Late %], , DESC )
+)
+
+// Dynamic titles
+Title Delivery =
+VAR who = SELECTEDVALUE ( dim_country[country], SELECTEDVALUE ( dim_country[region], "All countries" ) )
+RETURN
+    who & ": " & FORMAT ( [Late %], "0.0%" ) & " of shipments late vs " & FORMAT ( [Late % Expected From Mix], "0.0%" )
+        & " expected from its route and mode mix"
+
+Title Freight =
+"Freight is " & FORMAT ( [Freight % of Value], "0.0%" ) & " of commodity value, $" & FORMAT ( [Freight per kg], "0.00" )
+    & " per kg"
+
+Title What-If =
+"Moving " & FORMAT ( [Mode Shift Value], "0%" ) & " of air freight to ocean saves about "
+    & FORMAT ( [Mode Shift Saving], "$#,0,,.0M" ) & ", at roughly " & FORMAT ( [Extra Transit Days (Ocean vs Air)], "0" )
+    & " extra days in transit"
+
+
+// Calculation group: Time Comparison  (column: Period)
+// "Current"      SELECTEDMEASURE ()
+// "PY"           CALCULATE ( SELECTEDMEASURE (), SAMEPERIODLASTYEAR ( 'Date'[Date] ) )
+// "YoY change"   VAR c = SELECTEDMEASURE ()  VAR p = CALCULATE ( SELECTEDMEASURE (), SAMEPERIODLASTYEAR ( 'Date'[Date] ) )
+//                RETURN c - p
+// "Rolling 12M"  CALCULATE ( SELECTEDMEASURE (), DATESINPERIOD ( 'Date'[Date], MAX ( 'Date'[Date] ), -12, MONTH ) )
+// Format string: SELECTEDMEASUREFORMATSTRING ()
+
+
+// Row-level security
+
+// Role "Region desk"  (on dim_region_team)
+[UPN] = USERPRINCIPALNAME ()
+// dim_region_team -> dim_country -> fact_shipment -> fact_line, all single direction, so one rule secures
+// shipments, lines and freight. Test with View as > southern.africa@example.com:
+//   Shipments 2,065 | Shipment value $662,085,630.03 | 10 countries
+// Note: [Late % Expected From Mix] removes the country filter, but RLS still applies, so under the role it uses
+// the desk's own route x mode rates. That's the right comparison for a regional desk.
+
+// Role "Global supply chain": no filter.

@@ -1,0 +1,106 @@
+date,actual,day_type,model,forecast
+2016-05-11,359,Working day,Seasonal naive,368.0
+2016-05-12,335,Working day,Seasonal naive,403.0
+2016-05-13,302,Working day,Seasonal naive,350.0
+2016-05-14,45,Weekend,Seasonal naive,70.0
+2016-05-15,42,Weekend,Seasonal naive,42.0
+2016-05-16,399,Working day,Seasonal naive,345.0
+2016-05-17,363,Working day,Seasonal naive,308.0
+2016-05-18,353,Working day,Seasonal naive,368.0
+2016-05-19,284,Working day,Seasonal naive,403.0
+2016-05-20,312,Working day,Seasonal naive,350.0
+2016-05-21,40,Weekend,Seasonal naive,70.0
+2016-05-22,28,Weekend,Seasonal naive,42.0
+2016-05-23,386,Working day,Seasonal naive,345.0
+2016-05-24,271,Working day,Seasonal naive,308.0
+2016-05-25,287,Working day,Seasonal naive,368.0
+2016-05-26,73,Holiday,Seasonal naive,403.0
+2016-05-27,81,Bridge day,Seasonal naive,350.0
+2016-05-28,41,Weekend,Seasonal naive,70.0
+2016-05-29,38,Weekend,Seasonal naive,42.0
+2016-05-30,372,Working day,Seasonal naive,345.0
+2016-05-31,300,Working day,Seasonal naive,308.0
+2016-05-11,359,Working day,Weekday median,372.5
+2016-05-12,335,Working day,Weekday median,368.0
+2016-05-13,302,Working day,Weekday median,356.5
+2016-05-14,45,Weekend,Weekday median,57.0
+2016-05-15,42,Weekend,Weekday median,40.5
+2016-05-16,399,Working day,Weekday median,445.0
+2016-05-17,363,Working day,Weekday median,353.0
+2016-05-18,353,Working day,Weekday median,372.5
+2016-05-19,284,Working day,Weekday median,368.0
+2016-05-20,312,Working day,Weekday median,356.5
+2016-05-21,40,Weekend,Weekday median,57.0
+2016-05-22,28,Weekend,Weekday median,40.5
+2016-05-23,386,Working day,Weekday median,445.0
+2016-05-24,271,Working day,Weekday median,353.0
+2016-05-25,287,Working day,Weekday median,372.5
+2016-05-26,73,Holiday,Weekday median,368.0
+2016-05-27,81,Bridge day,Weekday median,356.5
+2016-05-28,41,Weekend,Weekday median,57.0
+2016-05-29,38,Weekend,Weekday median,40.5
+2016-05-30,372,Working day,Weekday median,445.0
+2016-05-31,300,Working day,Weekday median,353.0
+2016-05-11,359,Working day,Calendar GLM,380.8
+2016-05-12,335,Working day,Calendar GLM,379.4
+2016-05-13,302,Working day,Calendar GLM,378.2
+2016-05-14,45,Weekend,Calendar GLM,49.2
+2016-05-15,42,Weekend,Calendar GLM,49.2
+2016-05-16,399,Working day,Calendar GLM,432.6
+2016-05-17,363,Working day,Calendar GLM,357.3
+2016-05-18,353,Working day,Calendar GLM,380.8
+2016-05-19,284,Working day,Calendar GLM,379.4
+2016-05-20,312,Working day,Calendar GLM,378.2
+2016-05-21,40,Weekend,Calendar GLM,49.2
+2016-05-22,28,Weekend,Calendar GLM,49.2
+2016-05-23,386,Working day,Calendar GLM,432.6
+2016-05-24,271,Working day,Calendar GLM,357.3
+2016-05-25,287,Working day,Calendar GLM,380.8
+2016-05-26,73,Holiday,Calendar GLM,49.2
+2016-05-27,81,Bridge day,Calendar GLM,100.0
+2016-05-28,41,Weekend,Calendar GLM,49.2
+2016-05-29,38,Weekend,Calendar GLM,49.2
+2016-05-30,372,Working day,Calendar GLM,432.6
+2016-05-31,300,Working day,Calendar GLM,357.3
+2016-05-11,359,Working day,Calendar GLM + trend,360.1
+2016-05-12,335,Working day,Calendar GLM + trend,358.1
+2016-05-13,302,Working day,Calendar GLM + trend,357.0
+2016-05-14,45,Weekend,Calendar GLM + trend,46.5
+2016-05-15,42,Weekend,Calendar GLM + trend,46.4
+2016-05-16,399,Working day,Calendar GLM + trend,405.7
+2016-05-17,363,Working day,Calendar GLM + trend,335.1
+2016-05-18,353,Working day,Calendar GLM + trend,354.4
+2016-05-19,284,Working day,Calendar GLM + trend,352.5
+2016-05-20,312,Working day,Calendar GLM + trend,351.4
+2016-05-21,40,Weekend,Calendar GLM + trend,45.8
+2016-05-22,28,Weekend,Calendar GLM + trend,45.7
+2016-05-23,386,Working day,Calendar GLM + trend,399.3
+2016-05-24,271,Working day,Calendar GLM + trend,329.8
+2016-05-25,287,Working day,Calendar GLM + trend,348.8
+2016-05-26,73,Holiday,Calendar GLM + trend,45.3
+2016-05-27,81,Bridge day,Calendar GLM + trend,92.4
+2016-05-28,41,Weekend,Calendar GLM + trend,45.1
+2016-05-29,38,Weekend,Calendar GLM + trend,45.0
+2016-05-30,372,Working day,Calendar GLM + trend,393.0
+2016-05-31,300,Working day,Calendar GLM + trend,324.6
+2016-05-11,359,Working day,Holt-Winters,360.4
+2016-05-12,335,Working day,Holt-Winters,304.2
+2016-05-13,302,Working day,Holt-Winters,314.0
+2016-05-14,45,Weekend,Holt-Winters,38.2
+2016-05-15,42,Weekend,Holt-Winters,29.2
+2016-05-16,399,Working day,Holt-Winters,412.9
+2016-05-17,363,Working day,Holt-Winters,338.7
+2016-05-18,353,Working day,Holt-Winters,360.4
+2016-05-19,284,Working day,Holt-Winters,304.2
+2016-05-20,312,Working day,Holt-Winters,314.0
+2016-05-21,40,Weekend,Holt-Winters,38.2
+2016-05-22,28,Weekend,Holt-Winters,29.2
+2016-05-23,386,Working day,Holt-Winters,412.9
+2016-05-24,271,Working day,Holt-Winters,338.7
+2016-05-25,287,Working day,Holt-Winters,360.4
+2016-05-26,73,Holiday,Holt-Winters,304.2
+2016-05-27,81,Bridge day,Holt-Winters,314.0
+2016-05-28,41,Weekend,Holt-Winters,38.2
+2016-05-29,38,Weekend,Holt-Winters,29.2
+2016-05-30,372,Working day,Holt-Winters,412.9
+2016-05-31,300,Working day,Holt-Winters,338.7

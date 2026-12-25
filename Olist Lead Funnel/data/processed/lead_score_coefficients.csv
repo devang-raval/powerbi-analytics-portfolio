@@ -1,0 +1,20 @@
+feature,coefficient
+cat__origin_name_Email,-0.6780584262996306
+cat__origin_name_Other,-0.5875024887216135
+cat__origin_name_Social,-0.3356755988814741
+cat__origin_name_Other Publicity,-0.2682187812121498
+cat__origin_name_Display,-0.24998811176048547
+cat__contact_weekday_Wednesday,-0.21358340532881956
+cat__contact_weekday_Monday,-0.20997059594170972
+cat__contact_weekday_Thursday,-0.14131812864870996
+cat__contact_weekday_Sunday,-0.13588527100298242
+cat__contact_weekday_Saturday,-0.0266721131586106
+cat__contact_weekday_Tuesday,-0.005218445469579646
+cat__contact_weekday_Friday,0.028611656409863115
+cat__origin_name_Referral,0.034430189186073684
+remainder__lp_log_volume,0.06423904029210932
+cat__origin_name_Direct,0.250015332288298
+cat__origin_name_Organic Search,0.2721419515865735
+cat__origin_name_Paid Search,0.320973801216525
+cat__origin_name_Unattributed,0.5378458294573328
+remainder__lp_rate,4.713557670111967

@@ -1,0 +1,455 @@
+{
+  "reversals_gross_value": 350673.77,
+  "reconciliation": {
+    "Raw file total": 19287250.568,
+    "Duplicate sheet overlap": -377488.45,
+    "Duplicate lines": -54228.42,
+    "Entered & reversed": -0.0,
+    "Fees & postage": -76881.598,
+    "Bad-debt adjustments": 147614.08,
+    "Write-offs & zero-price": -0.0,
+    "Merchandise net sales": 18926266.18,
+    "check_difference": 0.0
+  },
+  "monthly": {
+    "nov_2010": 1394476.99,
+    "nov_2011": 1427121.25,
+    "q4_share_2011": 0.3751,
+    "yoy_dec10_nov11_vs_prior": 0.0191,
+    "forecast_next_6m": 3728518.24,
+    "forecast_low": 3393234.9418,
+    "forecast_high": 4063801.5382,
+    "selected_model": "Seasonal naive (same month last year)",
+    "backtest": [
+      {
+        "model": "Seasonal naive (same month last year)",
+        "mape": 0.0697,
+        "wape": 0.065,
+        "bias_pct": -0.0624,
+        "abs_pct_err_p80": 0.0899,
+        "selected": true
+      },
+      {
+        "model": "Seasonal naive x trailing 6-month YoY growth",
+        "mape": 0.1091,
+        "wape": 0.1043,
+        "bias_pct": -0.1043,
+        "abs_pct_err_p80": 0.1306,
+        "selected": false
+      },
+      {
+        "model": "Holt damped trend (no seasonality)",
+        "mape": 0.204,
+        "wape": 0.2491,
+        "bias_pct": -0.2051,
+        "abs_pct_err_p80": 0.3005,
+        "selected": false
+      }
+    ]
+  },
+  "cohorts": {
+    "dec2009_cohort_size": 951,
+    "dec2009_m1": 0.3491,
+    "dec2009_m12": 0.3764,
+    "later_cohorts_m1_median": 0.2021,
+    "later_cohorts_m12_median": 0.1542,
+    "new_customers_per_month_median": 188,
+    "later_cohorts_m1_weighted": 0.2089
+  },
+  "segments": [
+    {
+      "rfm_segment": "Champions",
+      "customers": 825,
+      "net_sales": 8505770.86,
+      "clv": 4165601.5527,
+      "cust_share": 0.141,
+      "sales_share": 0.5199,
+      "clv_share": 0.508
+    },
+    {
+      "rfm_segment": "Loyal",
+      "customers": 1156,
+      "net_sales": 4605237.9,
+      "clv": 2135258.242,
+      "cust_share": 0.1976,
+      "sales_share": 0.2815,
+      "clv_share": 0.2604
+    },
+    {
+      "rfm_segment": "Potential Loyalist",
+      "customers": 710,
+      "net_sales": 620204.6,
+      "clv": 742043.7966,
+      "cust_share": 0.1213,
+      "sales_share": 0.0379,
+      "clv_share": 0.0905
+    },
+    {
+      "rfm_segment": "New Customers",
+      "customers": 52,
+      "net_sales": 17971.42,
+      "clv": 57537.4202,
+      "cust_share": 0.0089,
+      "sales_share": 0.0011,
+      "clv_share": 0.007
+    },
+    {
+      "rfm_segment": "Promising",
+      "customers": 115,
+      "net_sales": 35595.63,
+      "clv": 95115.1312,
+      "cust_share": 0.0197,
+      "sales_share": 0.0022,
+      "clv_share": 0.0116
+    },
+    {
+      "rfm_segment": "Need Attention",
+      "customers": 268,
+      "net_sales": 292498.02,
+      "clv": 174980.947,
+      "cust_share": 0.0458,
+      "sales_share": 0.0179,
+      "clv_share": 0.0213
+    },
+    {
+      "rfm_segment": "About to Sleep",
+      "customers": 384,
+      "net_sales": 239818.12,
+      "clv": 206933.1878,
+      "cust_share": 0.0656,
+      "sales_share": 0.0147,
+      "clv_share": 0.0252
+    },
+    {
+      "rfm_segment": "At Risk",
+      "customers": 757,
+      "net_sales": 954167.04,
+      "clv": 290857.4112,
+      "cust_share": 0.1294,
+      "sales_share": 0.0583,
+      "clv_share": 0.0355
+    },
+    {
+      "rfm_segment": "Can't Lose Them",
+      "customers": 72,
+      "net_sales": 477718.74,
+      "clv": 37974.5745,
+      "cust_share": 0.0123,
+      "sales_share": 0.0292,
+      "clv_share": 0.0046
+    },
+    {
+      "rfm_segment": "Hibernating",
+      "customers": 616,
+      "net_sales": 250854.41,
+      "clv": 156980.3144,
+      "cust_share": 0.1053,
+      "sales_share": 0.0153,
+      "clv_share": 0.0191
+    },
+    {
+      "rfm_segment": "Lost",
+      "customers": 896,
+      "net_sales": 360183.93,
+      "clv": 137292.1738,
+      "cust_share": 0.1531,
+      "sales_share": 0.022,
+      "clv_share": 0.0167
+    }
+  ],
+  "concentration": {
+    "top1pct_share": 0.3106,
+    "top20pct_share": 0.7677,
+    "median_customer_net_sales": 840.25,
+    "mean_customer_net_sales": 2796.1068,
+    "guest_share_of_sales": 0.1334
+  },
+  "clv_validation": [
+    {
+      "model": "BG/NBD + Gamma-Gamma",
+      "customers": 4942,
+      "actual_purchases_total": 7735.0,
+      "pred_purchases_total": 7590.0864,
+      "purchases_mae": 1.0421,
+      "actual_value_total": 4319920.43,
+      "pred_value_total": 3628884.7444,
+      "value_mae": 565.3932,
+      "spearman_value": 0.6266,
+      "top_decile_capture": 0.6354
+    },
+    {
+      "model": "Naive: repeat last 26 weeks",
+      "customers": 4942,
+      "actual_purchases_total": 7735.0,
+      "pred_purchases_total": 6553.0,
+      "purchases_mae": 1.0045,
+      "actual_value_total": 4319920.43,
+      "pred_value_total": 3113361.8,
+      "value_mae": 556.8823,
+      "spearman_value": 0.5685,
+      "top_decile_capture": 0.6159
+    }
+  ],
+  "clv_params": {
+    "r": 0.6829,
+    "alpha": 9.5213,
+    "a": 0.1547,
+    "b": 3.3305,
+    "p": 2.4224,
+    "q": 3.5385,
+    "v": 419.1848,
+    "bg_converged": "True",
+    "gg_converged": "True",
+    "freq_monetary_corr": 0.1299
+  },
+  "clv_totals": {
+    "clv_6m": 4284056.9438,
+    "clv_12m": 8200574.7513,
+    "top10_share_clv12": 0.5661
+  },
+  "activity_validation": [
+    {
+      "method": "BG/NBD P(alive) only",
+      "status": "Active",
+      "customers": 2986,
+      "bought_in_next_26_weeks": 0.6792
+    },
+    {
+      "method": "BG/NBD P(alive) only",
+      "status": "Lapsed one-time buyer",
+      "customers": 1330,
+      "bought_in_next_26_weeks": 0.2211
+    },
+    {
+      "method": "BG/NBD P(alive) only",
+      "status": "Likely churned",
+      "customers": 57,
+      "bought_in_next_26_weeks": 0.2632
+    },
+    {
+      "method": "BG/NBD P(alive) only",
+      "status": "New (one order so far)",
+      "customers": 278,
+      "bought_in_next_26_weeks": 0.4712
+    },
+    {
+      "method": "BG/NBD P(alive) only",
+      "status": "Slipping",
+      "customers": 291,
+      "bought_in_next_26_weeks": 0.3471
+    },
+    {
+      "method": "BG/NBD + recency rule",
+      "status": "Active",
+      "customers": 2689,
+      "bought_in_next_26_weeks": 0.7096
+    },
+    {
+      "method": "BG/NBD + recency rule",
+      "status": "Lapsed one-time buyer",
+      "customers": 1330,
+      "bought_in_next_26_weeks": 0.2211
+    },
+    {
+      "method": "BG/NBD + recency rule",
+      "status": "Likely churned",
+      "customers": 181,
+      "bought_in_next_26_weeks": 0.2044
+    },
+    {
+      "method": "BG/NBD + recency rule",
+      "status": "New (one order so far)",
+      "customers": 278,
+      "bought_in_next_26_weeks": 0.4712
+    },
+    {
+      "method": "BG/NBD + recency rule",
+      "status": "Slipping",
+      "customers": 464,
+      "bought_in_next_26_weeks": 0.4289
+    }
+  ],
+  "activity_counts": {
+    "Active": 3305,
+    "Lapsed one-time buyer": 1299,
+    "Likely churned": 688,
+    "New (one order so far)": 377,
+    "Slipping": 182
+  },
+  "geography": {
+    "uk_share_sales": 0.8533,
+    "countries": 43,
+    "uk_customers": 5334,
+    "intl_customers": 517,
+    "median_order_uk": 299.38,
+    "median_order_intl": 421.6,
+    "mann_whitney_p": 6.54e-144,
+    "intl_customer_median_net_sales": 1080.48,
+    "uk_customer_median_net_sales": 814.455
+  },
+  "guest_share_by_month": {
+    "2009-12": 0.1507,
+    "2010-01": 0.1284,
+    "2010-02": 0.0735,
+    "2010-03": 0.1258,
+    "2010-04": 0.0948,
+    "2010-05": 0.0801,
+    "2010-06": 0.099,
+    "2010-07": 0.082,
+    "2010-08": 0.1184,
+    "2010-09": 0.0734,
+    "2010-10": 0.0762,
+    "2010-11": 0.192,
+    "2010-12": 0.2725,
+    "2011-01": 0.1822,
+    "2011-02": 0.129,
+    "2011-03": 0.1551,
+    "2011-04": 0.1186,
+    "2011-05": 0.1091,
+    "2011-06": 0.1146,
+    "2011-07": 0.1406,
+    "2011-08": 0.1232,
+    "2011-09": 0.0875,
+    "2011-10": 0.0926,
+    "2011-11": 0.2188,
+    "2011-12": 0.2295
+  },
+  "timing": {
+    "weekday_share": {
+      "Friday": 0.1549,
+      "Monday": 0.1755,
+      "Saturday": 0.0005,
+      "Sunday": 0.0922,
+      "Thursday": 0.206,
+      "Tuesday": 0.1962,
+      "Wednesday": 0.1746
+    },
+    "saturday_invoices": 30
+  },
+  "products": {
+    "products": 4702,
+    "a_products": 1040,
+    "a_share_products": 0.2212,
+    "high_return_products": 88,
+    "returns_rate_overall": 0.019,
+    "top_return_products": [
+      {
+        "description": "FAIRY CAKE FLANNEL ASSORTED COLOUR",
+        "sales_value": 25369.47,
+        "returns_value": 6576.57,
+        "return_rate": 0.259
+      },
+      {
+        "description": "WHITE CHERRY LIGHTS",
+        "sales_value": 17917.92,
+        "returns_value": 6290.3,
+        "return_rate": 0.351
+      },
+      {
+        "description": "DOORMAT FAIRY CAKE",
+        "sales_value": 45723.84,
+        "returns_value": 4678.68,
+        "return_rate": 0.102
+      },
+      {
+        "description": "TEA TIME PARTY BUNTING",
+        "sales_value": 27349.35,
+        "returns_value": 4275.1,
+        "return_rate": 0.156
+      },
+      {
+        "description": "BAKING SET 9 PIECE RETROSPOT",
+        "sales_value": 45817.66,
+        "returns_value": 3988.6,
+        "return_rate": 0.087
+      }
+    ]
+  },
+  "segment_activity_cross": {
+    "Champions": {
+      "Active": 825,
+      "Lapsed one-time buyer": 0,
+      "Likely churned": 0,
+      "New (one order so far)": 0,
+      "Slipping": 0
+    },
+    "Loyal": {
+      "Active": 1143,
+      "Lapsed one-time buyer": 0,
+      "Likely churned": 2,
+      "New (one order so far)": 0,
+      "Slipping": 11
+    },
+    "Potential Loyalist": {
+      "Active": 633,
+      "Lapsed one-time buyer": 0,
+      "Likely churned": 0,
+      "New (one order so far)": 77,
+      "Slipping": 0
+    },
+    "New Customers": {
+      "Active": 0,
+      "Lapsed one-time buyer": 0,
+      "Likely churned": 0,
+      "New (one order so far)": 52,
+      "Slipping": 0
+    },
+    "Promising": {
+      "Active": 0,
+      "Lapsed one-time buyer": 0,
+      "Likely churned": 0,
+      "New (one order so far)": 115,
+      "Slipping": 0
+    },
+    "Need Attention": {
+      "Active": 263,
+      "Lapsed one-time buyer": 3,
+      "Likely churned": 0,
+      "New (one order so far)": 0,
+      "Slipping": 2
+    },
+    "About to Sleep": {
+      "Active": 130,
+      "Lapsed one-time buyer": 120,
+      "Likely churned": 0,
+      "New (one order so far)": 133,
+      "Slipping": 1
+    },
+    "At Risk": {
+      "Active": 221,
+      "Lapsed one-time buyer": 17,
+      "Likely churned": 409,
+      "New (one order so far)": 0,
+      "Slipping": 110
+    },
+    "Can't Lose Them": {
+      "Active": 2,
+      "Lapsed one-time buyer": 0,
+      "Likely churned": 45,
+      "New (one order so far)": 0,
+      "Slipping": 25
+    },
+    "Hibernating": {
+      "Active": 88,
+      "Lapsed one-time buyer": 427,
+      "Likely churned": 68,
+      "New (one order so far)": 0,
+      "Slipping": 33
+    },
+    "Lost": {
+      "Active": 0,
+      "Lapsed one-time buyer": 732,
+      "Likely churned": 164,
+      "New (one order so far)": 0,
+      "Slipping": 0
+    }
+  },
+  "at_risk_value": {
+    "customers": 829,
+    "historic_net_sales": 1431885.78,
+    "clv_12m_if_retained": 328831.9857,
+    "annual_run_rate_while_active": 3001937.3908,
+    "win_back_20pct": 600387.4782
+  },
+  "repeat_customer_share": 0.723
+}

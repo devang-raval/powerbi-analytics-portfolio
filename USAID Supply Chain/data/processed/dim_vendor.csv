@@ -1,0 +1,74 @@
+vendor,shipments,value,main_route,late_rate,ci_low,ci_high,on_exact_day,scorecard,scorecard_sort
+ABBOTT LABORATORIES (PUERTO RICO),1,224625.27,Direct Drop,,,,,Too few direct shipments,4
+ABBOTT LOGISTICS B.V.,1,203371.58,Direct Drop,,,,,Too few direct shipments,4
+ABBVIE LOGISTICS (FORMERLY ABBOTT LOGISTICS BV),335,29448061.22,Direct Drop,0.011940298507462687,0.00465280300831091,0.03029449980220586,0.982089552238806,Better than average,3
+"ABBVIE, SRL (FORMALLY ABBOTT LABORATORIES INTERNATIONAL CO.)",4,205850.8,Direct Drop,,,,,Too few direct shipments,4
+"ACCESS BIO, INC.",1,50520.6,Direct Drop,,,,,Too few direct shipments,4
+ACCOUN NIGERIA LIMITED,3,220000.0,Direct Drop,,,,,Too few direct shipments,4
+ACOUNS NIGERIA LTD,1,407642.25,Direct Drop,,,,,Too few direct shipments,4
+ACTION MEDEOR E.V.,1,10026.4,Direct Drop,,,,,Too few direct shipments,4
+AHN (PTY) LTD (AKA UCB (S.A.),1,3500.0,Direct Drop,,,,,Too few direct shipments,4
+AMSTELFARMA B.V.,5,98016.1,Direct Drop,,,,,Too few direct shipments,4
+ASPEN PHARMACARE,35,3164725.01,Direct Drop,0.02857142857142857,0.005061361365853362,0.1453340909327131,0.9714285714285714,In line,2
+AUROBINDO PHARAM (SOUTH AFRICA),1,50631.92,Direct Drop,,,,,Too few direct shipments,4
+Abbott GmbH & Co. KG,21,2342400.0,Direct Drop,,,,,Too few direct shipments,4
+Aurobindo Pharma Limited,541,91383710.67,Direct Drop,0.17005545286506468,0.1407504361375429,0.20401325297870665,0.789279112754159,Worse than average,1
+B&C GROUP S.A.,2,23400.0,Direct Drop,,,,,Too few direct shipments,4
+BIO-RAD LABORATORIES (FRANCE),28,1493378.5,Direct Drop,,,,,Too few direct shipments,4
+BIO-RAD LABORATORIES PTY LTD. (SOUTH AFRICA),1,750.29,Direct Drop,,,,,Too few direct shipments,4
+BIOLYTICAL LABORATORIES INC.,5,81224.4,Direct Drop,,,,,Too few direct shipments,4
+BRISTOL-MYERS SQUIBB,55,1971067.13,Direct Drop,0.0,0.0,0.06528714378942788,1.0,Better than average,3
+BUNDI INTERNATIONAL DIAGNOSTICS LTD,2,73837.5,Direct Drop,,,,,Too few direct shipments,4
+CENTRAL PHARMACEUTICAL COMPANY NO. 1,1,40717.92,Direct Drop,,,,,Too few direct shipments,4
+"CHEMBIO DIAGNOSTIC SYSTEMS, INC.",109,8520709.6,Direct Drop,0.009259259259259259,0.0016363187318928635,0.05059469369997506,0.8888888888888888,Better than average,3
+CIPLA LIMITED,169,39658694.6,Direct Drop,0.13609467455621302,0.09242759174088258,0.19593817205672168,0.8284023668639053,Worse than average,1
+EMCURE PHARMACEUTICALS LTD,40,5756840.4,Direct Drop,0.05,0.013820377146101098,0.165041708179252,0.95,In line,2
+ETHNOR DEL ISTMO S.A.,2,9457.2,Direct Drop,,,,,Too few direct shipments,4
+EY Laboratories,2,1975.0,Direct Drop,,,,,Too few direct shipments,4
+"GILEAD SCIENCES IRELAND, INC.",4,456138.75,Direct Drop,,,,,Too few direct shipments,4
+GLAXOSMITHKLINE EXPORT LIMITED,19,3145376.7199999997,Direct Drop,,,,,Too few direct shipments,4
+HETERO LABS LIMITED,199,42881567.05,Direct Drop,0.010050251256281407,0.0027604243911927527,0.0358983122782084,0.9547738693467337,Better than average,3
+HUMAN GMBH,3,8926.4,Direct Drop,,,,,Too few direct shipments,4
+Hoffmann-La Roche ltd Basel,22,1675900.15,Direct Drop,,,,,Too few direct shipments,4
+IDA FOUNDATION,14,74388.37,Direct Drop,,,,,Too few direct shipments,4
+IDIS LIMITED,4,117951.34,Direct Drop,,,,,Too few direct shipments,4
+IMRES B.V.,3,57246.35,Direct Drop,,,,,Too few direct shipments,4
+INTERNATIONAL HEALTHCARE DISTRIBUTORS,10,411634.85,Direct Drop,,,,,Too few direct shipments,4
+INVERNESS MEDICAL INNOVATIONS HONG KONG LTD,2,717440.0,Direct Drop,,,,,Too few direct shipments,4
+INVERNESS MEDICAL INNOVATIONS SOUTH AFRICA (PTY) LTD,1,715.0,Direct Drop,,,,,Too few direct shipments,4
+JANSSEN SCIENCES IRELAND UC (FORMERLY JANSSEN R&D IRELAND),7,84474.0,Direct Drop,,,,,Too few direct shipments,4
+"JSI R&T INSTITUTE, INC.",8,250689.59,Direct Drop,,,,,Too few direct shipments,4
+KAS MEDICS LIMITED,1,12650.0,Direct Drop,,,,,Too few direct shipments,4
+LAWRENCE LABORATORIES (SUBSIDIARY OF BRISTOL MYERS SQUIBB),15,730794.3500000001,Direct Drop,,,,,Too few direct shipments,4
+MEDMIRA EAST AFRICA LTD.,1,2550.0,Direct Drop,,,,,Too few direct shipments,4
+MERCK SHARP & DOHME IDEA GMBH (FORMALLY MERCK SHARP & DOHME B.V.),61,8776716.72,Direct Drop,0.016666666666666666,0.002948083860873682,0.08855338226779477,0.9833333333333333,In line,2
+MICRO LABS LIMITED,25,1457654.62,Direct Drop,,,,,Too few direct shipments,4
+MISSIONPHARMA A/S,3,142274.88,Direct Drop,,,,,Too few direct shipments,4
+"MSD LATIN AMERICA SERVICES, S. DE R.L. DE C.V.",2,29323.2,Direct Drop,,,,,Too few direct shipments,4
+MYLAN LABORATORIES LTD (FORMERLY MATRIX LABORATORIES),250,72213665.51,Direct Drop,0.008032128514056224,0.0022054238793915194,0.028808459911883334,0.9759036144578314,Better than average,3
+NOVARTIS PHARMA SERVICES AG,5,456065.4,Direct Drop,,,,,Too few direct shipments,4
+OMEGA DIAGNOSTICS LTD,1,1375.0,Direct Drop,,,,,Too few direct shipments,4
+Orasure Technologies Inc.,56,1581202.5,Direct Drop,0.017857142857142856,0.003159128964463985,0.0944585817919329,0.9821428571428571,In line,2
+"Orgenics, Ltd",667,147703351.01,Direct Drop,0.13663663663663664,0.11262660890438989,0.1648145055322172,0.7687687687687688,Worse than average,1
+PHARMACY DIRECT,58,873335.6599999999,Direct Drop,0.0,0.0,0.062119996895293766,1.0,Better than average,3
+PLURIPHARM S.A.,1,3240.0,Direct Drop,,,,,Too few direct shipments,4
+"PUETRO RICO PHARMACEUTICAL, INC.",1,147931.0,Direct Drop,,,,,Too few direct shipments,4
+Premier Medical Corporation Ltd.,12,868202.5,Direct Drop,,,,,Too few direct shipments,4
+"RAININ INSTRUMENT, LLC.",1,46.9,Direct Drop,,,,,Too few direct shipments,4
+RANBAXY Fine Chemicals LTD.,2,1102.0,Direct Drop,,,,,Too few direct shipments,4
+REINBOLD EXPORT IMPORT,12,1246105.0,Direct Drop,,,,,Too few direct shipments,4
+S. BUYS WHOLESALER,194,9891003.64,Direct Drop,0.060240963855421686,0.0330470800231019,0.10732842279835055,0.6626506024096386,In line,2
+SCMS from RDC,3440,1085372434.95,From RDC,,,,,Regional warehouse (not scored),5
+SETEMA LIMITED PLC,1,3798.09,Direct Drop,,,,,Too few direct shipments,4
+"SHANGHAI KEHUA BIOENGINEERING CO.,LTD.  (KHB)",70,7325764.5,Direct Drop,0.02857142857142857,0.007870446893806289,0.09832443512391814,0.8571428571428571,In line,2
+STRIDES ARCOLAB LIMITED,85,22485465.06,Direct Drop,0.047058823529411764,0.018449962264952775,0.11483894743500761,0.9411764705882353,In line,2
+SUB-SAHARAN BIOMEDICAL P.L.C.,1,62967.1,Direct Drop,,,,,Too few direct shipments,4
+SUN PHARMACEUTICAL INDUSTRIES LTD (RANBAXY LABORATORIES LIMITED),8,690333.55,Direct Drop,,,,,Too few direct shipments,4
+SWORDS LABORATORIES,3,67266.72,Direct Drop,,,,,Too few direct shipments,4
+SYSMEX AMERICA INC,1,1596.24,Direct Drop,,,,,Too few direct shipments,4
+"Standard Diagnostics, Inc.",95,8887045.9,Direct Drop,0.042105263157894736,0.016493505976432808,0.10331030132737451,0.8947368421052632,In line,2
+THE MEDICAL EXPORT GROUP BV,1,100540.0,Direct Drop,,,,,Too few direct shipments,4
+TURE PHARMACEUTICALS & MEDICAL SUPPLIES P.L.C.,3,14531.11,Direct Drop,,,,,Too few direct shipments,4
+"Trinity Biotech, Plc",285,20769341.25,Direct Drop,0.0035087719298245615,0.0006196372126949703,0.019604596415702044,0.9894736842105263,Better than average,3
+WAGENIA,1,306750.0,Direct Drop,,,,,Too few direct shipments,4
+ZEPHYR BIOMEDICALS,5,30450.0,Direct Drop,,,,,Too few direct shipments,4

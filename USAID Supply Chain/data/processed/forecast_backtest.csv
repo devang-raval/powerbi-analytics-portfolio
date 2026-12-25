@@ -1,0 +1,385 @@
+series,origin,month_start,model,actual,forecast
+Shipments delivered,2013-11-01,2013-12-01,Seasonal naive,62.0,63.0
+Shipments delivered,2013-11-01,2014-01-01,Seasonal naive,77.0,42.0
+Shipments delivered,2013-11-01,2014-02-01,Seasonal naive,85.0,59.0
+Shipments delivered,2013-11-01,2014-03-01,Seasonal naive,61.0,74.0
+Shipments delivered,2013-11-01,2014-04-01,Seasonal naive,71.0,80.0
+Shipments delivered,2013-11-01,2014-05-01,Seasonal naive,67.0,79.0
+Shipments delivered,2013-11-01,2014-06-01,Seasonal naive,106.0,45.0
+Shipments delivered,2013-11-01,2014-07-01,Seasonal naive,87.0,73.0
+Shipments delivered,2013-11-01,2014-08-01,Seasonal naive,80.0,62.0
+Shipments delivered,2013-11-01,2014-09-01,Seasonal naive,92.0,88.0
+Shipments delivered,2013-11-01,2014-10-01,Seasonal naive,104.0,86.0
+Shipments delivered,2013-11-01,2014-11-01,Seasonal naive,58.0,108.0
+Shipments delivered,2014-02-01,2014-03-01,Seasonal naive,61.0,74.0
+Shipments delivered,2014-02-01,2014-04-01,Seasonal naive,71.0,80.0
+Shipments delivered,2014-02-01,2014-05-01,Seasonal naive,67.0,79.0
+Shipments delivered,2014-02-01,2014-06-01,Seasonal naive,106.0,45.0
+Shipments delivered,2014-02-01,2014-07-01,Seasonal naive,87.0,73.0
+Shipments delivered,2014-02-01,2014-08-01,Seasonal naive,80.0,62.0
+Shipments delivered,2014-02-01,2014-09-01,Seasonal naive,92.0,88.0
+Shipments delivered,2014-02-01,2014-10-01,Seasonal naive,104.0,86.0
+Shipments delivered,2014-02-01,2014-11-01,Seasonal naive,58.0,108.0
+Shipments delivered,2014-02-01,2014-12-01,Seasonal naive,42.0,62.0
+Shipments delivered,2014-02-01,2015-01-01,Seasonal naive,59.0,77.0
+Shipments delivered,2014-02-01,2015-02-01,Seasonal naive,70.0,85.0
+Shipments delivered,2014-05-01,2014-06-01,Seasonal naive,106.0,45.0
+Shipments delivered,2014-05-01,2014-07-01,Seasonal naive,87.0,73.0
+Shipments delivered,2014-05-01,2014-08-01,Seasonal naive,80.0,62.0
+Shipments delivered,2014-05-01,2014-09-01,Seasonal naive,92.0,88.0
+Shipments delivered,2014-05-01,2014-10-01,Seasonal naive,104.0,86.0
+Shipments delivered,2014-05-01,2014-11-01,Seasonal naive,58.0,108.0
+Shipments delivered,2014-05-01,2014-12-01,Seasonal naive,42.0,62.0
+Shipments delivered,2014-05-01,2015-01-01,Seasonal naive,59.0,77.0
+Shipments delivered,2014-05-01,2015-02-01,Seasonal naive,70.0,85.0
+Shipments delivered,2014-05-01,2015-03-01,Seasonal naive,74.0,61.0
+Shipments delivered,2014-05-01,2015-04-01,Seasonal naive,68.0,71.0
+Shipments delivered,2014-05-01,2015-05-01,Seasonal naive,75.0,67.0
+Shipments delivered,2014-08-01,2014-09-01,Seasonal naive,92.0,88.0
+Shipments delivered,2014-08-01,2014-10-01,Seasonal naive,104.0,86.0
+Shipments delivered,2014-08-01,2014-11-01,Seasonal naive,58.0,108.0
+Shipments delivered,2014-08-01,2014-12-01,Seasonal naive,42.0,62.0
+Shipments delivered,2014-08-01,2015-01-01,Seasonal naive,59.0,77.0
+Shipments delivered,2014-08-01,2015-02-01,Seasonal naive,70.0,85.0
+Shipments delivered,2014-08-01,2015-03-01,Seasonal naive,74.0,61.0
+Shipments delivered,2014-08-01,2015-04-01,Seasonal naive,68.0,71.0
+Shipments delivered,2014-08-01,2015-05-01,Seasonal naive,75.0,67.0
+Shipments delivered,2014-08-01,2015-06-01,Seasonal naive,60.0,106.0
+Shipments delivered,2014-08-01,2015-07-01,Seasonal naive,74.0,87.0
+Shipments delivered,2014-08-01,2015-08-01,Seasonal naive,59.0,80.0
+Shipments delivered,2013-11-01,2013-12-01,Trailing 12-month mean,62.0,71.58333333333333
+Shipments delivered,2013-11-01,2014-01-01,Trailing 12-month mean,77.0,71.58333333333333
+Shipments delivered,2013-11-01,2014-02-01,Trailing 12-month mean,85.0,71.58333333333333
+Shipments delivered,2013-11-01,2014-03-01,Trailing 12-month mean,61.0,71.58333333333333
+Shipments delivered,2013-11-01,2014-04-01,Trailing 12-month mean,71.0,71.58333333333333
+Shipments delivered,2013-11-01,2014-05-01,Trailing 12-month mean,67.0,71.58333333333333
+Shipments delivered,2013-11-01,2014-06-01,Trailing 12-month mean,106.0,71.58333333333333
+Shipments delivered,2013-11-01,2014-07-01,Trailing 12-month mean,87.0,71.58333333333333
+Shipments delivered,2013-11-01,2014-08-01,Trailing 12-month mean,80.0,71.58333333333333
+Shipments delivered,2013-11-01,2014-09-01,Trailing 12-month mean,92.0,71.58333333333333
+Shipments delivered,2013-11-01,2014-10-01,Trailing 12-month mean,104.0,71.58333333333333
+Shipments delivered,2013-11-01,2014-11-01,Trailing 12-month mean,58.0,71.58333333333333
+Shipments delivered,2014-02-01,2014-03-01,Trailing 12-month mean,61.0,76.58333333333333
+Shipments delivered,2014-02-01,2014-04-01,Trailing 12-month mean,71.0,76.58333333333333
+Shipments delivered,2014-02-01,2014-05-01,Trailing 12-month mean,67.0,76.58333333333333
+Shipments delivered,2014-02-01,2014-06-01,Trailing 12-month mean,106.0,76.58333333333333
+Shipments delivered,2014-02-01,2014-07-01,Trailing 12-month mean,87.0,76.58333333333333
+Shipments delivered,2014-02-01,2014-08-01,Trailing 12-month mean,80.0,76.58333333333333
+Shipments delivered,2014-02-01,2014-09-01,Trailing 12-month mean,92.0,76.58333333333333
+Shipments delivered,2014-02-01,2014-10-01,Trailing 12-month mean,104.0,76.58333333333333
+Shipments delivered,2014-02-01,2014-11-01,Trailing 12-month mean,58.0,76.58333333333333
+Shipments delivered,2014-02-01,2014-12-01,Trailing 12-month mean,42.0,76.58333333333333
+Shipments delivered,2014-02-01,2015-01-01,Trailing 12-month mean,59.0,76.58333333333333
+Shipments delivered,2014-02-01,2015-02-01,Trailing 12-month mean,70.0,76.58333333333333
+Shipments delivered,2014-05-01,2014-06-01,Trailing 12-month mean,106.0,73.75
+Shipments delivered,2014-05-01,2014-07-01,Trailing 12-month mean,87.0,73.75
+Shipments delivered,2014-05-01,2014-08-01,Trailing 12-month mean,80.0,73.75
+Shipments delivered,2014-05-01,2014-09-01,Trailing 12-month mean,92.0,73.75
+Shipments delivered,2014-05-01,2014-10-01,Trailing 12-month mean,104.0,73.75
+Shipments delivered,2014-05-01,2014-11-01,Trailing 12-month mean,58.0,73.75
+Shipments delivered,2014-05-01,2014-12-01,Trailing 12-month mean,42.0,73.75
+Shipments delivered,2014-05-01,2015-01-01,Trailing 12-month mean,59.0,73.75
+Shipments delivered,2014-05-01,2015-02-01,Trailing 12-month mean,70.0,73.75
+Shipments delivered,2014-05-01,2015-03-01,Trailing 12-month mean,74.0,73.75
+Shipments delivered,2014-05-01,2015-04-01,Trailing 12-month mean,68.0,73.75
+Shipments delivered,2014-05-01,2015-05-01,Trailing 12-month mean,75.0,73.75
+Shipments delivered,2014-08-01,2014-09-01,Trailing 12-month mean,92.0,81.5
+Shipments delivered,2014-08-01,2014-10-01,Trailing 12-month mean,104.0,81.5
+Shipments delivered,2014-08-01,2014-11-01,Trailing 12-month mean,58.0,81.5
+Shipments delivered,2014-08-01,2014-12-01,Trailing 12-month mean,42.0,81.5
+Shipments delivered,2014-08-01,2015-01-01,Trailing 12-month mean,59.0,81.5
+Shipments delivered,2014-08-01,2015-02-01,Trailing 12-month mean,70.0,81.5
+Shipments delivered,2014-08-01,2015-03-01,Trailing 12-month mean,74.0,81.5
+Shipments delivered,2014-08-01,2015-04-01,Trailing 12-month mean,68.0,81.5
+Shipments delivered,2014-08-01,2015-05-01,Trailing 12-month mean,75.0,81.5
+Shipments delivered,2014-08-01,2015-06-01,Trailing 12-month mean,60.0,81.5
+Shipments delivered,2014-08-01,2015-07-01,Trailing 12-month mean,74.0,81.5
+Shipments delivered,2014-08-01,2015-08-01,Trailing 12-month mean,59.0,81.5
+Shipments delivered,2013-11-01,2013-12-01,Trend + month,62.0,82.63440860213679
+Shipments delivered,2013-11-01,2014-01-01,Trend + month,77.0,68.20122887863425
+Shipments delivered,2013-11-01,2014-02-01,Trend + month,85.0,70.77265745006267
+Shipments delivered,2013-11-01,2014-03-01,Trend + month,61.0,99.7726574500625
+Shipments delivered,2013-11-01,2014-04-01,Trend + month,71.0,79.48694316434806
+Shipments delivered,2013-11-01,2014-05-01,Trend + month,67.0,83.34408602149072
+Shipments delivered,2013-11-01,2014-06-01,Trend + month,106.0,91.77265745006201
+Shipments delivered,2013-11-01,2014-07-01,Trend + month,87.0,85.62980030720466
+Shipments delivered,2013-11-01,2014-08-01,Trend + month,80.0,87.48694316434735
+Shipments delivered,2013-11-01,2014-09-01,Trend + month,92.0,88.48694316434721
+Shipments delivered,2013-11-01,2014-10-01,Trend + month,104.0,92.20122887863273
+Shipments delivered,2013-11-01,2014-11-01,Trend + month,58.0,90.20122887863258
+Shipments delivered,2014-02-01,2014-03-01,Trend + month,61.0,99.97802197801172
+Shipments delivered,2014-02-01,2014-04-01,Trend + month,71.0,79.69230769229733
+Shipments delivered,2014-02-01,2014-05-01,Trend + month,67.0,83.54945054944008
+Shipments delivered,2014-02-01,2014-06-01,Trend + month,106.0,91.97802197801137
+Shipments delivered,2014-02-01,2014-07-01,Trend + month,87.0,85.8351648351541
+Shipments delivered,2014-02-01,2014-08-01,Trend + month,80.0,87.69230769229684
+Shipments delivered,2014-02-01,2014-09-01,Trend + month,92.0,88.69230769229674
+Shipments delivered,2014-02-01,2014-10-01,Trend + month,104.0,92.40659340658235
+Shipments delivered,2014-02-01,2014-11-01,Trend + month,58.0,90.4065934065822
+Shipments delivered,2014-02-01,2014-12-01,Trend + month,42.0,84.83516483515353
+Shipments delivered,2014-02-01,2015-01-01,Trend + month,59.0,74.4752747252633
+Shipments delivered,2014-02-01,2015-02-01,Trend + month,70.0,77.72527472526318
+Shipments delivered,2014-05-01,2014-06-01,Trend + month,106.0,89.76354679802282
+Shipments delivered,2014-05-01,2014-07-01,Trend + month,87.0,83.62068965516555
+Shipments delivered,2014-05-01,2014-08-01,Trend + month,80.0,85.47783251230835
+Shipments delivered,2014-05-01,2014-09-01,Trend + month,92.0,86.4778325123083
+Shipments delivered,2014-05-01,2014-10-01,Trend + month,104.0,90.19211822659395
+Shipments delivered,2014-05-01,2014-11-01,Trend + month,58.0,88.19211822659386
+Shipments delivered,2014-05-01,2014-12-01,Trend + month,42.0,82.62068965516518
+Shipments delivered,2014-05-01,2015-01-01,Trend + month,59.0,71.98399014777596
+Shipments delivered,2014-05-01,2015-02-01,Trend + month,70.0,75.23399014777588
+Shipments delivered,2014-05-01,2015-03-01,Trend + month,74.0,97.60899014777583
+Shipments delivered,2014-05-01,2015-04-01,Trend + month,68.0,81.1089901477757
+Shipments delivered,2014-05-01,2015-05-01,Trend + month,75.0,83.98399014777564
+Shipments delivered,2014-08-01,2014-09-01,Trend + month,92.0,86.91964285713652
+Shipments delivered,2014-08-01,2014-10-01,Trend + month,104.0,90.63392857142215
+Shipments delivered,2014-08-01,2014-11-01,Trend + month,58.0,88.63392857142206
+Shipments delivered,2014-08-01,2014-12-01,Trend + month,42.0,83.06249999999343
+Shipments delivered,2014-08-01,2015-01-01,Trend + month,59.0,72.48102678570766
+Shipments delivered,2014-08-01,2015-02-01,Trend + month,70.0,75.73102678570757
+Shipments delivered,2014-08-01,2015-03-01,Trend + month,74.0,98.10602678570751
+Shipments delivered,2014-08-01,2015-04-01,Trend + month,68.0,81.60602678570743
+Shipments delivered,2014-08-01,2015-05-01,Trend + month,75.0,84.48102678570737
+Shipments delivered,2014-08-01,2015-06-01,Trend + month,60.0,96.73102678570733
+Shipments delivered,2014-08-01,2015-07-01,Trend + month,74.0,88.98102678570726
+Shipments delivered,2014-08-01,2015-08-01,Trend + month,59.0,89.73102678570714
+Shipments delivered,2013-11-01,2013-12-01,Holt-Winters,62.0,71.86768469936641
+Shipments delivered,2013-11-01,2014-01-01,Holt-Winters,77.0,60.3191397886879
+Shipments delivered,2013-11-01,2014-02-01,Holt-Winters,85.0,62.05169086755033
+Shipments delivered,2013-11-01,2014-03-01,Holt-Winters,61.0,90.4943979357726
+Shipments delivered,2013-11-01,2014-04-01,Holt-Winters,71.0,69.40106910920349
+Shipments delivered,2013-11-01,2014-05-01,Holt-Winters,67.0,72.62128143714048
+Shipments delivered,2013-11-01,2014-06-01,Holt-Winters,106.0,80.56168577405711
+Shipments delivered,2013-11-01,2014-07-01,Holt-Winters,87.0,73.68793798569897
+Shipments delivered,2013-11-01,2014-08-01,Holt-Winters,80.0,75.12538155297408
+Shipments delivered,2013-11-01,2014-09-01,Holt-Winters,92.0,75.46497930715712
+Shipments delivered,2013-11-01,2014-10-01,Holt-Winters,104.0,78.71466113190915
+Shipments delivered,2013-11-01,2014-11-01,Holt-Winters,58.0,76.28467422384865
+Shipments delivered,2014-02-01,2014-03-01,Holt-Winters,61.0,90.74867396706821
+Shipments delivered,2014-02-01,2014-04-01,Holt-Winters,71.0,69.87798275412112
+Shipments delivered,2014-02-01,2014-05-01,Holt-Winters,67.0,73.05368843550112
+Shipments delivered,2014-02-01,2014-06-01,Holt-Winters,106.0,80.72352392202316
+Shipments delivered,2014-02-01,2014-07-01,Holt-Winters,87.0,74.18433498706165
+Shipments delivered,2014-02-01,2014-08-01,Holt-Winters,80.0,75.36954386598413
+Shipments delivered,2014-02-01,2014-09-01,Holt-Winters,92.0,76.05138409502926
+Shipments delivered,2014-02-01,2014-10-01,Holt-Winters,104.0,79.30162586213797
+Shipments delivered,2014-02-01,2014-11-01,Holt-Winters,58.0,76.87713993187107
+Shipments delivered,2014-02-01,2014-12-01,Holt-Winters,42.0,70.77804841725269
+Shipments delivered,2014-02-01,2015-01-01,Holt-Winters,59.0,63.55339661412059
+Shipments delivered,2014-02-01,2015-02-01,Holt-Winters,70.0,64.72526554268342
+Shipments delivered,2014-05-01,2014-06-01,Holt-Winters,106.0,80.29264479031683
+Shipments delivered,2014-05-01,2014-07-01,Holt-Winters,87.0,73.56852164984974
+Shipments delivered,2014-05-01,2014-08-01,Holt-Winters,80.0,74.8098318538394
+Shipments delivered,2014-05-01,2014-09-01,Holt-Winters,92.0,75.31502478910294
+Shipments delivered,2014-05-01,2014-10-01,Holt-Winters,104.0,78.53056291992023
+Shipments delivered,2014-05-01,2014-11-01,Holt-Winters,58.0,76.07414511459713
+Shipments delivered,2014-05-01,2014-12-01,Holt-Winters,42.0,70.04909145330183
+Shipments delivered,2014-05-01,2015-01-01,Holt-Winters,59.0,62.87223142249667
+Shipments delivered,2014-05-01,2015-02-01,Holt-Winters,70.0,65.28183856472191
+Shipments delivered,2014-05-01,2015-03-01,Holt-Winters,74.0,86.93068111605487
+Shipments delivered,2014-05-01,2015-04-01,Holt-Winters,68.0,69.6958684308575
+Shipments delivered,2014-05-01,2015-05-01,Holt-Winters,75.0,71.91995352747512
+Shipments delivered,2014-08-01,2014-09-01,Holt-Winters,92.0,75.90808897134248
+Shipments delivered,2014-08-01,2014-10-01,Holt-Winters,104.0,79.11277136125561
+Shipments delivered,2014-08-01,2014-11-01,Holt-Winters,58.0,76.64561360780371
+Shipments delivered,2014-08-01,2014-12-01,Holt-Winters,42.0,70.57925450818838
+Shipments delivered,2014-08-01,2015-01-01,Holt-Winters,59.0,63.3515276624592
+Shipments delivered,2014-08-01,2015-02-01,Holt-Winters,70.0,65.79906671260136
+Shipments delivered,2014-08-01,2015-03-01,Holt-Winters,74.0,87.43104719523907
+Shipments delivered,2014-08-01,2015-04-01,Holt-Winters,68.0,70.23711324952232
+Shipments delivered,2014-08-01,2015-05-01,Holt-Winters,75.0,72.46890104306047
+Shipments delivered,2014-08-01,2015-06-01,Holt-Winters,60.0,84.12165973585155
+Shipments delivered,2014-08-01,2015-07-01,Holt-Winters,74.0,75.81461691404218
+Shipments delivered,2014-08-01,2015-08-01,Holt-Winters,59.0,76.0493876450456
+Commodity value delivered (USD),2013-11-01,2013-12-01,Seasonal naive,9209161.88,20309662.19
+Commodity value delivered (USD),2013-11-01,2014-01-01,Seasonal naive,28001960.330000002,8930967.78
+Commodity value delivered (USD),2013-11-01,2014-02-01,Seasonal naive,31580615.35,20993589.57
+Commodity value delivered (USD),2013-11-01,2014-03-01,Seasonal naive,15513291.58,15442232.9
+Commodity value delivered (USD),2013-11-01,2014-04-01,Seasonal naive,21675697.62,15819965.93
+Commodity value delivered (USD),2013-11-01,2014-05-01,Seasonal naive,28228152.02,23874505.44
+Commodity value delivered (USD),2013-11-01,2014-06-01,Seasonal naive,34687662.78,10340647.48
+Commodity value delivered (USD),2013-11-01,2014-07-01,Seasonal naive,25916671.55,23502272.830000002
+Commodity value delivered (USD),2013-11-01,2014-08-01,Seasonal naive,14419051.440000001,14966153.33
+Commodity value delivered (USD),2013-11-01,2014-09-01,Seasonal naive,16351960.5,21870720.41
+Commodity value delivered (USD),2013-11-01,2014-10-01,Seasonal naive,24858305.95,25546042.25
+Commodity value delivered (USD),2013-11-01,2014-11-01,Seasonal naive,8924468.65,31359186.61
+Commodity value delivered (USD),2014-02-01,2014-03-01,Seasonal naive,15513291.58,15442232.9
+Commodity value delivered (USD),2014-02-01,2014-04-01,Seasonal naive,21675697.62,15819965.93
+Commodity value delivered (USD),2014-02-01,2014-05-01,Seasonal naive,28228152.02,23874505.44
+Commodity value delivered (USD),2014-02-01,2014-06-01,Seasonal naive,34687662.78,10340647.48
+Commodity value delivered (USD),2014-02-01,2014-07-01,Seasonal naive,25916671.55,23502272.830000002
+Commodity value delivered (USD),2014-02-01,2014-08-01,Seasonal naive,14419051.440000001,14966153.33
+Commodity value delivered (USD),2014-02-01,2014-09-01,Seasonal naive,16351960.5,21870720.41
+Commodity value delivered (USD),2014-02-01,2014-10-01,Seasonal naive,24858305.95,25546042.25
+Commodity value delivered (USD),2014-02-01,2014-11-01,Seasonal naive,8924468.65,31359186.61
+Commodity value delivered (USD),2014-02-01,2014-12-01,Seasonal naive,15514002.610000001,9209161.88
+Commodity value delivered (USD),2014-02-01,2015-01-01,Seasonal naive,19655893.36,28001960.330000002
+Commodity value delivered (USD),2014-02-01,2015-02-01,Seasonal naive,24665383.93,31580615.35
+Commodity value delivered (USD),2014-05-01,2014-06-01,Seasonal naive,34687662.78,10340647.48
+Commodity value delivered (USD),2014-05-01,2014-07-01,Seasonal naive,25916671.55,23502272.830000002
+Commodity value delivered (USD),2014-05-01,2014-08-01,Seasonal naive,14419051.440000001,14966153.33
+Commodity value delivered (USD),2014-05-01,2014-09-01,Seasonal naive,16351960.5,21870720.41
+Commodity value delivered (USD),2014-05-01,2014-10-01,Seasonal naive,24858305.95,25546042.25
+Commodity value delivered (USD),2014-05-01,2014-11-01,Seasonal naive,8924468.65,31359186.61
+Commodity value delivered (USD),2014-05-01,2014-12-01,Seasonal naive,15514002.610000001,9209161.88
+Commodity value delivered (USD),2014-05-01,2015-01-01,Seasonal naive,19655893.36,28001960.330000002
+Commodity value delivered (USD),2014-05-01,2015-02-01,Seasonal naive,24665383.93,31580615.35
+Commodity value delivered (USD),2014-05-01,2015-03-01,Seasonal naive,38192808.11,15513291.58
+Commodity value delivered (USD),2014-05-01,2015-04-01,Seasonal naive,26413540.31,21675697.62
+Commodity value delivered (USD),2014-05-01,2015-05-01,Seasonal naive,33091342.94,28228152.02
+Commodity value delivered (USD),2014-08-01,2014-09-01,Seasonal naive,16351960.5,21870720.41
+Commodity value delivered (USD),2014-08-01,2014-10-01,Seasonal naive,24858305.95,25546042.25
+Commodity value delivered (USD),2014-08-01,2014-11-01,Seasonal naive,8924468.65,31359186.61
+Commodity value delivered (USD),2014-08-01,2014-12-01,Seasonal naive,15514002.610000001,9209161.88
+Commodity value delivered (USD),2014-08-01,2015-01-01,Seasonal naive,19655893.36,28001960.330000002
+Commodity value delivered (USD),2014-08-01,2015-02-01,Seasonal naive,24665383.93,31580615.35
+Commodity value delivered (USD),2014-08-01,2015-03-01,Seasonal naive,38192808.11,15513291.58
+Commodity value delivered (USD),2014-08-01,2015-04-01,Seasonal naive,26413540.31,21675697.62
+Commodity value delivered (USD),2014-08-01,2015-05-01,Seasonal naive,33091342.94,28228152.02
+Commodity value delivered (USD),2014-08-01,2015-06-01,Seasonal naive,24973255.97,34687662.78
+Commodity value delivered (USD),2014-08-01,2015-07-01,Seasonal naive,12289553.96,25916671.55
+Commodity value delivered (USD),2014-08-01,2015-08-01,Seasonal naive,18539307.35,14419051.440000001
+Commodity value delivered (USD),2013-11-01,2013-12-01,Trailing 12-month mean,9209161.88,19412995.560000002
+Commodity value delivered (USD),2013-11-01,2014-01-01,Trailing 12-month mean,28001960.330000002,19412995.560000002
+Commodity value delivered (USD),2013-11-01,2014-02-01,Trailing 12-month mean,31580615.35,19412995.560000002
+Commodity value delivered (USD),2013-11-01,2014-03-01,Trailing 12-month mean,15513291.58,19412995.560000002
+Commodity value delivered (USD),2013-11-01,2014-04-01,Trailing 12-month mean,21675697.62,19412995.560000002
+Commodity value delivered (USD),2013-11-01,2014-05-01,Trailing 12-month mean,28228152.02,19412995.560000002
+Commodity value delivered (USD),2013-11-01,2014-06-01,Trailing 12-month mean,34687662.78,19412995.560000002
+Commodity value delivered (USD),2013-11-01,2014-07-01,Trailing 12-month mean,25916671.55,19412995.560000002
+Commodity value delivered (USD),2013-11-01,2014-08-01,Trailing 12-month mean,14419051.440000001,19412995.560000002
+Commodity value delivered (USD),2013-11-01,2014-09-01,Trailing 12-month mean,16351960.5,19412995.560000002
+Commodity value delivered (USD),2013-11-01,2014-10-01,Trailing 12-month mean,24858305.95,19412995.560000002
+Commodity value delivered (USD),2013-11-01,2014-11-01,Trailing 12-month mean,8924468.65,19412995.560000002
+Commodity value delivered (USD),2014-02-01,2014-03-01,Trailing 12-month mean,15513291.58,20959455.395
+Commodity value delivered (USD),2014-02-01,2014-04-01,Trailing 12-month mean,21675697.62,20959455.395
+Commodity value delivered (USD),2014-02-01,2014-05-01,Trailing 12-month mean,28228152.02,20959455.395
+Commodity value delivered (USD),2014-02-01,2014-06-01,Trailing 12-month mean,34687662.78,20959455.395
+Commodity value delivered (USD),2014-02-01,2014-07-01,Trailing 12-month mean,25916671.55,20959455.395
+Commodity value delivered (USD),2014-02-01,2014-08-01,Trailing 12-month mean,14419051.440000001,20959455.395
+Commodity value delivered (USD),2014-02-01,2014-09-01,Trailing 12-month mean,16351960.5,20959455.395
+Commodity value delivered (USD),2014-02-01,2014-10-01,Trailing 12-month mean,24858305.95,20959455.395
+Commodity value delivered (USD),2014-02-01,2014-11-01,Trailing 12-month mean,8924468.65,20959455.395
+Commodity value delivered (USD),2014-02-01,2014-12-01,Trailing 12-month mean,15514002.610000001,20959455.395
+Commodity value delivered (USD),2014-02-01,2015-01-01,Trailing 12-month mean,19655893.36,20959455.395
+Commodity value delivered (USD),2014-02-01,2015-02-01,Trailing 12-month mean,24665383.93,20959455.395
+Commodity value delivered (USD),2014-05-01,2014-06-01,Trailing 12-month mean,34687662.78,21816158.47416667
+Commodity value delivered (USD),2014-05-01,2014-07-01,Trailing 12-month mean,25916671.55,21816158.47416667
+Commodity value delivered (USD),2014-05-01,2014-08-01,Trailing 12-month mean,14419051.440000001,21816158.47416667
+Commodity value delivered (USD),2014-05-01,2014-09-01,Trailing 12-month mean,16351960.5,21816158.47416667
+Commodity value delivered (USD),2014-05-01,2014-10-01,Trailing 12-month mean,24858305.95,21816158.47416667
+Commodity value delivered (USD),2014-05-01,2014-11-01,Trailing 12-month mean,8924468.65,21816158.47416667
+Commodity value delivered (USD),2014-05-01,2014-12-01,Trailing 12-month mean,15514002.610000001,21816158.47416667
+Commodity value delivered (USD),2014-05-01,2015-01-01,Trailing 12-month mean,19655893.36,21816158.47416667
+Commodity value delivered (USD),2014-05-01,2015-02-01,Trailing 12-month mean,24665383.93,21816158.47416667
+Commodity value delivered (USD),2014-05-01,2015-03-01,Trailing 12-month mean,38192808.11,21816158.47416667
+Commodity value delivered (USD),2014-05-01,2015-04-01,Trailing 12-month mean,26413540.31,21816158.47416667
+Commodity value delivered (USD),2014-05-01,2015-05-01,Trailing 12-month mean,33091342.94,21816158.47416667
+Commodity value delivered (USD),2014-08-01,2014-09-01,Trailing 12-month mean,16351960.5,24000684.485000003
+Commodity value delivered (USD),2014-08-01,2014-10-01,Trailing 12-month mean,24858305.95,24000684.485000003
+Commodity value delivered (USD),2014-08-01,2014-11-01,Trailing 12-month mean,8924468.65,24000684.485000003
+Commodity value delivered (USD),2014-08-01,2014-12-01,Trailing 12-month mean,15514002.610000001,24000684.485000003
+Commodity value delivered (USD),2014-08-01,2015-01-01,Trailing 12-month mean,19655893.36,24000684.485000003
+Commodity value delivered (USD),2014-08-01,2015-02-01,Trailing 12-month mean,24665383.93,24000684.485000003
+Commodity value delivered (USD),2014-08-01,2015-03-01,Trailing 12-month mean,38192808.11,24000684.485000003
+Commodity value delivered (USD),2014-08-01,2015-04-01,Trailing 12-month mean,26413540.31,24000684.485000003
+Commodity value delivered (USD),2014-08-01,2015-05-01,Trailing 12-month mean,33091342.94,24000684.485000003
+Commodity value delivered (USD),2014-08-01,2015-06-01,Trailing 12-month mean,24973255.97,24000684.485000003
+Commodity value delivered (USD),2014-08-01,2015-07-01,Trailing 12-month mean,12289553.96,24000684.485000003
+Commodity value delivered (USD),2014-08-01,2015-08-01,Trailing 12-month mean,18539307.35,24000684.485000003
+Commodity value delivered (USD),2013-11-01,2013-12-01,Trend + month,9209161.88,23323482.494622342
+Commodity value delivered (USD),2013-11-01,2014-01-01,Trend + month,28001960.330000002,17396700.219568558
+Commodity value delivered (USD),2013-11-01,2014-02-01,Trend + month,31580615.35,23046594.936711397
+Commodity value delivered (USD),2013-11-01,2014-03-01,Trend + month,15513291.58,24268595.103854246
+Commodity value delivered (USD),2013-11-01,2014-04-01,Trend + month,21675697.62,22446245.6852828
+Commodity value delivered (USD),2013-11-01,2014-05-01,Trend + month,28228152.02,23975457.936711356
+Commodity value delivered (USD),2013-11-01,2014-06-01,Trend + month,34687662.78,23106672.139568485
+Commodity value delivered (USD),2013-11-01,2014-07-01,Trend + month,25916671.55,26144836.08956846
+Commodity value delivered (USD),2013-11-01,2014-08-01,Trend + month,14419051.440000001,24617514.34956845
+Commodity value delivered (USD),2013-11-01,2014-09-01,Trend + month,16351960.5,29156397.559568428
+Commodity value delivered (USD),2013-11-01,2014-10-01,Trend + month,24858305.95,26220446.745282702
+Commodity value delivered (USD),2013-11-01,2014-11-01,Trend + month,8924468.65,26809011.35528269
+Commodity value delivered (USD),2014-02-01,2014-03-01,Trend + month,15513291.58,24539414.00483419
+Commodity value delivered (USD),2014-02-01,2014-04-01,Trend + month,21675697.62,22717064.58626275
+Commodity value delivered (USD),2014-02-01,2014-05-01,Trend + month,28228152.02,24246276.83769132
+Commodity value delivered (USD),2014-02-01,2014-06-01,Trend + month,34687662.78,23377491.040548444
+Commodity value delivered (USD),2014-02-01,2014-07-01,Trend + month,25916671.55,26415654.99054844
+Commodity value delivered (USD),2014-02-01,2014-08-01,Trend + month,14419051.440000001,24888333.250548422
+Commodity value delivered (USD),2014-02-01,2014-09-01,Trend + month,16351960.5,29427216.46054841
+Commodity value delivered (USD),2014-02-01,2014-10-01,Trend + month,24858305.95,26491265.646262683
+Commodity value delivered (USD),2014-02-01,2014-11-01,Trend + month,8924468.65,27079830.256262675
+Commodity value delivered (USD),2014-02-01,2014-12-01,Trend + month,15514002.610000001,24197680.98911981
+Commodity value delivered (USD),2014-02-01,2015-01-01,Trend + month,19655893.36,21646740.106867045
+Commodity value delivered (USD),2014-02-01,2015-02-01,Trend + month,24665383.93,27037729.861867048
+Commodity value delivered (USD),2014-05-01,2014-06-01,Trend + month,34687662.78,23167642.274728425
+Commodity value delivered (USD),2014-05-01,2014-07-01,Trend + month,25916671.55,26205806.224728413
+Commodity value delivered (USD),2014-05-01,2014-08-01,Trend + month,14419051.440000001,24678484.484728407
+Commodity value delivered (USD),2014-05-01,2014-09-01,Trend + month,16351960.5,29217367.6947284
+Commodity value delivered (USD),2014-05-01,2014-10-01,Trend + month,24858305.95,26281416.880442686
+Commodity value delivered (USD),2014-05-01,2014-11-01,Trend + month,8924468.65,26869981.490442675
+Commodity value delivered (USD),2014-05-01,2014-12-01,Trend + month,15514002.610000001,23987832.22329981
+Commodity value delivered (USD),2014-05-01,2015-01-01,Trend + month,19655893.36,21410660.245319508
+Commodity value delivered (USD),2014-05-01,2015-02-01,Trend + month,24665383.93,26801650.00031951
+Commodity value delivered (USD),2014-05-01,2015-03-01,Trend + month,38192808.11,25862484.675319493
+Commodity value delivered (USD),2014-05-01,2015-04-01,Trend + month,26413540.31,25038229.689069476
+Commodity value delivered (USD),2014-05-01,2015-05-01,Trend + month,33091342.94,27195347.209069468
+Commodity value delivered (USD),2014-08-01,2014-09-01,Trend + month,16351960.5,29247725.59428511
+Commodity value delivered (USD),2014-08-01,2014-10-01,Trend + month,24858305.95,26311774.77999939
+Commodity value delivered (USD),2014-08-01,2014-11-01,Trend + month,8924468.65,26900339.389999382
+Commodity value delivered (USD),2014-08-01,2014-12-01,Trend + month,15514002.610000001,24018190.12285651
+Commodity value delivered (USD),2014-08-01,2015-01-01,Trend + month,19655893.36,21444812.882320795
+Commodity value delivered (USD),2014-08-01,2015-02-01,Trend + month,24665383.93,26835802.637320787
+Commodity value delivered (USD),2014-08-01,2015-03-01,Trend + month,38192808.11,25896637.31232078
+Commodity value delivered (USD),2014-08-01,2015-04-01,Trend + month,26413540.31,25072382.326070778
+Commodity value delivered (USD),2014-08-01,2015-05-01,Trend + month,33091342.94,27229499.846070766
+Commodity value delivered (USD),2014-08-01,2015-06-01,Trend + month,24973255.97,27276751.11857076
+Commodity value delivered (USD),2014-08-01,2015-07-01,Trend + month,12289553.96,28838770.67107076
+Commodity value delivered (USD),2014-08-01,2015-08-01,Trend + month,18539307.35,26065161.634820744
+Commodity value delivered (USD),2013-11-01,2013-12-01,Holt-Winters,9209161.88,21544539.99087085
+Commodity value delivered (USD),2013-11-01,2014-01-01,Holt-Winters,28001960.330000002,17889824.545692757
+Commodity value delivered (USD),2013-11-01,2014-02-01,Holt-Winters,31580615.35,21388809.901938014
+Commodity value delivered (USD),2013-11-01,2014-03-01,Holt-Winters,15513291.58,25384270.98587835
+Commodity value delivered (USD),2013-11-01,2014-04-01,Holt-Winters,21675697.62,20351343.48777039
+Commodity value delivered (USD),2013-11-01,2014-05-01,Holt-Winters,28228152.02,22372677.742276087
+Commodity value delivered (USD),2013-11-01,2014-06-01,Holt-Winters,34687662.78,23949318.245193075
+Commodity value delivered (USD),2013-11-01,2014-07-01,Holt-Winters,25916671.55,22615979.516167283
+Commodity value delivered (USD),2013-11-01,2014-08-01,Holt-Winters,14419051.440000001,25334634.998486053
+Commodity value delivered (USD),2013-11-01,2014-09-01,Holt-Winters,16351960.5,26364491.731718753
+Commodity value delivered (USD),2013-11-01,2014-10-01,Holt-Winters,24858305.95,23350159.33926914
+Commodity value delivered (USD),2013-11-01,2014-11-01,Holt-Winters,8924468.65,23685299.318850074
+Commodity value delivered (USD),2014-02-01,2014-03-01,Holt-Winters,15513291.58,25651450.815404546
+Commodity value delivered (USD),2014-02-01,2014-04-01,Holt-Winters,21675697.62,20606075.600835554
+Commodity value delivered (USD),2014-02-01,2014-05-01,Holt-Winters,28228152.02,22643767.712775607
+Commodity value delivered (USD),2014-02-01,2014-06-01,Holt-Winters,34687662.78,24217491.366644606
+Commodity value delivered (USD),2014-02-01,2014-07-01,Holt-Winters,25916671.55,22886517.592357386
+Commodity value delivered (USD),2014-02-01,2014-08-01,Holt-Winters,14419051.440000001,25599808.725051664
+Commodity value delivered (USD),2014-02-01,2014-09-01,Holt-Winters,16351960.5,26639072.26053832
+Commodity value delivered (USD),2014-02-01,2014-10-01,Holt-Winters,24858305.95,23633019.423354562
+Commodity value delivered (USD),2014-02-01,2014-11-01,Holt-Winters,8924468.65,23963520.36242901
+Commodity value delivered (USD),2014-02-01,2014-12-01,Holt-Winters,15514002.610000001,23715326.88084917
+Commodity value delivered (USD),2014-02-01,2015-01-01,Holt-Winters,19655893.36,20054967.78718806
+Commodity value delivered (USD),2014-02-01,2015-02-01,Holt-Winters,24665383.93,23545842.87335547
+Commodity value delivered (USD),2014-05-01,2014-06-01,Holt-Winters,34687662.78,24214162.151217334
+Commodity value delivered (USD),2014-05-01,2014-07-01,Holt-Winters,25916671.55,22884093.925785642
+Commodity value delivered (USD),2014-05-01,2014-08-01,Holt-Winters,14419051.440000001,25596622.892099034
+Commodity value delivered (USD),2014-05-01,2014-09-01,Holt-Winters,16351960.5,26637273.60098889
+Commodity value delivered (USD),2014-05-01,2014-10-01,Holt-Winters,24858305.95,23618254.634069033
+Commodity value delivered (USD),2014-05-01,2014-11-01,Holt-Winters,8924468.65,23962157.187162858
+Commodity value delivered (USD),2014-05-01,2014-12-01,Holt-Winters,15514002.610000001,23705791.841860555
+Commodity value delivered (USD),2014-05-01,2015-01-01,Holt-Winters,19655893.36,20051475.774597302
+Commodity value delivered (USD),2014-05-01,2015-02-01,Holt-Winters,24665383.93,23551229.62802793
+Commodity value delivered (USD),2014-05-01,2015-03-01,Holt-Winters,38192808.11,27522982.240735248
+Commodity value delivered (USD),2014-05-01,2015-04-01,Holt-Winters,26413540.31,22484875.399758834
+Commodity value delivered (USD),2014-05-01,2015-05-01,Holt-Winters,33091342.94,24506910.127814565
+Commodity value delivered (USD),2014-08-01,2014-09-01,Holt-Winters,16351960.5,26597198.582267463
+Commodity value delivered (USD),2014-08-01,2014-10-01,Holt-Winters,24858305.95,23590500.317476206
+Commodity value delivered (USD),2014-08-01,2014-11-01,Holt-Winters,8924468.65,23920024.904479902
+Commodity value delivered (USD),2014-08-01,2014-12-01,Holt-Winters,15514002.610000001,23673071.638082936
+Commodity value delivered (USD),2014-08-01,2015-01-01,Holt-Winters,19655893.36,20012635.581989676
+Commodity value delivered (USD),2014-08-01,2015-02-01,Holt-Winters,24665383.93,23502308.89010192
+Commodity value delivered (USD),2014-08-01,2015-03-01,Holt-Winters,38192808.11,27492210.933876
+Commodity value delivered (USD),2014-08-01,2015-04-01,Holt-Winters,26413540.31,22442233.15229647
+Commodity value delivered (USD),2014-08-01,2015-05-01,Holt-Winters,33091342.94,24469598.602677464
+Commodity value delivered (USD),2014-08-01,2015-06-01,Holt-Winters,24973255.97,26035057.027340177
+Commodity value delivered (USD),2014-08-01,2015-07-01,Holt-Winters,12289553.96,24692549.623458073
+Commodity value delivered (USD),2014-08-01,2015-08-01,Holt-Winters,18539307.35,27398239.57491602

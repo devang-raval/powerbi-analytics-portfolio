@@ -1,0 +1,11 @@
+method,status,customers,bought_in_next_26_weeks
+BG/NBD P(alive) only,Active,2986,0.6791694574681849
+BG/NBD P(alive) only,Lapsed one-time buyer,1330,0.22105263157894736
+BG/NBD P(alive) only,Likely churned,57,0.2631578947368421
+BG/NBD P(alive) only,New (one order so far),278,0.4712230215827338
+BG/NBD P(alive) only,Slipping,291,0.3470790378006873
+BG/NBD + recency rule,Active,2689,0.7095574563034586
+BG/NBD + recency rule,Lapsed one-time buyer,1330,0.22105263157894736
+BG/NBD + recency rule,Likely churned,181,0.20441988950276244
+BG/NBD + recency rule,New (one order so far),278,0.4712230215827338
+BG/NBD + recency rule,Slipping,464,0.42887931034482757

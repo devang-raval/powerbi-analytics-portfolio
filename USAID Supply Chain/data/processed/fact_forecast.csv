@@ -1,0 +1,37 @@
+series,month_start,forecast,low,high,model
+Shipments delivered,2015-09-01,77.39,53.69,101.21,Holt-Winters
+Shipments delivered,2015-10-01,81.72,58.5,107.82,Holt-Winters
+Shipments delivered,2015-11-01,73.77,49.66,98.49,Holt-Winters
+Shipments delivered,2015-12-01,66.46,42.2,90.6,Holt-Winters
+Shipments delivered,2016-01-01,62.37,38.78,88.68,Holt-Winters
+Shipments delivered,2016-02-01,65.73,39.72,89.59,Holt-Winters
+Shipments delivered,2016-03-01,85.43,61.22,108.95,Holt-Winters
+Shipments delivered,2016-04-01,69.48,44.48,92.56,Holt-Winters
+Shipments delivered,2016-05-01,72.25,47.02,97.0,Holt-Winters
+Shipments delivered,2016-06-01,80.95,55.46,106.23,Holt-Winters
+Shipments delivered,2016-07-01,75.12,49.16,100.19,Holt-Winters
+Shipments delivered,2016-08-01,73.7,49.1,98.9,Holt-Winters
+Commodity value delivered (USD),2015-09-01,21955818.64,10861821.84,31469825.1,Trailing 12-month mean
+Commodity value delivered (USD),2015-10-01,21955818.64,16537532.19,35048480.12,Trailing 12-month mean
+Commodity value delivered (USD),2015-11-01,21955818.64,17373086.96,31825476.25,Trailing 12-month mean
+Commodity value delivered (USD),2015-12-01,21955818.64,17009662.05,27177053.8,Trailing 12-month mean
+Commodity value delivered (USD),2016-01-01,21955818.64,18404041.87,31696016.79,Trailing 12-month mean
+Commodity value delivered (USD),2016-02-01,21955818.64,12271501.54,38155527.55,Trailing 12-month mean
+Commodity value delivered (USD),2016-03-01,21955818.64,17481577.87,32293354.47,Trailing 12-month mean
+Commodity value delivered (USD),2016-04-01,21955818.64,16897007.39,28345667.4,Trailing 12-month mean
+Commodity value delivered (USD),2016-05-01,21955818.64,14619436.64,52799651.38,Trailing 12-month mean
+Commodity value delivered (USD),2016-06-01,21955818.64,24074019.56,28562908.67,Trailing 12-month mean
+Commodity value delivered (USD),2016-07-01,21955818.64,12392333.42,33290040.67,Trailing 12-month mean
+Commodity value delivered (USD),2016-08-01,21955818.64,11140015.94,33572376.36,Trailing 12-month mean
+Indicative freight bill (USD),2015-09-01,827724.49,409485.8,1186398.26,Value forecast x 3.77% freight-to-value (last 12 months)
+Indicative freight bill (USD),2015-10-01,827724.49,623457.53,1321311.94,Value forecast x 3.77% freight-to-value (last 12 months)
+Indicative freight bill (USD),2015-11-01,827724.49,654957.57,1199806.14,Value forecast x 3.77% freight-to-value (last 12 months)
+Indicative freight bill (USD),2015-12-01,827724.49,641256.61,1024562.71,Value forecast x 3.77% freight-to-value (last 12 months)
+Indicative freight bill (USD),2016-01-01,827724.49,693824.1,1194925.58,Value forecast x 3.77% freight-to-value (last 12 months)
+Indicative freight bill (USD),2016-02-01,827724.49,462630.09,1438446.23,Value forecast x 3.77% freight-to-value (last 12 months)
+Indicative freight bill (USD),2016-03-01,827724.49,659047.62,1217444.94,Value forecast x 3.77% freight-to-value (last 12 months)
+Indicative freight bill (USD),2016-04-01,827724.49,637009.58,1068618.91,Value forecast x 3.77% freight-to-value (last 12 months)
+Indicative freight bill (USD),2016-05-01,827724.49,551146.19,1990523.11,Value forecast x 3.77% freight-to-value (last 12 months)
+Indicative freight bill (USD),2016-06-01,827724.49,907579.71,1076808.81,Value forecast x 3.77% freight-to-value (last 12 months)
+Indicative freight bill (USD),2016-07-01,827724.49,467185.4,1255019.56,Value forecast x 3.77% freight-to-value (last 12 months)
+Indicative freight bill (USD),2016-08-01,827724.49,419973.59,1265663.49,Value forecast x 3.77% freight-to-value (last 12 months)

@@ -1,0 +1,12 @@
+rule_id,check,rows_affected,action,impact
+DQ-01,"Money stored as text ('$2,024.99')",174759,"Parsed to numbers (strip $ and commas, brackets = negative). Unparseable values: 0",Low
+DQ-02,"Dates stored as long text ('Friday, August 25, 2017')",58660,"Parsed with an explicit format. Load the CSV straight into Power BI and these become text, not dates",Low
+DQ-03,Sales = Quantity x Unit Price,57851,"Holds on 100.0% of lines. No discount column: price cuts show up as a lower unit price, so discount is derived from each product's highest price (step 3)",Low
+DQ-04,Duplicate sales lines,0,None found,Low
+DQ-05,Orphan keys in Sales,0,"Checked every foreign key: {'product': np.int64(0), 'reseller': np.int64(0), 'salesperson': np.int64(0), 'region': np.int64(0)}. Model relationships are safe",Low
+DQ-06,"Targets use EmployeeID, Sales use EmployeeKey",809,Mapped through Salesperson. Unmatched targets: 0. Keeping both keys means the target table relates to the same salesperson dimension as sales,Medium
+DQ-07,Targets run past the last sale,288,Targets go to Dec 2021; sales stop at 31 May 2020. Kept: the future months are what the forecast is compared against. Attainment uses only months with actuals,Medium
+DQ-08,Salespeople with targets but no sales,1,"Brian Welcker (Director of Sales). His target is a company-level number, not a personal quota, so it's flagged and kept out of rep attainment",Medium
+DQ-09,Sales booked in a territory the rep isn't mapped to,19169,"33% of lines, 32% of revenue. Most of the revenue for Jillian Carson, José Saraiva, Jae Pak sits outside their mapped regions. Kept as booked, but it decides how row-level security must work: filtering by region would hide reps' own sales from them",High
+DQ-10,Product colour formats (Background/Font Color Format),397,"Kept: they're hex codes the original report used for conditional formatting, and Power BI can use them the same way (field value)",Low
+DQ-11,Lines sold below cost,20586,"36% of lines. Not an error: line cost = quantity x standard cost on 99.4% of lines, so these are real below-cost sales. Investigated in step 6",High

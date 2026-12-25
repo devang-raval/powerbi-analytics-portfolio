@@ -1,0 +1,12 @@
+rule_id,source,check,rows_affected,action,impact
+DQ-01,Bank,"Fully duplicated calls (all 21 columns, including call length in seconds)",12,"Dropped. With no customer ID, two genuinely different calls matching on every field down to the second is far less likely than a double-loaded row",Low
+DQ-02,Bank,No year column,41176,"Rebuilt from row order: the file is sorted by date, so a new year starts each time the month goes backwards. Gives 2008-05 to 2010-11 in 26 unbroken monthly blocks, matching the documented May 2008 - Nov 2010 range",Medium
+DQ-03,Bank,'unknown' used as a category,12716,"Kept as its own level ('Not recorded'): dropping rows would bias the sample, and in 'default' unknown is informative. By column: job 330, marital 80, education 1,730, default 8,596, housing 990, loan 990",Low
+DQ-04,Bank,'default' = yes,3,"Only 3 customers in 41,176, so 'yes' is merged with 'Not recorded' into 'yes or unknown'. The useful split is 'known no default' vs the rest",Low
+DQ-05,Bank,pdays = 999 means 'never contacted before',39661,"Replaced with null plus a contacted_before flag. Left as 999, the number would be read as 'contacted 999 days ago' and dominate any average or model",Medium
+DQ-06,Bank,Call length (duration) is only known after the call,41176,"Excluded from every model. It is recorded after the outcome (4 calls of 0 seconds are all 'no'), so it would leak the answer. Kept for analysis only",High
+DQ-07,A/B,Unnamed row-index column,588101,"Dropped (a saved pandas index, not data)",Low
+DQ-08,A/B,Duplicate user ids,0,None found; each user appears once,Low
+DQ-09,A/B,Unequal group sizes,23524,"Control (PSA) is 4.0% of users. That's a deliberate hold-out, not a sample-ratio problem (the split is the design), but it sets the test's power: the minimum detectable effect is computed in step 4",Low
+DQ-10,A/B,Randomisation check: do both groups get the same exposure?,588101,"Median impressions: ad 13, PSA 12; KS statistic 0.040 (p=2.3e-31); busiest-day mix differs by up to 2.6 percentage points (p=4.8e-48), hour mix by up to 1.2 (p=1.1e-28). With 588k users tiny gaps are 'significant'; these are small but real, so step 4 reports the lift both raw and re-weighted to the same day and exposure mix",Medium
+DQ-11,A/B,"Extreme exposure (over 1,000 impressions)",36,"Kept (max 2,065). Grouped into exposure bands so a handful of heavy users can't drive any average",Low

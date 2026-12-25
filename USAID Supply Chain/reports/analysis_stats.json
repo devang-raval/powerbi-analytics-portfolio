@@ -1,0 +1,841 @@
+{
+  "headline": {
+    "lines": 10324,
+    "shipments": 7030,
+    "countries": 43,
+    "vendors": 73,
+    "products": 184,
+    "commodity_value": 1627584457.29,
+    "freight_recorded": 68817849.41,
+    "first_scheduled": "2006-05-02",
+    "last_delivered": "2015-09-14",
+    "share_from_rdc_shipments": 0.4893,
+    "share_arv_value": 0.8683,
+    "late_rate": 0.1161,
+    "late_material_rate": 0.0742,
+    "suspect_schedules": 99
+  },
+  "late_rate_by_year": {
+    "Direct Drop": {
+      "2007": 0.0818,
+      "2008": 0.0213,
+      "2009": 0.0362,
+      "2010": 0.1296,
+      "2011": 0.1172,
+      "2012": 0.0583,
+      "2013": 0.096,
+      "2014": 0.0354,
+      "2015": 0.0371
+    },
+    "From RDC": {
+      "2007": 0.0145,
+      "2008": 0.0129,
+      "2009": 0.0349,
+      "2010": 0.1425,
+      "2011": 0.3773,
+      "2012": 0.0828,
+      "2013": 0.2781,
+      "2014": 0.3632,
+      "2015": 0.277
+    }
+  },
+  "late_rate_by_route": {
+    "Direct Drop": 0.0701,
+    "From RDC": 0.1646
+  },
+  "late_material_by_route": {
+    "Direct Drop": 0.0428,
+    "From RDC": 0.1072
+  },
+  "rdc_monthly_late_autocorr": 0.6727,
+  "rdc_late_2007_09": 0.0215,
+  "rdc_late_2013_15": 0.3119,
+  "rdc_late_when_late_median_days": 11.0,
+  "delay_band_share": {
+    "Direct Drop": {
+      "90+ days early (suspect)": 0.01,
+      "Early": 0.0515,
+      "On the day": 0.8691,
+      "1-7 days late": 0.027,
+      "8-30 days late": 0.0206,
+      "Over 30 days late": 0.0217
+    },
+    "From RDC": {
+      "90+ days early (suspect)": 0.0183,
+      "Early": 0.4334,
+      "On the day": 0.3866,
+      "1-7 days late": 0.0564,
+      "8-30 days late": 0.0814,
+      "Over 30 days late": 0.0238
+    }
+  },
+  "exact_day_direct": 0.8691,
+  "exact_day_rdc": 0.3866,
+  "freight_per_kg_median": {
+    "Air": 10.014,
+    "Air Charter": 4.282,
+    "Ocean": 1.681,
+    "Truck": 2.505
+  },
+  "freight_pct_value_median_by_mode": {
+    "Air": 0.112,
+    "Air Charter": 0.0592,
+    "Ocean": 0.0314,
+    "Truck": 0.0405
+  },
+  "median_weight_by_mode": {
+    "Air": 655.0,
+    "Air Charter": 3300.0,
+    "Ocean": 5687.0,
+    "Truck": 2705.0
+  },
+  "freight_model": {
+    "weight_elasticity": 0.5191,
+    "r2": 0.6098,
+    "n": 5900,
+    "doubling_weight_raises_freight_by": 0.4331,
+    "like_for_like_multiplier_vs_ocean": {
+      "Air": 1.6479,
+      "Air Charter": 1.968,
+      "Truck": 0.9096,
+      "Ocean": 1.0
+    },
+    "raw_multiplier_vs_ocean": {
+      "Air": 5.9569,
+      "Air Charter": 2.547,
+      "Truck": 1.4903,
+      "Ocean": 1.0
+    }
+  },
+  "direct_po_to_delivery_median_days": {
+    "Air": 95.0,
+    "Air Charter": 64.0,
+    "Not recorded": 17.0,
+    "Ocean": 174.0,
+    "Truck": 22.0
+  },
+  "freight_value_share_raw": {
+    "Included in commodity cost": 0.0507,
+    "Invoiced separately": 0.0117,
+    "On another line of the shipment": 0.207,
+    "Recorded": 0.7306
+  },
+  "freight_value_share_resolved": {
+    "Included in commodity cost": 0.0507,
+    "Invoiced separately": 0.016,
+    "Recorded": 0.9333
+  },
+  "freight_lines_raw_numeric": 6198,
+  "freight_lines_resolved": 8538,
+  "freight_shipments_status": {
+    "Recorded": 6198,
+    "Included in commodity cost": 593,
+    "Invoiced separately": 239
+  },
+  "weight_plausibility": {
+    "OK": 6307,
+    "No weight": 659,
+    "Implausible": 64
+  },
+  "forecast_scores": [
+    {
+      "series": "Shipments delivered",
+      "model": "Holt-Winters",
+      "wape": 0.1902,
+      "bias_pct": -0.0066,
+      "wape_latest_origin": 0.1892,
+      "worst_origin_wape": 0.1999,
+      "origins": 4,
+      "selected": true
+    },
+    {
+      "series": "Shipments delivered",
+      "model": "Trailing 12-month mean",
+      "wape": 0.2085,
+      "bias_pct": 0.0168,
+      "wape_latest_origin": 0.2503,
+      "worst_origin_wape": 0.2503,
+      "origins": 4,
+      "selected": false
+    },
+    {
+      "series": "Shipments delivered",
+      "model": "Trend + month",
+      "wape": 0.2232,
+      "bias_pct": 0.1457,
+      "wape_latest_origin": 0.2862,
+      "worst_origin_wape": 0.2862,
+      "origins": 4,
+      "selected": false
+    },
+    {
+      "series": "Shipments delivered",
+      "model": "Seasonal naive",
+      "wape": 0.2736,
+      "bias_pct": 0.0168,
+      "wape_latest_origin": 0.2743,
+      "worst_origin_wape": 0.2809,
+      "origins": 4,
+      "selected": false
+    },
+    {
+      "series": "Commodity value delivered (USD)",
+      "model": "Trailing 12-month mean",
+      "wape": 0.3137,
+      "bias_pct": -0.0196,
+      "wape_latest_origin": 0.3071,
+      "worst_origin_wape": 0.3536,
+      "origins": 4,
+      "selected": true
+    },
+    {
+      "series": "Commodity value delivered (USD)",
+      "model": "Holt-Winters",
+      "wape": 0.3269,
+      "bias_pct": 0.0812,
+      "wape_latest_origin": 0.3105,
+      "worst_origin_wape": 0.3891,
+      "origins": 4,
+      "selected": false
+    },
+    {
+      "series": "Commodity value delivered (USD)",
+      "model": "Trend + month",
+      "wape": 0.3419,
+      "bias_pct": 0.1519,
+      "wape_latest_origin": 0.3441,
+      "worst_origin_wape": 0.3898,
+      "origins": 4,
+      "selected": false
+    },
+    {
+      "series": "Commodity value delivered (USD)",
+      "model": "Seasonal naive",
+      "wape": 0.3922,
+      "bias_pct": -0.0196,
+      "wape_latest_origin": 0.4173,
+      "worst_origin_wape": 0.4173,
+      "origins": 4,
+      "selected": false
+    }
+  ],
+  "forecast_totals": [
+    {
+      "series": "Shipments delivered",
+      "model": "Holt-Winters",
+      "forecast_total": 884.38,
+      "low": 800.5,
+      "high": 967.55,
+      "last_12m_actual": 835.0,
+      "prior_12m_actual": 978.0,
+      "freight_to_value_ratio_used": 0.04
+    },
+    {
+      "series": "Commodity value delivered (USD)",
+      "model": "Trailing 12-month mean",
+      "forecast_total": 263469823.64,
+      "low": 245025695.1,
+      "high": 331708072.06,
+      "last_12m_actual": 263469823.64,
+      "prior_12m_actual": 288008213.82,
+      "freight_to_value_ratio_used": 0.04
+    },
+    {
+      "series": "Indicative freight bill (USD)",
+      "model": "Value forecast x 3.77% freight-to-value (last 12 months)",
+      "forecast_total": 9932693.88,
+      "low": 9237358.52,
+      "high": 12505245.16,
+      "last_12m_actual": NaN,
+      "prior_12m_actual": NaN,
+      "freight_to_value_ratio_used": 0.04
+    }
+  ],
+  "late_model_scores": [
+    {
+      "model": "Route x mode rate (baseline)",
+      "test_set": "All shipments 2014-15",
+      "shipments": 1462,
+      "late_rate": 0.1587,
+      "auc": 0.7357,
+      "avg_precision": 0.2982,
+      "brier": 0.126,
+      "top_decile_late_rate": 0.2671,
+      "top_decile_share_of_late": 0.1681,
+      "mean_predicted": 0.1102,
+      "train_shipments": 5469,
+      "selected": false
+    },
+    {
+      "model": "Route x mode rate (baseline)",
+      "test_set": "Warehouse (RDC) shipments 2014-15",
+      "shipments": 604,
+      "late_rate": 0.3328,
+      "auc": 0.5218,
+      "avg_precision": 0.353,
+      "brier": 0.2503,
+      "top_decile_late_rate": 0.4333,
+      "top_decile_share_of_late": 0.1294,
+      "mean_predicted": 0.1611,
+      "train_shipments": 5469,
+      "selected": false
+    },
+    {
+      "model": "Logistic regression",
+      "test_set": "All shipments 2014-15",
+      "shipments": 1462,
+      "late_rate": 0.1587,
+      "auc": 0.743,
+      "avg_precision": 0.2922,
+      "brier": 0.123,
+      "top_decile_late_rate": 0.3288,
+      "top_decile_share_of_late": 0.2069,
+      "mean_predicted": 0.123,
+      "train_shipments": 5469,
+      "selected": false
+    },
+    {
+      "model": "Logistic regression",
+      "test_set": "Warehouse (RDC) shipments 2014-15",
+      "shipments": 604,
+      "late_rate": 0.3328,
+      "auc": 0.5329,
+      "avg_precision": 0.3749,
+      "brier": 0.244,
+      "top_decile_late_rate": 0.4,
+      "top_decile_share_of_late": 0.1194,
+      "mean_predicted": 0.1882,
+      "train_shipments": 5469,
+      "selected": false
+    },
+    {
+      "model": "Gradient boosting",
+      "test_set": "All shipments 2014-15",
+      "shipments": 1462,
+      "late_rate": 0.1587,
+      "auc": 0.7448,
+      "avg_precision": 0.2966,
+      "brier": 0.1287,
+      "top_decile_late_rate": 0.3219,
+      "top_decile_share_of_late": 0.2026,
+      "mean_predicted": 0.1007,
+      "train_shipments": 5469,
+      "selected": true
+    },
+    {
+      "model": "Gradient boosting",
+      "test_set": "Warehouse (RDC) shipments 2014-15",
+      "shipments": 604,
+      "late_rate": 0.3328,
+      "auc": 0.557,
+      "avg_precision": 0.3686,
+      "brier": 0.2596,
+      "top_decile_late_rate": 0.4167,
+      "top_decile_share_of_late": 0.1244,
+      "mean_predicted": 0.1682,
+      "train_shipments": 5469,
+      "selected": true
+    }
+  ],
+  "risk_tier_validation": [
+    {
+      "risk_tier": "High",
+      "shipments": 891,
+      "late": 341,
+      "late_rate": 0.3827,
+      "avg_score": 0.4432,
+      "avg_delay_when_late": 24.2405,
+      "share_of_shipments": 0.1286,
+      "share_of_late": 0.4236
+    },
+    {
+      "risk_tier": "Medium",
+      "shipments": 1347,
+      "late": 312,
+      "late_rate": 0.2316,
+      "avg_score": 0.1997,
+      "avg_delay_when_late": 16.4487,
+      "share_of_shipments": 0.1943,
+      "share_of_late": 0.3876
+    },
+    {
+      "risk_tier": "Low",
+      "shipments": 4693,
+      "late": 152,
+      "late_rate": 0.0324,
+      "avg_score": 0.0257,
+      "avg_delay_when_late": 17.6645,
+      "share_of_shipments": 0.6771,
+      "share_of_late": 0.1888
+    }
+  ],
+  "late_feature_importance_top5": [
+    {
+      "feature": "vendor",
+      "auc_drop": 0.1295,
+      "auc_drop_sd": 0.0128
+    },
+    {
+      "feature": "inco_term",
+      "auc_drop": 0.0522,
+      "auc_drop_sd": 0.0034
+    },
+    {
+      "feature": "log_packs",
+      "auc_drop": 0.0242,
+      "auc_drop_sd": 0.008
+    },
+    {
+      "feature": "sched_month",
+      "auc_drop": 0.0071,
+      "auc_drop_sd": 0.0047
+    },
+    {
+      "feature": "log_value",
+      "auc_drop": 0.006,
+      "auc_drop_sd": 0.0021
+    }
+  ],
+  "late_model_caught_top20": 0.4195,
+  "vendor_scorecard": [
+    {
+      "vendor": "Orgenics, Ltd",
+      "shipments": 666,
+      "late_rate": 0.1366,
+      "ci_low": 0.1126,
+      "ci_high": 0.1648,
+      "on_exact_day": 0.7688,
+      "scorecard": "Worse than average"
+    },
+    {
+      "vendor": "Aurobindo Pharma Limited",
+      "shipments": 541,
+      "late_rate": 0.1701,
+      "ci_low": 0.1408,
+      "ci_high": 0.204,
+      "on_exact_day": 0.7893,
+      "scorecard": "Worse than average"
+    },
+    {
+      "vendor": "ABBVIE LOGISTICS (FORMERLY ABBOTT LOGISTICS BV)",
+      "shipments": 335,
+      "late_rate": 0.0119,
+      "ci_low": 0.0047,
+      "ci_high": 0.0303,
+      "on_exact_day": 0.9821,
+      "scorecard": "Better than average"
+    },
+    {
+      "vendor": "Trinity Biotech, Plc",
+      "shipments": 285,
+      "late_rate": 0.0035,
+      "ci_low": 0.0006,
+      "ci_high": 0.0196,
+      "on_exact_day": 0.9895,
+      "scorecard": "Better than average"
+    },
+    {
+      "vendor": "MYLAN LABORATORIES LTD (FORMERLY MATRIX LABORATORIES)",
+      "shipments": 249,
+      "late_rate": 0.008,
+      "ci_low": 0.0022,
+      "ci_high": 0.0288,
+      "on_exact_day": 0.9759,
+      "scorecard": "Better than average"
+    },
+    {
+      "vendor": "HETERO LABS LIMITED",
+      "shipments": 199,
+      "late_rate": 0.0101,
+      "ci_low": 0.0028,
+      "ci_high": 0.0359,
+      "on_exact_day": 0.9548,
+      "scorecard": "Better than average"
+    },
+    {
+      "vendor": "CIPLA LIMITED",
+      "shipments": 169,
+      "late_rate": 0.1361,
+      "ci_low": 0.0924,
+      "ci_high": 0.1959,
+      "on_exact_day": 0.8284,
+      "scorecard": "Worse than average"
+    },
+    {
+      "vendor": "S. BUYS WHOLESALER",
+      "shipments": 166,
+      "late_rate": 0.0602,
+      "ci_low": 0.033,
+      "ci_high": 0.1073,
+      "on_exact_day": 0.6627,
+      "scorecard": "In line"
+    },
+    {
+      "vendor": "CHEMBIO DIAGNOSTIC SYSTEMS, INC.",
+      "shipments": 108,
+      "late_rate": 0.0093,
+      "ci_low": 0.0016,
+      "ci_high": 0.0506,
+      "on_exact_day": 0.8889,
+      "scorecard": "Better than average"
+    },
+    {
+      "vendor": "Standard Diagnostics, Inc.",
+      "shipments": 95,
+      "late_rate": 0.0421,
+      "ci_low": 0.0165,
+      "ci_high": 0.1033,
+      "on_exact_day": 0.8947,
+      "scorecard": "In line"
+    },
+    {
+      "vendor": "STRIDES ARCOLAB LIMITED",
+      "shipments": 85,
+      "late_rate": 0.0471,
+      "ci_low": 0.0184,
+      "ci_high": 0.1148,
+      "on_exact_day": 0.9412,
+      "scorecard": "In line"
+    },
+    {
+      "vendor": "SHANGHAI KEHUA BIOENGINEERING CO.,LTD.  (KHB)",
+      "shipments": 70,
+      "late_rate": 0.0286,
+      "ci_low": 0.0079,
+      "ci_high": 0.0983,
+      "on_exact_day": 0.8571,
+      "scorecard": "In line"
+    },
+    {
+      "vendor": "MERCK SHARP & DOHME IDEA GMBH (FORMALLY MERCK SHARP & DOHME B.V.)",
+      "shipments": 60,
+      "late_rate": 0.0167,
+      "ci_low": 0.0029,
+      "ci_high": 0.0886,
+      "on_exact_day": 0.9833,
+      "scorecard": "In line"
+    },
+    {
+      "vendor": "PHARMACY DIRECT",
+      "shipments": 58,
+      "late_rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0621,
+      "on_exact_day": 1.0,
+      "scorecard": "Better than average"
+    },
+    {
+      "vendor": "Orasure Technologies Inc.",
+      "shipments": 56,
+      "late_rate": 0.0179,
+      "ci_low": 0.0032,
+      "ci_high": 0.0945,
+      "on_exact_day": 0.9821,
+      "scorecard": "In line"
+    },
+    {
+      "vendor": "BRISTOL-MYERS SQUIBB",
+      "shipments": 55,
+      "late_rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0653,
+      "on_exact_day": 1.0,
+      "scorecard": "Better than average"
+    },
+    {
+      "vendor": "EMCURE PHARMACEUTICALS LTD",
+      "shipments": 40,
+      "late_rate": 0.05,
+      "ci_low": 0.0138,
+      "ci_high": 0.165,
+      "on_exact_day": 0.95,
+      "scorecard": "In line"
+    },
+    {
+      "vendor": "ASPEN PHARMACARE",
+      "shipments": 35,
+      "late_rate": 0.0286,
+      "ci_low": 0.0051,
+      "ci_high": 0.1453,
+      "on_exact_day": 0.9714,
+      "scorecard": "In line"
+    }
+  ],
+  "direct_drop_avg_late": 0.0701,
+  "country_scorecard": [
+    {
+      "country": "Nigeria",
+      "region": "West & Central Africa",
+      "shipments": 903,
+      "late_rate": 0.124,
+      "expected_rate": 0.1019,
+      "ci_low": 0.1041,
+      "ci_high": 0.1471,
+      "share_from_rdc": 0.7198,
+      "scorecard": "Later than its mix predicts"
+    },
+    {
+      "country": "C\u00f4te d'Ivoire",
+      "region": "West & Central Africa",
+      "shipments": 753,
+      "late_rate": 0.1089,
+      "expected_rate": 0.124,
+      "ci_low": 0.0886,
+      "ci_high": 0.1332,
+      "share_from_rdc": 0.672,
+      "scorecard": "In line with its mix"
+    },
+    {
+      "country": "Uganda",
+      "region": "East Africa",
+      "shipments": 580,
+      "late_rate": 0.119,
+      "expected_rate": 0.1392,
+      "ci_low": 0.0951,
+      "ci_high": 0.1479,
+      "share_from_rdc": 0.6672,
+      "scorecard": "In line with its mix"
+    },
+    {
+      "country": "South Africa",
+      "region": "Southern Africa",
+      "shipments": 552,
+      "late_rate": 0.2029,
+      "expected_rate": 0.11,
+      "ci_low": 0.1715,
+      "ci_high": 0.2384,
+      "share_from_rdc": 0.0,
+      "scorecard": "Later than its mix predicts"
+    },
+    {
+      "country": "Zambia",
+      "region": "Southern Africa",
+      "shipments": 533,
+      "late_rate": 0.1538,
+      "expected_rate": 0.1503,
+      "ci_low": 0.1257,
+      "ci_high": 0.1869,
+      "share_from_rdc": 0.7467,
+      "scorecard": "In line with its mix"
+    },
+    {
+      "country": "Vietnam",
+      "region": "Asia, Middle East & N. Africa",
+      "shipments": 479,
+      "late_rate": 0.0125,
+      "expected_rate": 0.0587,
+      "ci_low": 0.0058,
+      "ci_high": 0.0271,
+      "share_from_rdc": 0.0021,
+      "scorecard": "Better than its mix predicts"
+    },
+    {
+      "country": "Haiti",
+      "region": "Latin America & Caribbean",
+      "shipments": 446,
+      "late_rate": 0.0673,
+      "expected_rate": 0.1013,
+      "ci_low": 0.0475,
+      "ci_high": 0.0944,
+      "share_from_rdc": 0.3498,
+      "scorecard": "Better than its mix predicts"
+    },
+    {
+      "country": "Tanzania",
+      "region": "East Africa",
+      "shipments": 430,
+      "late_rate": 0.1163,
+      "expected_rate": 0.1331,
+      "ci_low": 0.0893,
+      "ci_high": 0.15,
+      "share_from_rdc": 0.5209,
+      "scorecard": "In line with its mix"
+    },
+    {
+      "country": "Mozambique",
+      "region": "Southern Africa",
+      "shipments": 403,
+      "late_rate": 0.1787,
+      "expected_rate": 0.1699,
+      "ci_low": 0.1443,
+      "ci_high": 0.219,
+      "share_from_rdc": 0.7196,
+      "scorecard": "In line with its mix"
+    },
+    {
+      "country": "Rwanda",
+      "region": "East Africa",
+      "shipments": 375,
+      "late_rate": 0.08,
+      "expected_rate": 0.1127,
+      "ci_low": 0.0566,
+      "ci_high": 0.1119,
+      "share_from_rdc": 0.4053,
+      "scorecard": "Better than its mix predicts"
+    },
+    {
+      "country": "Zimbabwe",
+      "region": "Southern Africa",
+      "shipments": 323,
+      "late_rate": 0.1424,
+      "expected_rate": 0.1672,
+      "ci_low": 0.1085,
+      "ci_high": 0.1847,
+      "share_from_rdc": 0.6842,
+      "scorecard": "In line with its mix"
+    },
+    {
+      "country": "Ethiopia",
+      "region": "East Africa",
+      "shipments": 181,
+      "late_rate": 0.0608,
+      "expected_rate": 0.0956,
+      "ci_low": 0.0343,
+      "ci_high": 0.1055,
+      "share_from_rdc": 0.4862,
+      "scorecard": "In line with its mix"
+    },
+    {
+      "country": "Guyana",
+      "region": "Latin America & Caribbean",
+      "shipments": 163,
+      "late_rate": 0.0859,
+      "expected_rate": 0.0913,
+      "ci_low": 0.0519,
+      "ci_high": 0.139,
+      "share_from_rdc": 0.4172,
+      "scorecard": "In line with its mix"
+    },
+    {
+      "country": "Congo, DRC",
+      "region": "West & Central Africa",
+      "shipments": 113,
+      "late_rate": 0.2124,
+      "expected_rate": 0.1036,
+      "ci_low": 0.1471,
+      "ci_high": 0.2966,
+      "share_from_rdc": 0.5487,
+      "scorecard": "Later than its mix predicts"
+    },
+    {
+      "country": "Kenya",
+      "region": "East Africa",
+      "shipments": 103,
+      "late_rate": 0.1359,
+      "expected_rate": 0.0994,
+      "ci_low": 0.0827,
+      "ci_high": 0.2153,
+      "share_from_rdc": 0.2427,
+      "scorecard": "In line with its mix"
+    },
+    {
+      "country": "Namibia",
+      "region": "Southern Africa",
+      "shipments": 84,
+      "late_rate": 0.0119,
+      "expected_rate": 0.0793,
+      "ci_low": 0.0021,
+      "ci_high": 0.0644,
+      "share_from_rdc": 0.2262,
+      "scorecard": "Better than its mix predicts"
+    },
+    {
+      "country": "South Sudan",
+      "region": "East Africa",
+      "shipments": 72,
+      "late_rate": 0.125,
+      "expected_rate": 0.084,
+      "ci_low": 0.0672,
+      "ci_high": 0.2208,
+      "share_from_rdc": 0.2917,
+      "scorecard": "In line with its mix"
+    },
+    {
+      "country": "Botswana",
+      "region": "Southern Africa",
+      "shipments": 67,
+      "late_rate": 0.0299,
+      "expected_rate": 0.0602,
+      "ci_low": 0.0082,
+      "ci_high": 0.1025,
+      "share_from_rdc": 0.0746,
+      "scorecard": "In line with its mix"
+    },
+    {
+      "country": "Cameroon",
+      "region": "West & Central Africa",
+      "shipments": 63,
+      "late_rate": 0.0635,
+      "expected_rate": 0.0681,
+      "ci_low": 0.025,
+      "ci_high": 0.1522,
+      "share_from_rdc": 0.1429,
+      "scorecard": "In line with its mix"
+    },
+    {
+      "country": "Burundi",
+      "region": "East Africa",
+      "shipments": 60,
+      "late_rate": 0.3,
+      "expected_rate": 0.1052,
+      "ci_low": 0.199,
+      "ci_high": 0.4251,
+      "share_from_rdc": 0.5667,
+      "scorecard": "Later than its mix predicts"
+    },
+    {
+      "country": "Ghana",
+      "region": "West & Central Africa",
+      "shipments": 45,
+      "late_rate": 0.1556,
+      "expected_rate": 0.0975,
+      "ci_low": 0.0775,
+      "ci_high": 0.2878,
+      "share_from_rdc": 0.2889,
+      "scorecard": "In line with its mix"
+    },
+    {
+      "country": "Sudan",
+      "region": "East Africa",
+      "shipments": 44,
+      "late_rate": 0.0,
+      "expected_rate": 0.0604,
+      "ci_low": 0.0,
+      "ci_high": 0.0803,
+      "share_from_rdc": 0.0227,
+      "scorecard": "In line with its mix"
+    },
+    {
+      "country": "Dominican Republic",
+      "region": "Latin America & Caribbean",
+      "shipments": 34,
+      "late_rate": 0.0588,
+      "expected_rate": 0.0841,
+      "ci_low": 0.0163,
+      "ci_high": 0.1909,
+      "share_from_rdc": 0.3235,
+      "scorecard": "In line with its mix"
+    }
+  ],
+  "countries_later_than_mix": [
+    "Nigeria",
+    "South Africa",
+    "Congo, DRC"
+  ],
+  "late_rate_by_mode": {
+    "Air": 0.0862,
+    "Air Charter": 0.1092,
+    "Not recorded": 0.0134,
+    "Ocean": 0.1927,
+    "Truck": 0.2131
+  },
+  "material_late_days": 7,
+  "forecast_last_full_month": "2015-08-01",
+  "value_by_mode_share": {
+    "Air": 0.3854,
+    "Air Charter": 0.1514,
+    "Not recorded": 0.0248,
+    "Ocean": 0.0775,
+    "Truck": 0.3609
+  }
+}

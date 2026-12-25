@@ -1,0 +1,174 @@
+// IT Service Desk SLA - DAX
+// Measures sit in an empty table called _Measures.
+// Add a report-level filter fact_incident[in_window] = 1.
+
+
+// Calculated table: Date  (mark as date table)
+Date =
+ADDCOLUMNS (
+    CALENDAR ( DATE ( 2016, 2, 29 ), DATE ( 2017, 2, 28 ) ),
+    "Week Start", [Date] - WEEKDAY ( [Date], 2 ) + 1,
+    "Month", FORMAT ( [Date], "mmm yy" ),
+    "Month Sort", YEAR ( [Date] ) * 100 + MONTH ( [Date] ),
+    "Weekday", FORMAT ( [Date], "ddd" ),
+    "Weekday Sort", WEEKDAY ( [Date], 2 ),
+    "Is Weekend", WEEKDAY ( [Date], 2 ) >= 6
+)
+
+
+// Parameter tables
+Risk Threshold = GENERATESERIES ( 0.3, 0.8, 0.05 )
+Risk Threshold Value = SELECTEDVALUE ( 'Risk Threshold'[Value], 0.5 )
+
+Handoff Reduction = GENERATESERIES ( 0, 1, 0.1 )
+Handoff Reduction Value = SELECTEDVALUE ( 'Handoff Reduction'[Value], 0.5 )
+
+// Field parameter: one visual, any breakdown
+Breakdown = {
+    ( "Priority",              NAMEOF ( fact_incident[priority] ),     0 ),
+    ( "Resolver group",        NAMEOF ( fact_incident[final_group] ),  1 ),
+    ( "First routed to",       NAMEOF ( fact_incident[first_group] ),  2 ),
+    ( "Category",              NAMEOF ( fact_incident[category] ),     3 ),
+    ( "Day type",              NAMEOF ( fact_incident[day_type] ),     4 ),
+    ( "Weekday opened",        NAMEOF ( fact_incident[opened_dow] ),   5 ),
+    ( "Reassignments",         NAMEOF ( fact_incident[reassign_band] ), 6 ),
+    ( "Breach risk tier",      NAMEOF ( fact_incident[risk_tier] ),    7 )
+}
+
+
+// Measures
+
+// Volume & SLA
+Tickets = COUNTROWS ( fact_incident )
+
+SLA Met = SUM ( fact_incident[made_sla] )
+
+Breaches = SUM ( fact_incident[breached] )
+
+SLA Met % = DIVIDE ( [SLA Met], [Tickets] )
+
+Breach Rate = DIVIDE ( [Breaches], [Tickets] )
+
+// Uses the inactive resolved_date relationship, so a date slicer shows tickets RESOLVED that day
+Tickets Resolved =
+CALCULATE ( COUNTROWS ( fact_incident ), USERELATIONSHIP ( 'Date'[Date], fact_incident[resolved_date] ) )
+
+Median Hours to Resolve = MEDIAN ( fact_incident[resolution_hours] )
+
+P90 Hours to Resolve = PERCENTILE.INC ( fact_incident[resolution_hours], 0.9 )
+
+Avg Reassignments = AVERAGE ( fact_incident[reassignment_count] )
+
+Steady-State SLA % = CALCULATE ( [SLA Met %], fact_incident[period] = "Steady state" )
+
+// Backlog is a snapshot: take the last day in the current filter, never a sum
+Open Backlog =
+VAR lastDay = LASTNONBLANK ( fact_daily[date], CALCULATE ( SUM ( fact_daily[backlog_end_of_day] ) ) )
+RETURN CALCULATE ( SUM ( fact_daily[backlog_end_of_day] ), lastDay )
+
+Tickets Opened (Daily Table) = SUM ( fact_daily[opened] )
+
+// Handoffs
+Ping-Pong Tickets = CALCULATE ( [Tickets], fact_incident[ping_pong] = 1 )
+
+Ping-Pong Share = DIVIDE ( [Ping-Pong Tickets], [Tickets] )
+
+Ping-Pong Share of Breaches = DIVIDE ( CALCULATE ( [Breaches], fact_incident[ping_pong] = 1 ), [Breaches] )
+
+Breach Rate (Ping-Pong) = CALCULATE ( [Breach Rate], fact_incident[ping_pong] = 1 )
+
+Breach Rate (Others) = CALCULATE ( [Breach Rate], fact_incident[ping_pong] = 0 )
+
+// What-if: if this share of ping-pong tickets were routed right first time and then
+// breached like everything else, how many breaches go away?
+Breaches Avoided (Handoff Fix) =
+[Handoff Reduction Value] * [Ping-Pong Tickets] * ( [Breach Rate (Ping-Pong)] - [Breach Rate (Others)] )
+
+// Routing (role-playing group dimension)
+// dim_group -> final_group is active (who resolved it). These measures switch to first_group (where it landed).
+Tickets (First Routed) =
+CALCULATE ( [Tickets], USERELATIONSHIP ( dim_group[group], fact_incident[first_group] ) )
+
+Breach Rate (First Routed) =
+CALCULATE ( [Breach Rate], USERELATIONSHIP ( dim_group[group], fact_incident[first_group] ) )
+
+Kept by First Group % =
+VAR t =
+    CALCULATETABLE ( fact_incident, USERELATIONSHIP ( dim_group[group], fact_incident[first_group] ) )
+RETURN
+    DIVIDE ( COUNTROWS ( FILTER ( t, fact_incident[first_group] = fact_incident[final_group] ) ), COUNTROWS ( t ) )
+
+// Breach model
+Avg Breach Score = AVERAGE ( fact_incident[breach_score] )
+
+// Sum of probabilities = breaches the model expected. Compare with [Breaches] for calibration.
+Expected Breaches (Model) = SUM ( fact_incident[breach_score] )
+
+Model Calibration Gap % = DIVIDE ( [Breaches] - [Expected Breaches (Model)], [Expected Breaches (Model)] )
+
+High-Risk Tickets = CALCULATE ( [Tickets], fact_incident[risk_tier] = "High" )
+
+Breach Rate (High Risk) = CALCULATE ( [Breach Rate], fact_incident[risk_tier] = "High" )
+
+Tickets Flagged = CALCULATE ( [Tickets], fact_incident[breach_score] >= [Risk Threshold Value] )
+
+Share Flagged = DIVIDE ( [Tickets Flagged], [Tickets] )
+
+Breaches Caught % =
+DIVIDE ( CALCULATE ( [Breaches], fact_incident[breach_score] >= [Risk Threshold Value] ), [Breaches] )
+
+Hit Rate (Flagged) = CALCULATE ( [Breach Rate], fact_incident[breach_score] >= [Risk Threshold Value] )
+
+// Callers
+Callers = DISTINCTCOUNT ( fact_incident[caller_id] )
+
+Frequent Caller Share = DIVIDE ( CALCULATE ( [Tickets], fact_incident[frequent_caller] = 1 ), [Tickets] )
+
+// Forecast
+Forecast Tickets = SUM ( fact_volume_forecast[forecast] )
+Forecast Low = SUM ( fact_volume_forecast[low] )
+Forecast High = SUM ( fact_volume_forecast[high] )
+Forecast Expected Breaches = SUM ( fact_volume_forecast[expected_breaches] )
+
+// One line for actual + forecast on the same Date axis
+Tickets Actual or Forecast =
+VAR a = [Tickets Opened (Daily Table)]
+RETURN IF ( NOT ISBLANK ( a ) && a > 0, a, [Forecast Tickets] )
+
+Backtest WAPE (Selected) = CALCULATE ( MAX ( forecast_backtest_scores[wape] ), forecast_backtest_scores[selected] = TRUE () )
+
+// Dynamic titles
+Title Overview =
+FORMAT ( [Tickets], "#,0" ) & " tickets, " & FORMAT ( [SLA Met %], "0%" ) & " met SLA, median fix "
+    & FORMAT ( [Median Hours to Resolve], "0.0" ) & "h"
+
+Title Breakdown =
+"SLA met by " & LOWER ( SELECTEDVALUE ( Breakdown[Breakdown], "breakdown" ) )
+
+Title Handoff =
+"Fixing " & FORMAT ( [Handoff Reduction Value], "0%" ) & " of ping-pong tickets avoids about "
+    & FORMAT ( [Breaches Avoided (Handoff Fix)], "#,0" ) & " breaches"
+
+Title Threshold =
+"Flag " & FORMAT ( [Share Flagged], "0%" ) & " of tickets at a score of " & FORMAT ( [Risk Threshold Value], "0.00" )
+    & " and catch " & FORMAT ( [Breaches Caught %], "0%" ) & " of breaches"
+
+
+// Calculation group: Period  (column: Period View)
+// Compares the go-live weeks with steady state for any measure
+// "All window"            SELECTEDMEASURE ()
+// "Stabilisation"         CALCULATE ( SELECTEDMEASURE (), fact_incident[period] = "Stabilisation" )
+// "Steady state"          CALCULATE ( SELECTEDMEASURE (), fact_incident[period] = "Steady state" )
+// "Change"                CALCULATE ( SELECTEDMEASURE (), fact_incident[period] = "Steady state" )
+//                             - CALCULATE ( SELECTEDMEASURE (), fact_incident[period] = "Stabilisation" )
+// Format string: SELECTEDMEASUREFORMATSTRING ()
+
+
+// Row-level security
+// Role "Team" on dim_team:
+[team_email] = USERPRINCIPALNAME ()
+// dim_team filters dim_group (team), which filters fact_incident on final_group (the resolving group),
+// and fact_incident filters fact_incident_event.
+// Role "Desk Manager": no filter.
+// fact_daily, the forecast and the model tables are desk-wide aggregates: they don't change under RLS.
+// Test: View as > service.desk@itsm-demo.com  (9,319 tickets in window, SLA met 83.8%)

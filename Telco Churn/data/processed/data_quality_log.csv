@@ -1,0 +1,7 @@
+rule_id,check,rows_affected,action,impact
+DQ-01,TotalCharges is a single space,11,"All have tenure = 0 (joined this month, not billed yet): set to 0, not dropped. Converting the column with errors='coerce' and dropping NaN would silently delete the newest customers",Medium
+DQ-02,SeniorCitizen coded 0/1 while other flags use Yes/No,7043,Mapped to Yes/No for consistent labels,Low
+DQ-03,'No internet service' / 'No phone service' repeated in every add-on column,1526,"Kept as a separate level for display, but add-on flags treat it as 'No'. Otherwise one fact (no internet) is encoded six times and over-weights it in the model",Low
+DQ-04,TotalCharges differs from tenure x MonthlyCharges by more than 15%,151,"Kept: this is price changes over the customer's life, not an error. Turned into the feature price_change_pct in step 3",Low
+DQ-05,"Churn documented as 'left within the last month', which would mean 26.5% monthly churn",1869,"Read as a lifetime outcome instead (churned = ended at that tenure, active = still running). Only this reading is consistent with the tenure pattern, and it's what makes the survival model in step 4 valid. IBM's sample data is fictional, so the documentation can't be checked against reality",High
+DQ-06,duplicate customerID,0,None found,Low

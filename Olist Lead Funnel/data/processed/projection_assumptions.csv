@@ -1,0 +1,7 @@
+assumption,value
+Channel mix,"Share of leads in the last 8 weeks of data, by origin"
+Conversion by channel,Won / leads for Jan-May 2018 cohorts
+Seller activation (sold in first 90 days),43.9%
+90-day GMV per won deal,"R$ 352 (capped at 99th pct R$ 5,440)"
+Scenario band,"Low / High use the 80% prediction interval on daily lead volume, summed to weeks (slightly wider than a true weekly interval)"
+Value window,90 days after won_date

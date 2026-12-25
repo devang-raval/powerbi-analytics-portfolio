@@ -1,0 +1,5 @@
+model,features,algorithm,auc,avg_precision,brier,top_decile_rate,mean_predicted,actual_rate,train_rows,test_rows,top_decile_lift,selected,auc_random_cv_all_periods,recal_logit_shift,recal_total_error_after,raw_total_error_after,recal_monthly_mape_after
+Logistic regression (customer only),Customer only,Logistic regression,0.6551,0.6118,0.2911,0.7284,0.1958,0.445,36214,4962,1.6369,True,0.7359,1.3241,-0.1073,-0.5548,0.1152
+Gradient boosting (customer only),Customer only,Gradient boosting,0.6395,0.5695,0.3088,0.664,0.1705,0.445,36214,4962,1.4922,False,,,,,
+Logistic regression (customer + economy),Customer + economy,Logistic regression,0.6421,0.5795,0.2972,0.662,0.2089,0.445,36214,4962,1.4876,False,,,,,
+Gradient boosting (customer + economy),Customer + economy,Gradient boosting,0.6221,0.5686,0.3297,0.662,0.1382,0.445,36214,4962,1.4876,False,,,,,

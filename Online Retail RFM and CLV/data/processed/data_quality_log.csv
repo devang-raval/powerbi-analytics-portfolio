@@ -1,0 +1,16 @@
+rule_id,check,rows_affected,action,impact,revenue_affected_gbp
+DQ-01,1-9 Dec 2010 appears in both Excel sheets,22523,"Removed the copy from the 2009-2010 sheet (row counts and values match exactly). Left in, December 2010 revenue would be double-counted",High,377488.45
+DQ-02,"exact duplicate lines within an invoice (same item, qty, price, minute)",11812,"Removed as double-scans. Judgment call: a customer could genuinely add the same line twice, but identical to the minute is far more likely a system duplicate",Medium,54228.42
+DQ-03,stock codes with lower-case letters (e.g. '85123a' vs '85123A'),3345,Upper-cased so one product isn't split into two,Low,
+DQ-04,invoice starts with 'A' (bad-debt adjustments),6,line_type = Accounting adjustment; excluded from sales,Low,-147614.08
+DQ-05,"postage, fees, manual entries, gift vouchers, test codes",5972,"line_type = Service / fee; excluded from product metrics, shown separately",Medium,76881.6
+DQ-06,"negative quantity without a cancellation invoice ('damaged', 'missing', '?')",3364,"line_type = Stock write-off: internal stock movements, no customer, price 0",Low,
+DQ-07,price 0 on a normal line,2566,line_type = Zero-price line; excluded from revenue and price analysis,Low,
+DQ-08,cancellation invoices (start with 'C'),17914,Kept as negative revenue so net sales reconcile; tracked as a cancellation rate,Medium,-716425.97
+DQ-09,"sale line cancelled within 24 hours (same customer, item, quantity, price)",2774,"line_type = Entered and reversed; both halves excluded from sales AND returns. Includes 4 lines of 10,000+ units (two bulk orders of GBP 77k and GBP 168k keyed and reversed the same day) that would otherwise make two customers look like the biggest buyers",High,350673.77
+DQ-10,no Customer ID,235151,"Kept in revenue totals as 'Guest / unidentified'; excluded from RFM, cohorts and CLV, which need a person",High,2573111.48
+DQ-11,customers recorded under more than one country,13,Customer's home country = the country on most of their lines,Low,
+DQ-12,"stock codes with several descriptions (typos, renames)",599,One canonical description per code: the one used on most sale lines,Low,
+DQ-13,description missing,4275,Filled from the code's canonical description,Low,
+DQ-14,"country codes / informal names (EIRE, RSA, USA, Korea, European Community, West Indies)",18549,Mapped to standard names,Low,
+DQ-15,December 2011 ends on the 9th,25247,Kept for customer metrics; excluded from monthly trends and the revenue forecast,Medium,

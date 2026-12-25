@@ -1,0 +1,4 @@
+series,model,forecast_total,low,high,last_12m_actual,prior_12m_actual,freight_to_value_ratio_used
+Shipments delivered,Holt-Winters,884.3813839047586,800.5013319674513,967.5454738938818,835.0,978.0,0.03769955032701097
+Commodity value delivered (USD),Trailing 12-month mean,263469823.63999996,245025695.10000002,331708072.06,263469823.64000002,288008213.82000005,0.03769955032701097
+Indicative freight bill (USD),Value forecast x 3.77% freight-to-value (last 12 months),9932693.875964884,9237358.523833297,12505245.156501751,,,0.03769955032701097

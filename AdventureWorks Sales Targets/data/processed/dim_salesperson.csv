@@ -1,0 +1,19 @@
+EmployeeKey,EmployeeID,Salesperson,Title,UPN,role,fy2020_attainment,fy2020_tier,fy2020_target_realism,fy2021_projected_attainment,mapped_regions
+272,502097814,Stephen Jiang,North American Sales Manager,stephen-jiang@adventureworks.com,Sales manager,0.0221,Below target,Stretch (over 2x last year),0.0222,"Northwest, Northeast, Central, Southwest, Southeast, Canada"
+277,112432117,Brian Welcker,Director of Sales,brian-welcker@adventureworks.com,Director,,No personal quota,n/a,,"Northwest, Northeast, Central, Southwest, Southeast, Canada, France, Germany, Australia, United Kingdom"
+281,841560125,Michael Blythe,Sales Representative,michael-blythe@adventureworks.com,Sales rep,0.619,Below target,Ambitious (1.2-2x),0.6538,"Northeast, Central, Southeast"
+282,191644724,Linda Mitchell,Sales Representative,linda-mitchell@adventureworks.com,Sales rep,0.4555,Below target,Stretch (over 2x last year),0.4989,"Central, Southwest"
+283,615389812,Jillian Carson,Sales Representative,jillian-carson@adventureworks.com,Sales rep,1.0917,On or above target,Achievable (<1.2x),0.9637,Central
+284,234474252,Garrett Vargas,Sales Representative,garrett-vargas@adventureworks.com,Sales rep,0.2562,Below target,Stretch (over 2x last year),0.2747,Canada
+285,716374314,Tsvi Reiter,Sales Representative,tsvi-reiter@adventureworks.com,Sales rep,0.9318,Near target,Achievable (<1.2x),0.8473,Southeast
+286,61161660,Pamela Ansman-Wolfe,Sales Representative,pamela-ansman-wolfe@adventureworks.com,Sales rep,0.1033,Below target,Stretch (over 2x last year),0.1091,"Northwest, Southwest"
+287,139397894,Shu Ito,Sales Representative,shu-ito@adventureworks.com,Sales rep,0.1454,Below target,Stretch (over 2x last year),0.1661,Southwest
+288,399771412,José Saraiva,Sales Representative,jose-saraiva@adventureworks.com,Sales rep,0.4899,Below target,Stretch (over 2x last year),0.4667,Canada
+289,987554265,David Campbell,Sales Representative,david-campbell@adventureworks.com,Sales rep,0.2585,Below target,Stretch (over 2x last year),0.254,Northwest
+290,982310417,Amy Alberts,European Sales Manager,amy-alberts@adventureworks.com,Sales manager,0.0714,Below target,Stretch (over 2x last year),0.0807,"France, Germany, United Kingdom"
+291,668991357,Jae Pak,Sales Representative,jae-pak@adventureworks.com,Sales rep,0.8423,Near target,Achievable (<1.2x),0.8213,"France, United Kingdom"
+292,134219713,Ranjit Varkey Chudukatil,Sales Representative,ranjit-varkey-chudukatil@adventureworks.com,Sales rep,1.146,On or above target,Stretch (over 2x last year),0.7661,France
+293,90836195,Tete Mensa-Annan,Sales Representative,tete-mensa-annan@adventureworks.com,Sales rep,0.3218,Below target,Stretch (over 2x last year),0.3308,Northwest
+294,481044938,Syed Abbas,Pacific Sales Manager,syed-abbas@adventureworks.com,Sales manager,0.199,Below target,n/a,0.1054,Australia
+295,954276278,Rachel Valdez,Sales Representative,rachel-valdez@adventureworks.com,Sales rep,0.9607,Near target,n/a,0.9478,Germany
+296,758596752,Lynn Tsoflias,Sales Representative,lynn-tsoflias@adventureworks.com,Sales rep,1.5502,On or above target,n/a,0.6418,Australia

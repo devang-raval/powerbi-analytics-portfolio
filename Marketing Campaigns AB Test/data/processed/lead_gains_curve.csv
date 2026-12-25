@@ -1,0 +1,801 @@
+model,share_called,share_of_subscribers
+Logistic regression (customer only),0.0002,0.0005
+Logistic regression (customer only),0.005,0.0095
+Logistic regression (customer only),0.0101,0.0177
+Logistic regression (customer only),0.0151,0.0272
+Logistic regression (customer only),0.0202,0.0371
+Logistic regression (customer only),0.0252,0.0462
+Logistic regression (customer only),0.0302,0.0539
+Logistic regression (customer only),0.0353,0.0616
+Logistic regression (customer only),0.0403,0.0702
+Logistic regression (customer only),0.0453,0.0788
+Logistic regression (customer only),0.0504,0.0865
+Logistic regression (customer only),0.0554,0.096
+Logistic regression (customer only),0.0605,0.1042
+Logistic regression (customer only),0.0655,0.1123
+Logistic regression (customer only),0.0705,0.1209
+Logistic regression (customer only),0.0754,0.1282
+Logistic regression (customer only),0.0804,0.1363
+Logistic regression (customer only),0.0854,0.1463
+Logistic regression (customer only),0.0905,0.1531
+Logistic regression (customer only),0.0955,0.1608
+Logistic regression (customer only),0.1006,0.1639
+Logistic regression (customer only),0.1056,0.1726
+Logistic regression (customer only),0.1106,0.1793
+Logistic regression (customer only),0.1157,0.1866
+Logistic regression (customer only),0.1207,0.1929
+Logistic regression (customer only),0.1258,0.1997
+Logistic regression (customer only),0.1308,0.2079
+Logistic regression (customer only),0.1358,0.2165
+Logistic regression (customer only),0.1409,0.2228
+Logistic regression (customer only),0.1457,0.2292
+Logistic regression (customer only),0.1507,0.2369
+Logistic regression (customer only),0.1558,0.2418
+Logistic regression (customer only),0.1608,0.2486
+Logistic regression (customer only),0.1659,0.2563
+Logistic regression (customer only),0.1709,0.2631
+Logistic regression (customer only),0.1759,0.2699
+Logistic regression (customer only),0.181,0.2776
+Logistic regression (customer only),0.186,0.2849
+Logistic regression (customer only),0.1911,0.2917
+Logistic regression (customer only),0.1961,0.2998
+Logistic regression (customer only),0.2011,0.3066
+Logistic regression (customer only),0.2062,0.3134
+Logistic regression (customer only),0.2112,0.3202
+Logistic regression (customer only),0.216,0.3265
+Logistic regression (customer only),0.2211,0.3342
+Logistic regression (customer only),0.2261,0.341
+Logistic regression (customer only),0.2312,0.3483
+Logistic regression (customer only),0.2362,0.3551
+Logistic regression (customer only),0.2412,0.3632
+Logistic regression (customer only),0.2463,0.37
+Logistic regression (customer only),0.2513,0.3768
+Logistic regression (customer only),0.2563,0.3832
+Logistic regression (customer only),0.2614,0.389
+Logistic regression (customer only),0.2664,0.3949
+Logistic regression (customer only),0.2715,0.3995
+Logistic regression (customer only),0.2765,0.4053
+Logistic regression (customer only),0.2815,0.4112
+Logistic regression (customer only),0.2864,0.4158
+Logistic regression (customer only),0.2914,0.4216
+Logistic regression (customer only),0.2965,0.4284
+Logistic regression (customer only),0.3015,0.4339
+Logistic regression (customer only),0.3065,0.4393
+Logistic regression (customer only),0.3116,0.4452
+Logistic regression (customer only),0.3166,0.4497
+Logistic regression (customer only),0.3216,0.4547
+Logistic regression (customer only),0.3267,0.4601
+Logistic regression (customer only),0.3317,0.4656
+Logistic regression (customer only),0.3368,0.4701
+Logistic regression (customer only),0.3418,0.476
+Logistic regression (customer only),0.3468,0.4823
+Logistic regression (customer only),0.3519,0.4873
+Logistic regression (customer only),0.3569,0.4905
+Logistic regression (customer only),0.3617,0.4959
+Logistic regression (customer only),0.3668,0.5009
+Logistic regression (customer only),0.3718,0.5054
+Logistic regression (customer only),0.3769,0.51
+Logistic regression (customer only),0.3819,0.5149
+Logistic regression (customer only),0.3869,0.5177
+Logistic regression (customer only),0.392,0.5213
+Logistic regression (customer only),0.397,0.5267
+Logistic regression (customer only),0.4021,0.5322
+Logistic regression (customer only),0.4071,0.5371
+Logistic regression (customer only),0.4121,0.5417
+Logistic regression (customer only),0.4172,0.5462
+Logistic regression (customer only),0.4222,0.5503
+Logistic regression (customer only),0.4272,0.5539
+Logistic regression (customer only),0.4321,0.5571
+Logistic regression (customer only),0.4371,0.5602
+Logistic regression (customer only),0.4422,0.5652
+Logistic regression (customer only),0.4472,0.5679
+Logistic regression (customer only),0.4522,0.5716
+Logistic regression (customer only),0.4573,0.5752
+Logistic regression (customer only),0.4623,0.5779
+Logistic regression (customer only),0.4674,0.582
+Logistic regression (customer only),0.4724,0.5865
+Logistic regression (customer only),0.4774,0.5924
+Logistic regression (customer only),0.4825,0.5969
+Logistic regression (customer only),0.4875,0.6014
+Logistic regression (customer only),0.4925,0.6046
+Logistic regression (customer only),0.4976,0.6101
+Logistic regression (customer only),0.5024,0.6128
+Logistic regression (customer only),0.5075,0.6164
+Logistic regression (customer only),0.5125,0.6205
+Logistic regression (customer only),0.5175,0.6241
+Logistic regression (customer only),0.5226,0.63
+Logistic regression (customer only),0.5276,0.6354
+Logistic regression (customer only),0.5326,0.6409
+Logistic regression (customer only),0.5377,0.6445
+Logistic regression (customer only),0.5427,0.6476
+Logistic regression (customer only),0.5478,0.6522
+Logistic regression (customer only),0.5528,0.6576
+Logistic regression (customer only),0.5578,0.6608
+Logistic regression (customer only),0.5629,0.6649
+Logistic regression (customer only),0.5679,0.6676
+Logistic regression (customer only),0.5728,0.6744
+Logistic regression (customer only),0.5778,0.6798
+Logistic regression (customer only),0.5828,0.6852
+Logistic regression (customer only),0.5879,0.6893
+Logistic regression (customer only),0.5929,0.6938
+Logistic regression (customer only),0.5979,0.6984
+Logistic regression (customer only),0.603,0.7015
+Logistic regression (customer only),0.608,0.707
+Logistic regression (customer only),0.6131,0.7111
+Logistic regression (customer only),0.6181,0.7165
+Logistic regression (customer only),0.6231,0.7215
+Logistic regression (customer only),0.6282,0.726
+Logistic regression (customer only),0.6332,0.7301
+Logistic regression (customer only),0.6383,0.7355
+Logistic regression (customer only),0.6431,0.7414
+Logistic regression (customer only),0.6481,0.7468
+Logistic regression (customer only),0.6532,0.7514
+Logistic regression (customer only),0.6582,0.7554
+Logistic regression (customer only),0.6632,0.7572
+Logistic regression (customer only),0.6683,0.7609
+Logistic regression (customer only),0.6733,0.7645
+Logistic regression (customer only),0.6784,0.769
+Logistic regression (customer only),0.6834,0.7758
+Logistic regression (customer only),0.6884,0.7812
+Logistic regression (customer only),0.6935,0.7849
+Logistic regression (customer only),0.6985,0.7899
+Logistic regression (customer only),0.7035,0.7935
+Logistic regression (customer only),0.7086,0.7998
+Logistic regression (customer only),0.7136,0.8043
+Logistic regression (customer only),0.7185,0.8084
+Logistic regression (customer only),0.7235,0.813
+Logistic regression (customer only),0.7285,0.817
+Logistic regression (customer only),0.7336,0.8207
+Logistic regression (customer only),0.7386,0.8252
+Logistic regression (customer only),0.7437,0.8293
+Logistic regression (customer only),0.7487,0.8306
+Logistic regression (customer only),0.7537,0.8351
+Logistic regression (customer only),0.7588,0.8392
+Logistic regression (customer only),0.7638,0.8415
+Logistic regression (customer only),0.7688,0.8447
+Logistic regression (customer only),0.7739,0.8492
+Logistic regression (customer only),0.7789,0.8555
+Logistic regression (customer only),0.784,0.8601
+Logistic regression (customer only),0.7888,0.8623
+Logistic regression (customer only),0.7938,0.8668
+Logistic regression (customer only),0.7989,0.8714
+Logistic regression (customer only),0.8039,0.8764
+Logistic regression (customer only),0.8089,0.8813
+Logistic regression (customer only),0.814,0.8845
+Logistic regression (customer only),0.819,0.8881
+Logistic regression (customer only),0.8241,0.8918
+Logistic regression (customer only),0.8291,0.8963
+Logistic regression (customer only),0.8341,0.899
+Logistic regression (customer only),0.8392,0.9026
+Logistic regression (customer only),0.8442,0.9062
+Logistic regression (customer only),0.8493,0.9108
+Logistic regression (customer only),0.8543,0.9144
+Logistic regression (customer only),0.8591,0.9176
+Logistic regression (customer only),0.8642,0.9212
+Logistic regression (customer only),0.8692,0.9239
+Logistic regression (customer only),0.8742,0.9284
+Logistic regression (customer only),0.8793,0.9316
+Logistic regression (customer only),0.8843,0.933
+Logistic regression (customer only),0.8894,0.9366
+Logistic regression (customer only),0.8944,0.9393
+Logistic regression (customer only),0.8994,0.9429
+Logistic regression (customer only),0.9045,0.9475
+Logistic regression (customer only),0.9095,0.9502
+Logistic regression (customer only),0.9146,0.9534
+Logistic regression (customer only),0.9196,0.957
+Logistic regression (customer only),0.9246,0.9588
+Logistic regression (customer only),0.9295,0.9606
+Logistic regression (customer only),0.9345,0.9624
+Logistic regression (customer only),0.9395,0.9633
+Logistic regression (customer only),0.9446,0.9678
+Logistic regression (customer only),0.9496,0.971
+Logistic regression (customer only),0.9547,0.9737
+Logistic regression (customer only),0.9597,0.9774
+Logistic regression (customer only),0.9647,0.9787
+Logistic regression (customer only),0.9698,0.9828
+Logistic regression (customer only),0.9748,0.9869
+Logistic regression (customer only),0.9798,0.9878
+Logistic regression (customer only),0.9849,0.9928
+Logistic regression (customer only),0.9899,0.995
+Logistic regression (customer only),0.995,0.9973
+Logistic regression (customer only),1.0,1.0
+Gradient boosting (customer only),0.0002,0.0005
+Gradient boosting (customer only),0.005,0.0082
+Gradient boosting (customer only),0.0101,0.0145
+Gradient boosting (customer only),0.0151,0.0204
+Gradient boosting (customer only),0.0202,0.0294
+Gradient boosting (customer only),0.0252,0.0371
+Gradient boosting (customer only),0.0302,0.0435
+Gradient boosting (customer only),0.0353,0.0507
+Gradient boosting (customer only),0.0403,0.0575
+Gradient boosting (customer only),0.0453,0.0648
+Gradient boosting (customer only),0.0504,0.0725
+Gradient boosting (customer only),0.0554,0.0788
+Gradient boosting (customer only),0.0605,0.087
+Gradient boosting (customer only),0.0655,0.0951
+Gradient boosting (customer only),0.0705,0.1033
+Gradient boosting (customer only),0.0754,0.1105
+Gradient boosting (customer only),0.0804,0.1196
+Gradient boosting (customer only),0.0854,0.1286
+Gradient boosting (customer only),0.0905,0.135
+Gradient boosting (customer only),0.0955,0.1413
+Gradient boosting (customer only),0.1006,0.1504
+Gradient boosting (customer only),0.1056,0.1562
+Gradient boosting (customer only),0.1106,0.1621
+Gradient boosting (customer only),0.1157,0.1676
+Gradient boosting (customer only),0.1207,0.1753
+Gradient boosting (customer only),0.1258,0.1807
+Gradient boosting (customer only),0.1308,0.1898
+Gradient boosting (customer only),0.1358,0.1957
+Gradient boosting (customer only),0.1409,0.2034
+Gradient boosting (customer only),0.1457,0.2101
+Gradient boosting (customer only),0.1507,0.2147
+Gradient boosting (customer only),0.1558,0.2197
+Gradient boosting (customer only),0.1608,0.2264
+Gradient boosting (customer only),0.1659,0.2319
+Gradient boosting (customer only),0.1709,0.2391
+Gradient boosting (customer only),0.1759,0.2473
+Gradient boosting (customer only),0.181,0.2536
+Gradient boosting (customer only),0.186,0.2595
+Gradient boosting (customer only),0.1911,0.2672
+Gradient boosting (customer only),0.1961,0.2736
+Gradient boosting (customer only),0.2011,0.2808
+Gradient boosting (customer only),0.2062,0.2894
+Gradient boosting (customer only),0.2112,0.2935
+Gradient boosting (customer only),0.216,0.2994
+Gradient boosting (customer only),0.2211,0.3057
+Gradient boosting (customer only),0.2261,0.3116
+Gradient boosting (customer only),0.2312,0.317
+Gradient boosting (customer only),0.2362,0.3229
+Gradient boosting (customer only),0.2412,0.3297
+Gradient boosting (customer only),0.2463,0.3374
+Gradient boosting (customer only),0.2513,0.3442
+Gradient boosting (customer only),0.2563,0.3537
+Gradient boosting (customer only),0.2614,0.3628
+Gradient boosting (customer only),0.2664,0.3687
+Gradient boosting (customer only),0.2715,0.3736
+Gradient boosting (customer only),0.2765,0.3795
+Gradient boosting (customer only),0.2815,0.3868
+Gradient boosting (customer only),0.2864,0.3931
+Gradient boosting (customer only),0.2914,0.3995
+Gradient boosting (customer only),0.2965,0.4053
+Gradient boosting (customer only),0.3015,0.413
+Gradient boosting (customer only),0.3065,0.418
+Gradient boosting (customer only),0.3116,0.4235
+Gradient boosting (customer only),0.3166,0.4312
+Gradient boosting (customer only),0.3216,0.4361
+Gradient boosting (customer only),0.3267,0.4416
+Gradient boosting (customer only),0.3317,0.447
+Gradient boosting (customer only),0.3368,0.4547
+Gradient boosting (customer only),0.3418,0.4615
+Gradient boosting (customer only),0.3468,0.4678
+Gradient boosting (customer only),0.3519,0.4742
+Gradient boosting (customer only),0.3569,0.4792
+Gradient boosting (customer only),0.3617,0.4819
+Gradient boosting (customer only),0.3668,0.4855
+Gradient boosting (customer only),0.3718,0.4882
+Gradient boosting (customer only),0.3769,0.4923
+Gradient boosting (customer only),0.3819,0.4968
+Gradient boosting (customer only),0.3869,0.5023
+Gradient boosting (customer only),0.392,0.5068
+Gradient boosting (customer only),0.397,0.5127
+Gradient boosting (customer only),0.4021,0.5172
+Gradient boosting (customer only),0.4071,0.5222
+Gradient boosting (customer only),0.4121,0.5267
+Gradient boosting (customer only),0.4172,0.5317
+Gradient boosting (customer only),0.4222,0.5371
+Gradient boosting (customer only),0.4272,0.5403
+Gradient boosting (customer only),0.4321,0.5435
+Gradient boosting (customer only),0.4371,0.5466
+Gradient boosting (customer only),0.4422,0.5503
+Gradient boosting (customer only),0.4472,0.553
+Gradient boosting (customer only),0.4522,0.5575
+Gradient boosting (customer only),0.4573,0.562
+Gradient boosting (customer only),0.4623,0.5679
+Gradient boosting (customer only),0.4674,0.5729
+Gradient boosting (customer only),0.4724,0.5784
+Gradient boosting (customer only),0.4774,0.5824
+Gradient boosting (customer only),0.4825,0.587
+Gradient boosting (customer only),0.4875,0.5928
+Gradient boosting (customer only),0.4925,0.5969
+Gradient boosting (customer only),0.4976,0.6005
+Gradient boosting (customer only),0.5024,0.6055
+Gradient boosting (customer only),0.5075,0.6087
+Gradient boosting (customer only),0.5125,0.6141
+Gradient boosting (customer only),0.5175,0.6187
+Gradient boosting (customer only),0.5226,0.6223
+Gradient boosting (customer only),0.5276,0.6277
+Gradient boosting (customer only),0.5326,0.6327
+Gradient boosting (customer only),0.5377,0.6381
+Gradient boosting (customer only),0.5427,0.6449
+Gradient boosting (customer only),0.5478,0.6476
+Gradient boosting (customer only),0.5528,0.6531
+Gradient boosting (customer only),0.5578,0.6581
+Gradient boosting (customer only),0.5629,0.6626
+Gradient boosting (customer only),0.5679,0.6694
+Gradient boosting (customer only),0.5728,0.673
+Gradient boosting (customer only),0.5778,0.6798
+Gradient boosting (customer only),0.5828,0.6848
+Gradient boosting (customer only),0.5879,0.6898
+Gradient boosting (customer only),0.5929,0.6943
+Gradient boosting (customer only),0.5979,0.7002
+Gradient boosting (customer only),0.603,0.7047
+Gradient boosting (customer only),0.608,0.7106
+Gradient boosting (customer only),0.6131,0.7174
+Gradient boosting (customer only),0.6181,0.7201
+Gradient boosting (customer only),0.6231,0.7233
+Gradient boosting (customer only),0.6282,0.7301
+Gradient boosting (customer only),0.6332,0.7341
+Gradient boosting (customer only),0.6383,0.7396
+Gradient boosting (customer only),0.6431,0.7459
+Gradient boosting (customer only),0.6481,0.7491
+Gradient boosting (customer only),0.6532,0.755
+Gradient boosting (customer only),0.6582,0.7586
+Gradient boosting (customer only),0.6632,0.7636
+Gradient boosting (customer only),0.6683,0.7663
+Gradient boosting (customer only),0.6733,0.7708
+Gradient boosting (customer only),0.6784,0.7763
+Gradient boosting (customer only),0.6834,0.779
+Gradient boosting (customer only),0.6884,0.784
+Gradient boosting (customer only),0.6935,0.7876
+Gradient boosting (customer only),0.6985,0.7921
+Gradient boosting (customer only),0.7035,0.7971
+Gradient boosting (customer only),0.7086,0.8025
+Gradient boosting (customer only),0.7136,0.8066
+Gradient boosting (customer only),0.7185,0.8102
+Gradient boosting (customer only),0.7235,0.8134
+Gradient boosting (customer only),0.7285,0.8175
+Gradient boosting (customer only),0.7336,0.8202
+Gradient boosting (customer only),0.7386,0.8243
+Gradient boosting (customer only),0.7437,0.8288
+Gradient boosting (customer only),0.7487,0.8329
+Gradient boosting (customer only),0.7537,0.8361
+Gradient boosting (customer only),0.7588,0.8397
+Gradient boosting (customer only),0.7638,0.8451
+Gradient boosting (customer only),0.7688,0.8501
+Gradient boosting (customer only),0.7739,0.8524
+Gradient boosting (customer only),0.7789,0.8564
+Gradient boosting (customer only),0.784,0.8614
+Gradient boosting (customer only),0.7888,0.8673
+Gradient boosting (customer only),0.7938,0.8709
+Gradient boosting (customer only),0.7989,0.8723
+Gradient boosting (customer only),0.8039,0.8755
+Gradient boosting (customer only),0.8089,0.8809
+Gradient boosting (customer only),0.814,0.8818
+Gradient boosting (customer only),0.819,0.8845
+Gradient boosting (customer only),0.8241,0.889
+Gradient boosting (customer only),0.8291,0.8931
+Gradient boosting (customer only),0.8341,0.8972
+Gradient boosting (customer only),0.8392,0.9013
+Gradient boosting (customer only),0.8442,0.9044
+Gradient boosting (customer only),0.8493,0.9081
+Gradient boosting (customer only),0.8543,0.9126
+Gradient boosting (customer only),0.8591,0.9176
+Gradient boosting (customer only),0.8642,0.9216
+Gradient boosting (customer only),0.8692,0.9253
+Gradient boosting (customer only),0.8742,0.9307
+Gradient boosting (customer only),0.8793,0.9334
+Gradient boosting (customer only),0.8843,0.9361
+Gradient boosting (customer only),0.8894,0.938
+Gradient boosting (customer only),0.8944,0.9407
+Gradient boosting (customer only),0.8994,0.9443
+Gradient boosting (customer only),0.9045,0.9488
+Gradient boosting (customer only),0.9095,0.9524
+Gradient boosting (customer only),0.9146,0.9552
+Gradient boosting (customer only),0.9196,0.957
+Gradient boosting (customer only),0.9246,0.9592
+Gradient boosting (customer only),0.9295,0.9615
+Gradient boosting (customer only),0.9345,0.9642
+Gradient boosting (customer only),0.9395,0.9674
+Gradient boosting (customer only),0.9446,0.9706
+Gradient boosting (customer only),0.9496,0.9728
+Gradient boosting (customer only),0.9547,0.9774
+Gradient boosting (customer only),0.9597,0.9805
+Gradient boosting (customer only),0.9647,0.9823
+Gradient boosting (customer only),0.9698,0.9846
+Gradient boosting (customer only),0.9748,0.9869
+Gradient boosting (customer only),0.9798,0.9896
+Gradient boosting (customer only),0.9849,0.9928
+Gradient boosting (customer only),0.9899,0.9955
+Gradient boosting (customer only),0.995,0.9977
+Gradient boosting (customer only),1.0,1.0
+Logistic regression (customer + economy),0.0002,0.0
+Logistic regression (customer + economy),0.005,0.0077
+Logistic regression (customer + economy),0.0101,0.0149
+Logistic regression (customer + economy),0.0151,0.0226
+Logistic regression (customer + economy),0.0202,0.0322
+Logistic regression (customer + economy),0.0252,0.0394
+Logistic regression (customer + economy),0.0302,0.0457
+Logistic regression (customer + economy),0.0353,0.0539
+Logistic regression (customer + economy),0.0403,0.0616
+Logistic regression (customer + economy),0.0453,0.0697
+Logistic regression (customer + economy),0.0504,0.0774
+Logistic regression (customer + economy),0.0554,0.0842
+Logistic regression (customer + economy),0.0605,0.0915
+Logistic regression (customer + economy),0.0655,0.0969
+Logistic regression (customer + economy),0.0705,0.1028
+Logistic regression (customer + economy),0.0754,0.1105
+Logistic regression (customer + economy),0.0804,0.1164
+Logistic regression (customer + economy),0.0854,0.1232
+Logistic regression (customer + economy),0.0905,0.1336
+Logistic regression (customer + economy),0.0955,0.1413
+Logistic regression (customer + economy),0.1006,0.1499
+Logistic regression (customer + economy),0.1056,0.1567
+Logistic regression (customer + economy),0.1106,0.1639
+Logistic regression (customer + economy),0.1157,0.1712
+Logistic regression (customer + economy),0.1207,0.1789
+Logistic regression (customer + economy),0.1258,0.1861
+Logistic regression (customer + economy),0.1308,0.1943
+Logistic regression (customer + economy),0.1358,0.2002
+Logistic regression (customer + economy),0.1409,0.2074
+Logistic regression (customer + economy),0.1457,0.2151
+Logistic regression (customer + economy),0.1507,0.2215
+Logistic regression (customer + economy),0.1558,0.2278
+Logistic regression (customer + economy),0.1608,0.2355
+Logistic regression (customer + economy),0.1659,0.2428
+Logistic regression (customer + economy),0.1709,0.2514
+Logistic regression (customer + economy),0.1759,0.2568
+Logistic regression (customer + economy),0.181,0.2627
+Logistic regression (customer + economy),0.186,0.2708
+Logistic regression (customer + economy),0.1911,0.2776
+Logistic regression (customer + economy),0.1961,0.2844
+Logistic regression (customer + economy),0.2011,0.2921
+Logistic regression (customer + economy),0.2062,0.2998
+Logistic regression (customer + economy),0.2112,0.3062
+Logistic regression (customer + economy),0.216,0.3134
+Logistic regression (customer + economy),0.2211,0.3197
+Logistic regression (customer + economy),0.2261,0.327
+Logistic regression (customer + economy),0.2312,0.3333
+Logistic regression (customer + economy),0.2362,0.3406
+Logistic regression (customer + economy),0.2412,0.3456
+Logistic regression (customer + economy),0.2463,0.3546
+Logistic regression (customer + economy),0.2513,0.3587
+Logistic regression (customer + economy),0.2563,0.3664
+Logistic regression (customer + economy),0.2614,0.3736
+Logistic regression (customer + economy),0.2664,0.3804
+Logistic regression (customer + economy),0.2715,0.3868
+Logistic regression (customer + economy),0.2765,0.3931
+Logistic regression (customer + economy),0.2815,0.399
+Logistic regression (customer + economy),0.2864,0.4053
+Logistic regression (customer + economy),0.2914,0.4103
+Logistic regression (customer + economy),0.2965,0.4158
+Logistic regression (customer + economy),0.3015,0.4235
+Logistic regression (customer + economy),0.3065,0.4293
+Logistic regression (customer + economy),0.3116,0.437
+Logistic regression (customer + economy),0.3166,0.4425
+Logistic regression (customer + economy),0.3216,0.4488
+Logistic regression (customer + economy),0.3267,0.4547
+Logistic regression (customer + economy),0.3317,0.4592
+Logistic regression (customer + economy),0.3368,0.4647
+Logistic regression (customer + economy),0.3418,0.4678
+Logistic regression (customer + economy),0.3468,0.4719
+Logistic regression (customer + economy),0.3519,0.4792
+Logistic regression (customer + economy),0.3569,0.4837
+Logistic regression (customer + economy),0.3617,0.4896
+Logistic regression (customer + economy),0.3668,0.4946
+Logistic regression (customer + economy),0.3718,0.5
+Logistic regression (customer + economy),0.3769,0.5032
+Logistic regression (customer + economy),0.3819,0.5068
+Logistic regression (customer + economy),0.3869,0.5131
+Logistic regression (customer + economy),0.392,0.5208
+Logistic regression (customer + economy),0.397,0.5254
+Logistic regression (customer + economy),0.4021,0.5294
+Logistic regression (customer + economy),0.4071,0.5349
+Logistic regression (customer + economy),0.4121,0.5394
+Logistic regression (customer + economy),0.4172,0.543
+Logistic regression (customer + economy),0.4222,0.5471
+Logistic regression (customer + economy),0.4272,0.5521
+Logistic regression (customer + economy),0.4321,0.5566
+Logistic regression (customer + economy),0.4371,0.5611
+Logistic regression (customer + economy),0.4422,0.5661
+Logistic regression (customer + economy),0.4472,0.5716
+Logistic regression (customer + economy),0.4522,0.5756
+Logistic regression (customer + economy),0.4573,0.5806
+Logistic regression (customer + economy),0.4623,0.5851
+Logistic regression (customer + economy),0.4674,0.5883
+Logistic regression (customer + economy),0.4724,0.5924
+Logistic regression (customer + economy),0.4774,0.5956
+Logistic regression (customer + economy),0.4825,0.601
+Logistic regression (customer + economy),0.4875,0.6033
+Logistic regression (customer + economy),0.4925,0.6073
+Logistic regression (customer + economy),0.4976,0.6123
+Logistic regression (customer + economy),0.5024,0.6146
+Logistic regression (customer + economy),0.5075,0.62
+Logistic regression (customer + economy),0.5125,0.6236
+Logistic regression (customer + economy),0.5175,0.6282
+Logistic regression (customer + economy),0.5226,0.6313
+Logistic regression (customer + economy),0.5276,0.6368
+Logistic regression (customer + economy),0.5326,0.6404
+Logistic regression (customer + economy),0.5377,0.6436
+Logistic regression (customer + economy),0.5427,0.6476
+Logistic regression (customer + economy),0.5478,0.6544
+Logistic regression (customer + economy),0.5528,0.6599
+Logistic regression (customer + economy),0.5578,0.6662
+Logistic regression (customer + economy),0.5629,0.6698
+Logistic regression (customer + economy),0.5679,0.673
+Logistic regression (customer + economy),0.5728,0.6789
+Logistic regression (customer + economy),0.5778,0.6839
+Logistic regression (customer + economy),0.5828,0.6889
+Logistic regression (customer + economy),0.5879,0.6929
+Logistic regression (customer + economy),0.5929,0.6966
+Logistic regression (customer + economy),0.5979,0.6993
+Logistic regression (customer + economy),0.603,0.7043
+Logistic regression (customer + economy),0.608,0.7101
+Logistic regression (customer + economy),0.6131,0.7138
+Logistic regression (customer + economy),0.6181,0.7206
+Logistic regression (customer + economy),0.6231,0.7251
+Logistic regression (customer + economy),0.6282,0.7278
+Logistic regression (customer + economy),0.6332,0.7305
+Logistic regression (customer + economy),0.6383,0.7337
+Logistic regression (customer + economy),0.6431,0.7369
+Logistic regression (customer + economy),0.6481,0.7409
+Logistic regression (customer + economy),0.6532,0.7455
+Logistic regression (customer + economy),0.6582,0.7505
+Logistic regression (customer + economy),0.6632,0.7532
+Logistic regression (customer + economy),0.6683,0.7559
+Logistic regression (customer + economy),0.6733,0.76
+Logistic regression (customer + economy),0.6784,0.7636
+Logistic regression (customer + economy),0.6834,0.7677
+Logistic regression (customer + economy),0.6884,0.7713
+Logistic regression (customer + economy),0.6935,0.7749
+Logistic regression (customer + economy),0.6985,0.7785
+Logistic regression (customer + economy),0.7035,0.7835
+Logistic regression (customer + economy),0.7086,0.7885
+Logistic regression (customer + economy),0.7136,0.7944
+Logistic regression (customer + economy),0.7185,0.7966
+Logistic regression (customer + economy),0.7235,0.8016
+Logistic regression (customer + economy),0.7285,0.8053
+Logistic regression (customer + economy),0.7336,0.8089
+Logistic regression (customer + economy),0.7386,0.812
+Logistic regression (customer + economy),0.7437,0.8134
+Logistic regression (customer + economy),0.7487,0.8148
+Logistic regression (customer + economy),0.7537,0.8193
+Logistic regression (customer + economy),0.7588,0.8243
+Logistic regression (customer + economy),0.7638,0.8293
+Logistic regression (customer + economy),0.7688,0.832
+Logistic regression (customer + economy),0.7739,0.8361
+Logistic regression (customer + economy),0.7789,0.8406
+Logistic regression (customer + economy),0.784,0.8469
+Logistic regression (customer + economy),0.7888,0.851
+Logistic regression (customer + economy),0.7938,0.8564
+Logistic regression (customer + economy),0.7989,0.8601
+Logistic regression (customer + economy),0.8039,0.8632
+Logistic regression (customer + economy),0.8089,0.8664
+Logistic regression (customer + economy),0.814,0.8723
+Logistic regression (customer + economy),0.819,0.8768
+Logistic regression (customer + economy),0.8241,0.8809
+Logistic regression (customer + economy),0.8291,0.8841
+Logistic regression (customer + economy),0.8341,0.8877
+Logistic regression (customer + economy),0.8392,0.8927
+Logistic regression (customer + economy),0.8442,0.8954
+Logistic regression (customer + economy),0.8493,0.8972
+Logistic regression (customer + economy),0.8543,0.9008
+Logistic regression (customer + economy),0.8591,0.9035
+Logistic regression (customer + economy),0.8642,0.9085
+Logistic regression (customer + economy),0.8692,0.913
+Logistic regression (customer + economy),0.8742,0.9158
+Logistic regression (customer + economy),0.8793,0.9185
+Logistic regression (customer + economy),0.8843,0.9226
+Logistic regression (customer + economy),0.8894,0.9253
+Logistic regression (customer + economy),0.8944,0.9289
+Logistic regression (customer + economy),0.8994,0.9321
+Logistic regression (customer + economy),0.9045,0.938
+Logistic regression (customer + economy),0.9095,0.9425
+Logistic regression (customer + economy),0.9146,0.9479
+Logistic regression (customer + economy),0.9196,0.9511
+Logistic regression (customer + economy),0.9246,0.9565
+Logistic regression (customer + economy),0.9295,0.9579
+Logistic regression (customer + economy),0.9345,0.9624
+Logistic regression (customer + economy),0.9395,0.9647
+Logistic regression (customer + economy),0.9446,0.9674
+Logistic regression (customer + economy),0.9496,0.9719
+Logistic regression (customer + economy),0.9547,0.9746
+Logistic regression (customer + economy),0.9597,0.9774
+Logistic regression (customer + economy),0.9647,0.9801
+Logistic regression (customer + economy),0.9698,0.9828
+Logistic regression (customer + economy),0.9748,0.9841
+Logistic regression (customer + economy),0.9798,0.9878
+Logistic regression (customer + economy),0.9849,0.99
+Logistic regression (customer + economy),0.9899,0.9928
+Logistic regression (customer + economy),0.995,0.9968
+Logistic regression (customer + economy),1.0,1.0
+Gradient boosting (customer + economy),0.0002,0.0005
+Gradient boosting (customer + economy),0.005,0.0082
+Gradient boosting (customer + economy),0.0101,0.0154
+Gradient boosting (customer + economy),0.0151,0.0236
+Gradient boosting (customer + economy),0.0202,0.0303
+Gradient boosting (customer + economy),0.0252,0.0362
+Gradient boosting (customer + economy),0.0302,0.0444
+Gradient boosting (customer + economy),0.0353,0.0507
+Gradient boosting (customer + economy),0.0403,0.0589
+Gradient boosting (customer + economy),0.0453,0.067
+Gradient boosting (customer + economy),0.0504,0.0743
+Gradient boosting (customer + economy),0.0554,0.082
+Gradient boosting (customer + economy),0.0605,0.0906
+Gradient boosting (customer + economy),0.0655,0.0987
+Gradient boosting (customer + economy),0.0705,0.106
+Gradient boosting (customer + economy),0.0754,0.1114
+Gradient boosting (customer + economy),0.0804,0.1196
+Gradient boosting (customer + economy),0.0854,0.1259
+Gradient boosting (customer + economy),0.0905,0.1313
+Gradient boosting (customer + economy),0.0955,0.1404
+Gradient boosting (customer + economy),0.1006,0.1499
+Gradient boosting (customer + economy),0.1056,0.1572
+Gradient boosting (customer + economy),0.1106,0.1653
+Gradient boosting (customer + economy),0.1157,0.1739
+Gradient boosting (customer + economy),0.1207,0.1825
+Gradient boosting (customer + economy),0.1258,0.1889
+Gradient boosting (customer + economy),0.1308,0.197
+Gradient boosting (customer + economy),0.1358,0.2029
+Gradient boosting (customer + economy),0.1409,0.2101
+Gradient boosting (customer + economy),0.1457,0.2183
+Gradient boosting (customer + economy),0.1507,0.2274
+Gradient boosting (customer + economy),0.1558,0.2337
+Gradient boosting (customer + economy),0.1608,0.2414
+Gradient boosting (customer + economy),0.1659,0.2468
+Gradient boosting (customer + economy),0.1709,0.2527
+Gradient boosting (customer + economy),0.1759,0.2582
+Gradient boosting (customer + economy),0.181,0.2649
+Gradient boosting (customer + economy),0.186,0.2704
+Gradient boosting (customer + economy),0.1911,0.2772
+Gradient boosting (customer + economy),0.1961,0.2822
+Gradient boosting (customer + economy),0.2011,0.2903
+Gradient boosting (customer + economy),0.2062,0.2962
+Gradient boosting (customer + economy),0.2112,0.3039
+Gradient boosting (customer + economy),0.216,0.308
+Gradient boosting (customer + economy),0.2211,0.313
+Gradient boosting (customer + economy),0.2261,0.3184
+Gradient boosting (customer + economy),0.2312,0.3234
+Gradient boosting (customer + economy),0.2362,0.3315
+Gradient boosting (customer + economy),0.2412,0.3388
+Gradient boosting (customer + economy),0.2463,0.3474
+Gradient boosting (customer + economy),0.2513,0.3551
+Gradient boosting (customer + economy),0.2563,0.3596
+Gradient boosting (customer + economy),0.2614,0.3673
+Gradient boosting (customer + economy),0.2664,0.3727
+Gradient boosting (customer + economy),0.2715,0.38
+Gradient boosting (customer + economy),0.2765,0.389
+Gradient boosting (customer + economy),0.2815,0.3963
+Gradient boosting (customer + economy),0.2864,0.4013
+Gradient boosting (customer + economy),0.2914,0.4053
+Gradient boosting (customer + economy),0.2965,0.4094
+Gradient boosting (customer + economy),0.3015,0.4135
+Gradient boosting (customer + economy),0.3065,0.4198
+Gradient boosting (customer + economy),0.3116,0.4266
+Gradient boosting (customer + economy),0.3166,0.4321
+Gradient boosting (customer + economy),0.3216,0.4366
+Gradient boosting (customer + economy),0.3267,0.4402
+Gradient boosting (customer + economy),0.3317,0.447
+Gradient boosting (customer + economy),0.3368,0.4524
+Gradient boosting (customer + economy),0.3418,0.457
+Gradient boosting (customer + economy),0.3468,0.4624
+Gradient boosting (customer + economy),0.3519,0.4678
+Gradient boosting (customer + economy),0.3569,0.4728
+Gradient boosting (customer + economy),0.3617,0.4778
+Gradient boosting (customer + economy),0.3668,0.4805
+Gradient boosting (customer + economy),0.3718,0.4828
+Gradient boosting (customer + economy),0.3769,0.4878
+Gradient boosting (customer + economy),0.3819,0.49
+Gradient boosting (customer + economy),0.3869,0.4955
+Gradient boosting (customer + economy),0.392,0.4991
+Gradient boosting (customer + economy),0.397,0.5036
+Gradient boosting (customer + economy),0.4021,0.5095
+Gradient boosting (customer + economy),0.4071,0.5145
+Gradient boosting (customer + economy),0.4121,0.5186
+Gradient boosting (customer + economy),0.4172,0.524
+Gradient boosting (customer + economy),0.4222,0.5272
+Gradient boosting (customer + economy),0.4272,0.5322
+Gradient boosting (customer + economy),0.4321,0.5362
+Gradient boosting (customer + economy),0.4371,0.5408
+Gradient boosting (customer + economy),0.4422,0.5444
+Gradient boosting (customer + economy),0.4472,0.548
+Gradient boosting (customer + economy),0.4522,0.5525
+Gradient boosting (customer + economy),0.4573,0.5571
+Gradient boosting (customer + economy),0.4623,0.5607
+Gradient boosting (customer + economy),0.4674,0.5625
+Gradient boosting (customer + economy),0.4724,0.5657
+Gradient boosting (customer + economy),0.4774,0.5693
+Gradient boosting (customer + economy),0.4825,0.5734
+Gradient boosting (customer + economy),0.4875,0.5774
+Gradient boosting (customer + economy),0.4925,0.5815
+Gradient boosting (customer + economy),0.4976,0.5856
+Gradient boosting (customer + economy),0.5024,0.5888
+Gradient boosting (customer + economy),0.5075,0.5933
+Gradient boosting (customer + economy),0.5125,0.5992
+Gradient boosting (customer + economy),0.5175,0.6037
+Gradient boosting (customer + economy),0.5226,0.6078
+Gradient boosting (customer + economy),0.5276,0.6123
+Gradient boosting (customer + economy),0.5326,0.6155
+Gradient boosting (customer + economy),0.5377,0.6191
+Gradient boosting (customer + economy),0.5427,0.6245
+Gradient boosting (customer + economy),0.5478,0.6282
+Gradient boosting (customer + economy),0.5528,0.6309
+Gradient boosting (customer + economy),0.5578,0.6354
+Gradient boosting (customer + economy),0.5629,0.6386
+Gradient boosting (customer + economy),0.5679,0.6449
+Gradient boosting (customer + economy),0.5728,0.649
+Gradient boosting (customer + economy),0.5778,0.654
+Gradient boosting (customer + economy),0.5828,0.6581
+Gradient boosting (customer + economy),0.5879,0.663
+Gradient boosting (customer + economy),0.5929,0.6671
+Gradient boosting (customer + economy),0.5979,0.6712
+Gradient boosting (customer + economy),0.603,0.6744
+Gradient boosting (customer + economy),0.608,0.6807
+Gradient boosting (customer + economy),0.6131,0.6857
+Gradient boosting (customer + economy),0.6181,0.6893
+Gradient boosting (customer + economy),0.6231,0.6943
+Gradient boosting (customer + economy),0.6282,0.6984
+Gradient boosting (customer + economy),0.6332,0.7015
+Gradient boosting (customer + economy),0.6383,0.7065
+Gradient boosting (customer + economy),0.6431,0.712
+Gradient boosting (customer + economy),0.6481,0.716
+Gradient boosting (customer + economy),0.6532,0.721
+Gradient boosting (customer + economy),0.6582,0.726
+Gradient boosting (customer + economy),0.6632,0.7314
+Gradient boosting (customer + economy),0.6683,0.7355
+Gradient boosting (customer + economy),0.6733,0.7414
+Gradient boosting (customer + economy),0.6784,0.745
+Gradient boosting (customer + economy),0.6834,0.7491
+Gradient boosting (customer + economy),0.6884,0.7536
+Gradient boosting (customer + economy),0.6935,0.7591
+Gradient boosting (customer + economy),0.6985,0.7659
+Gradient boosting (customer + economy),0.7035,0.7704
+Gradient boosting (customer + economy),0.7086,0.7736
+Gradient boosting (customer + economy),0.7136,0.7776
+Gradient boosting (customer + economy),0.7185,0.7812
+Gradient boosting (customer + economy),0.7235,0.7858
+Gradient boosting (customer + economy),0.7285,0.7889
+Gradient boosting (customer + economy),0.7336,0.7939
+Gradient boosting (customer + economy),0.7386,0.7971
+Gradient boosting (customer + economy),0.7437,0.7989
+Gradient boosting (customer + economy),0.7487,0.8021
+Gradient boosting (customer + economy),0.7537,0.8062
+Gradient boosting (customer + economy),0.7588,0.8116
+Gradient boosting (customer + economy),0.7638,0.8152
+Gradient boosting (customer + economy),0.7688,0.8188
+Gradient boosting (customer + economy),0.7739,0.822
+Gradient boosting (customer + economy),0.7789,0.8252
+Gradient boosting (customer + economy),0.784,0.8306
+Gradient boosting (customer + economy),0.7888,0.8361
+Gradient boosting (customer + economy),0.7938,0.8383
+Gradient boosting (customer + economy),0.7989,0.8428
+Gradient boosting (customer + economy),0.8039,0.8474
+Gradient boosting (customer + economy),0.8089,0.8528
+Gradient boosting (customer + economy),0.814,0.8569
+Gradient boosting (customer + economy),0.819,0.8637
+Gradient boosting (customer + economy),0.8241,0.8682
+Gradient boosting (customer + economy),0.8291,0.8718
+Gradient boosting (customer + economy),0.8341,0.8755
+Gradient boosting (customer + economy),0.8392,0.88
+Gradient boosting (customer + economy),0.8442,0.8841
+Gradient boosting (customer + economy),0.8493,0.889
+Gradient boosting (customer + economy),0.8543,0.8931
+Gradient boosting (customer + economy),0.8591,0.8976
+Gradient boosting (customer + economy),0.8642,0.9035
+Gradient boosting (customer + economy),0.8692,0.9085
+Gradient boosting (customer + economy),0.8742,0.9135
+Gradient boosting (customer + economy),0.8793,0.9176
+Gradient boosting (customer + economy),0.8843,0.923
+Gradient boosting (customer + economy),0.8894,0.9289
+Gradient boosting (customer + economy),0.8944,0.9361
+Gradient boosting (customer + economy),0.8994,0.9407
+Gradient boosting (customer + economy),0.9045,0.9438
+Gradient boosting (customer + economy),0.9095,0.9475
+Gradient boosting (customer + economy),0.9146,0.952
+Gradient boosting (customer + economy),0.9196,0.9561
+Gradient boosting (customer + economy),0.9246,0.9592
+Gradient boosting (customer + economy),0.9295,0.9638
+Gradient boosting (customer + economy),0.9345,0.966
+Gradient boosting (customer + economy),0.9395,0.9706
+Gradient boosting (customer + economy),0.9446,0.9737
+Gradient boosting (customer + economy),0.9496,0.9746
+Gradient boosting (customer + economy),0.9547,0.9764
+Gradient boosting (customer + economy),0.9597,0.9792
+Gradient boosting (customer + economy),0.9647,0.981
+Gradient boosting (customer + economy),0.9698,0.9841
+Gradient boosting (customer + economy),0.9748,0.9878
+Gradient boosting (customer + economy),0.9798,0.9882
+Gradient boosting (customer + economy),0.9849,0.99
+Gradient boosting (customer + economy),0.9899,0.9937
+Gradient boosting (customer + economy),0.995,0.9973
+Gradient boosting (customer + economy),1.0,1.0

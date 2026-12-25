@@ -1,0 +1,80 @@
+group,tickets,sla_rate,ci_low,ci_high,median_res_hours,ping_pong_rate,scorecard,team,scorecard_sort
+Group 10,175.0,0.4514285714285714,0.3795299624933078,0.5254138537105284,167.25,0.1828571428571428,Below resolver average,Resolver groups,4
+Group 11,,,,,,,Too few tickets to score,Resolver groups,5
+Group 12,113.0,0.079646017699115,0.0424656959683278,0.1444677250050241,331.76666666666665,0.1150442477876106,Below resolver average,Resolver groups,4
+Group 13,,,,,,,Too few tickets to score,Resolver groups,5
+Group 14,,,,,,,Too few tickets to score,Resolver groups,5
+Group 15,,,,,,,Too few tickets to score,Resolver groups,5
+Group 16,,,,,,,Too few tickets to score,Resolver groups,5
+Group 17,,,,,,,Too few tickets to score,Resolver groups,5
+Group 18,,,,,,,Too few tickets to score,Resolver groups,5
+Group 19,,,,,,,Too few tickets to score,Resolver groups,5
+Group 2,,,,,,,Too few tickets to score,Resolver groups,5
+Group 20,256.0,0.4921875,0.4315147730833839,0.5530912330372681,70.78333333333333,0.25390625,Below resolver average,Resolver groups,4
+Group 21,,,,,,,Too few tickets to score,Resolver groups,5
+Group 22,150.0,0.6266666666666667,0.5470043657114055,0.7000029457050124,27.616666666666667,0.06,In line,Resolver groups,3
+Group 23,505.0,0.7386138613861386,0.698591780649539,0.7750330173229538,15.233333333333333,0.1623762376237623,Above resolver average,Resolver groups,2
+Group 24,663.0,0.77526395173454,0.7419570136993429,0.8053993599882016,22.73333333333333,0.0874811463046757,Above resolver average,Resolver groups,2
+Group 25,791.0,0.549936788874842,0.5151079104884232,0.5842829618564566,96.9,0.0872313527180783,Below resolver average,Resolver groups,4
+Group 26,,,,,,,Too few tickets to score,Resolver groups,5
+Group 27,306.0,0.7320261437908496,0.6797486172339745,0.778550074742829,26.008333333333333,0.088235294117647,Above resolver average,Resolver groups,2
+Group 28,292.0,0.6917808219178082,0.6366128355424807,0.7419681348146292,44.16666666666667,0.1541095890410959,Above resolver average,Resolver groups,2
+Group 29,170.0,0.4941176470588235,0.4199252194213575,0.5685700544371436,119.13333333333333,0.1352941176470588,Below resolver average,Resolver groups,4
+Group 3,55.0,0.1454545454545454,0.0755919901677177,0.2616116208829674,863.0333333333333,0.1272727272727272,Below resolver average,Resolver groups,4
+Group 30,153.0,0.7189542483660131,0.6430370953921563,0.7841454888201955,23.466666666666665,0.0980392156862745,Above resolver average,Resolver groups,2
+Group 31,111.0,0.3963963963963964,0.310331194864844,0.4893929469095652,74.41666666666667,0.1171171171171171,Below resolver average,Resolver groups,4
+Group 32,,,,,,,Too few tickets to score,Resolver groups,5
+Group 33,111.0,0.5405405405405406,0.4480269392157108,0.630341874872564,74.7,0.1441441441441441,In line,Resolver groups,3
+Group 34,,,,,,,Too few tickets to score,Resolver groups,5
+Group 35,,,,,,,Too few tickets to score,Resolver groups,5
+Group 36,,,,,,,Too few tickets to score,Resolver groups,5
+Group 37,116.0,0.3448275862068966,0.2645561947174846,0.4350472818716131,157.36666666666667,0.0862068965517241,Below resolver average,Resolver groups,4
+Group 38,,,,,,,Too few tickets to score,Resolver groups,5
+Group 39,831.0,0.8050541516245487,0.7767403208087442,0.830560513265648,8.033333333333333,0.1456077015643802,Above resolver average,Resolver groups,2
+Group 4,,,,,,,Too few tickets to score,Resolver groups,5
+Group 41,,,,,,,Too few tickets to score,Resolver groups,5
+Group 43,,,,,,,Too few tickets to score,Resolver groups,5
+Group 44,,,,,,,Too few tickets to score,Resolver groups,5
+Group 45,,,,,,,Too few tickets to score,Resolver groups,5
+Group 46,104.0,0.8653846153846154,0.7866477402039115,0.9180895782335003,1.7666666666666666,0.0096153846153846,Above resolver average,Resolver groups,2
+Group 47,,,,,,,Too few tickets to score,Resolver groups,5
+Group 48,105.0,0.7428571428571429,0.6517287582972721,0.81684208226369,42.083333333333336,0.0285714285714285,Above resolver average,Resolver groups,2
+Group 49,75.0,0.8666666666666667,0.7716663173307007,0.9259349490058528,4.95,0.0533333333333333,Above resolver average,Resolver groups,2
+Group 5,92.0,0.6413043478260869,0.5394508158914832,0.7318301310042279,25.241666666666667,0.0326086956521739,In line,Resolver groups,3
+Group 50,,,,,,,Too few tickets to score,Resolver groups,5
+Group 51,,,,,,,Too few tickets to score,Resolver groups,5
+Group 53,64.0,0.546875,0.4257338252067977,0.6627074851396563,32.475,0.09375,In line,Resolver groups,3
+Group 54,116.0,0.4310344827586206,0.3445528576479731,0.5219375763916257,124.96666666666668,0.3362068965517241,Below resolver average,Resolver groups,4
+Group 55,172.0,0.7383720930232558,0.6679916719641028,0.7983371148531235,4.966666666666667,0.1046511627906976,Above resolver average,Resolver groups,2
+Group 56,123.0,0.7073170731707317,0.6216067635828231,0.7804695268455537,26.4,0.2520325203252032,In line,Resolver groups,3
+Group 57,187.0,0.3957219251336898,0.3284094766755328,0.4672325636343367,154.75,0.1122994652406417,Below resolver average,Resolver groups,4
+Group 58,85.0,0.7294117647058823,0.6265784025645939,0.8124051366782833,16.933333333333334,0.0588235294117647,In line,Resolver groups,3
+Group 59,,,,,,,Too few tickets to score,Resolver groups,5
+Group 6,168.0,0.5595238095238095,0.4839541120643286,0.6324321413225114,88.5,0.2023809523809523,In line,Resolver groups,3
+Group 60,,,,,,,Too few tickets to score,Resolver groups,5
+Group 61,,,,,,,Too few tickets to score,Resolver groups,5
+Group 62,,,,,,,Too few tickets to score,Resolver groups,5
+Group 63,,,,,,,Too few tickets to score,Resolver groups,5
+Group 64,461.0,0.9869848156182212,0.9718986115205388,0.9940218224509472,0.0333333333333333,0.0,Above resolver average,Resolver groups,2
+Group 65,204.0,0.5,0.432023337611279,0.567976662388721,77.10833333333333,0.0735294117647058,Below resolver average,Resolver groups,4
+Group 66,223.0,0.3273542600896861,0.2691424492977536,0.3914136391798448,208.61666666666667,0.0672645739910313,Below resolver average,Resolver groups,4
+Group 67,,,,,,,Too few tickets to score,Resolver groups,5
+Group 68,,,,,,,Too few tickets to score,Resolver groups,5
+Group 69,,,,,,,Too few tickets to score,Resolver groups,5
+Group 7,,,,,,,Too few tickets to score,Resolver groups,5
+Group 70,7605.0,0.9112426035502958,0.9046413764679568,0.9174285691069386,0.2833333333333333,0.0523339907955292,Service desk (L1),Service desk (L1),1
+Group 71,,,,,,,Too few tickets to score,Resolver groups,5
+Group 72,261.0,0.4980842911877394,0.4378935930149883,0.5583305651233101,52.86666666666667,0.2375478927203065,Below resolver average,Resolver groups,4
+Group 73,366.0,0.7240437158469946,0.676100599373161,0.767332481167265,28.85,0.0765027322404371,Above resolver average,Resolver groups,2
+Group 74,61.0,0.4426229508196721,0.3250760803392044,0.5669685329954449,126.93333333333334,0.081967213114754,Below resolver average,Resolver groups,4
+Group 75,,,,,,,Too few tickets to score,Resolver groups,5
+Group 76,137.0,0.4452554744525547,0.3646542761066355,0.5288430996687038,117.11666666666666,0.0656934306569343,Below resolver average,Resolver groups,4
+Group 77,,,,,,,Too few tickets to score,Resolver groups,5
+Group 78,,,,,,,Too few tickets to score,Resolver groups,5
+Group 79,,,,,,,Too few tickets to score,Resolver groups,5
+Group 8,,,,,,,Too few tickets to score,Resolver groups,5
+Group 80,,,,,,,Too few tickets to score,Resolver groups,5
+Group 81,,,,,,,Too few tickets to score,Resolver groups,5
+Group 82,,,,,,,Too few tickets to score,Resolver groups,5
+Group 9,60.0,0.0333333333333333,0.0091891264901502,0.1136398752892537,4551.299999999999,0.2333333333333333,Below resolver average,Resolver groups,4
+Unassigned,,,,,,,Too few tickets to score,Resolver groups,5

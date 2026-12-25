@@ -1,0 +1,488 @@
+{
+  "headline": {
+    "participants": 71,
+    "participants_with_valid_days": 70,
+    "raw_rows": 7410,
+    "first_date": "2021-04-08",
+    "last_date": "2022-01-22",
+    "valid_days": 4216,
+    "rounds": {
+      "Round 1 (May-Jun 2021)": 41,
+      "Round 2 (Oct-Nov 2021)": 29,
+      "Never wore it": 1
+    },
+    "median_steps_valid_day": 7953.0,
+    "median_sleep_hours": 6.7333,
+    "median_resting_hr": 66.4379,
+    "ema_answered_share_raw_rows": 0.309
+  },
+  "wear_bands": {
+    "No heart-rate signal": {
+      "share": 0.3511,
+      "median_calories": 1612.8,
+      "median_steps": 2232.0,
+      "share_with_steps": 0.02,
+      "median_sedentary": 1440.0
+    },
+    "Under 5 h": {
+      "share": 0.0409,
+      "median_calories": 1801.66,
+      "median_steps": 272.0,
+      "share_with_steps": 0.7657,
+      "median_sedentary": 1434.0
+    },
+    "5-10 h": {
+      "share": 0.039,
+      "median_calories": 2110.51,
+      "median_steps": 4214.0,
+      "share_with_steps": 0.9792,
+      "median_sedentary": 1288.0
+    },
+    "10-20 h": {
+      "share": 0.1548,
+      "median_calories": 2317.4,
+      "median_steps": 6605.0,
+      "share_with_steps": 0.9965,
+      "median_sedentary": 1100.0
+    },
+    "20 h+": {
+      "share": 0.4142,
+      "median_calories": 2387.65,
+      "median_steps": 8389.0,
+      "share_with_steps": 0.9993,
+      "median_sedentary": 701.0
+    }
+  },
+  "share_raw_rows_valid": 0.569,
+  "engagement": {
+    "window_days": 56,
+    "adherence_mean": 0.7689,
+    "adherence_median": 0.9107,
+    "week1_share": 0.9102,
+    "week8_share": 0.6367,
+    "dropped_out": 15,
+    "dropped_out_share": 0.2143,
+    "by_round": {
+      "Round 1 (May-Jun 2021)": {
+        "adherence": 0.7792,
+        "dropped_out": 0.2195
+      },
+      "Round 2 (Oct-Nov 2021)": {
+        "adherence": 0.7543,
+        "dropped_out": 0.2069
+      }
+    },
+    "tiers": {
+      "Consistent (80%+ of days)": 44,
+      "Low (under 50%)": 14,
+      "Partial (50-80%)": 12,
+      "Never wore it": 1
+    },
+    "late_starters": 8,
+    "dropout_median_last_day": 29.0
+  },
+  "engagement_forecast_scores": [
+    {
+      "model": "Linear decay",
+      "mae_daily_share": 0.0373,
+      "bias_daily_share": 0.0249,
+      "predicted_valid_days_per_person": 43.6341,
+      "actual_valid_days_per_person": 42.2414,
+      "error_valid_days_pct": 0.033,
+      "selected": true
+    },
+    {
+      "model": "Logistic on log(day) + weekend",
+      "mae_daily_share": 0.0399,
+      "bias_daily_share": 0.0318,
+      "predicted_valid_days_per_person": 44.022,
+      "actual_valid_days_per_person": 42.2414,
+      "error_valid_days_pct": 0.0422,
+      "selected": false
+    },
+    {
+      "model": "Round 1 curve (7-day smoothed)",
+      "mae_daily_share": 0.0461,
+      "bias_daily_share": 0.0246,
+      "predicted_valid_days_per_person": 43.6193,
+      "actual_valid_days_per_person": 42.2414,
+      "error_valid_days_pct": 0.0326,
+      "selected": false
+    },
+    {
+      "model": "Flat week-1 rate",
+      "mae_daily_share": 0.1668,
+      "bias_daily_share": 0.1621,
+      "predicted_valid_days_per_person": 51.3171,
+      "actual_valid_days_per_person": 42.2414,
+      "error_valid_days_pct": 0.2149,
+      "selected": false
+    }
+  ],
+  "engagement_forecast_summary": {
+    "model": "Linear decay",
+    "cohort": 100.0,
+    "days": 56.0,
+    "expected_valid_participant_days": 4305.7143,
+    "low": 4061.4286,
+    "high": 4537.2857,
+    "max_possible": 5600.0,
+    "week1_share": 0.9094,
+    "week8_share": 0.6284,
+    "week8_low": 0.5584,
+    "week8_high": 0.6975
+  },
+  "rhr_forecast_scores": [
+    {
+      "model": "Yesterday's value",
+      "mae_bpm": 0.9995,
+      "within_3_bpm": 0.9933,
+      "bias_bpm": 0.002,
+      "days": 3573,
+      "participants": 68
+    },
+    {
+      "model": "Exponentially weighted (alpha 0.3)",
+      "mae_bpm": 1.3579,
+      "within_3_bpm": 0.9138,
+      "bias_bpm": -0.0009,
+      "days": 3573,
+      "participants": 68
+    },
+    {
+      "model": "Personal 28-day baseline",
+      "mae_bpm": 2.0891,
+      "within_3_bpm": 0.761,
+      "bias_bpm": -0.0306,
+      "days": 3573,
+      "participants": 68
+    },
+    {
+      "model": "Population average",
+      "mae_bpm": 5.8649,
+      "within_3_bpm": 0.3272,
+      "bias_bpm": -0.0812,
+      "days": 3573,
+      "participants": 68
+    }
+  ],
+  "resting_hr": {
+    "participants": 64,
+    "lowest_median": 47.1453,
+    "highest_median": 78.7145,
+    "between_person_sd": 6.7182,
+    "within_person_sd": 2.5863,
+    "icc": 0.8709,
+    "day_to_day_change_sd": 1.2844
+  },
+  "short_sleep_effects": {
+    "Feel tired (check-ins)": {
+      "effect": 0.0853,
+      "low": 0.0179,
+      "high": 0.1651,
+      "participants": 36,
+      "days_x1": 487,
+      "days_x0": 964
+    },
+    "Feel rested (check-ins)": {
+      "effect": -0.0649,
+      "low": -0.1364,
+      "high": 0.006,
+      "participants": 36,
+      "days_x1": 487,
+      "days_x0": 964
+    },
+    "Stress score (1-100, higher = calmer)": {
+      "effect": -2.7615,
+      "low": -3.5208,
+      "high": -2.013,
+      "participants": 28,
+      "days_x1": 482,
+      "days_x0": 874
+    },
+    "Steps": {
+      "effect": 0.077,
+      "low": 0.0244,
+      "high": 0.1302,
+      "participants": 52,
+      "days_x1": 950,
+      "days_x0": 2102
+    },
+    "Resting heart rate (bpm)": {
+      "effect": 0.5362,
+      "low": 0.2848,
+      "high": 0.8123,
+      "participants": 52,
+      "days_x1": 950,
+      "days_x0": 2102
+    }
+  },
+  "short_sleep_share": 0.292,
+  "raised_rhr_effects": {
+    "tired": {
+      "effect": 0.0079,
+      "low": -0.0961,
+      "high": 0.1148,
+      "participants": 22,
+      "days_x1": 135,
+      "days_x0": 833
+    },
+    "stress": {
+      "effect": -1.1087,
+      "low": -2.9693,
+      "high": 0.4136,
+      "participants": 19,
+      "days_x1": 126,
+      "days_x0": 879
+    }
+  },
+  "day_status_validation": [
+    {
+      "day_status": "Normal",
+      "days": 2785,
+      "stress_score": 76.5465,
+      "stress_days": 979,
+      "tired_share": 0.3696,
+      "tense_share": 0.213,
+      "rested_share": 0.4088,
+      "mood_days": 1277,
+      "steps": 7530.0
+    },
+    {
+      "day_status": "Short night",
+      "days": 868,
+      "stress_score": 76.052,
+      "stress_days": 442,
+      "tired_share": 0.4415,
+      "tense_share": 0.2539,
+      "rested_share": 0.3598,
+      "mood_days": 453,
+      "steps": 8874.0
+    },
+    {
+      "day_status": "Raised resting heart rate",
+      "days": 246,
+      "stress_score": 75.6145,
+      "stress_days": 83,
+      "tired_share": 0.3333,
+      "tense_share": 0.1532,
+      "rested_share": 0.4144,
+      "mood_days": 111,
+      "steps": 8365.0
+    },
+    {
+      "day_status": "Raised heart rate + short night",
+      "days": 99,
+      "stress_score": 72.6531,
+      "stress_days": 49,
+      "tired_share": 0.4906,
+      "tense_share": 0.1887,
+      "rested_share": 0.283,
+      "mood_days": 53,
+      "steps": 9615.0
+    }
+  ],
+  "day_status_counts": {
+    "Normal": 2785,
+    "Not worn": 2692,
+    "Short night": 868,
+    "Raised resting heart rate": 246,
+    "No baseline yet": 218,
+    "Raised heart rate + short night": 99
+  },
+  "hourly": {
+    "wear_share_night_0_6": 0.853,
+    "wear_share_day_9_21": 0.9491,
+    "lowest_wear_hour": 4,
+    "lowest_wear_share": 0.8421,
+    "weekday_peak_hour": 19,
+    "weekend_peak_hour": 13,
+    "steps_weekday_mean": 8618.5312,
+    "steps_weekend_mean": 9618.0157,
+    "sleep_tracked_share_valid_days": 0.7941
+  },
+  "fading_model_scores": [
+    {
+      "model": "Valid days in the last week (rule)",
+      "auc": 0.7624,
+      "auc_low": 0.6827,
+      "auc_high": 0.8268,
+      "avg_precision": 0.1619,
+      "top_decile_fade_rate": 0.163,
+      "top_decile_share_of_fades": 0.2543,
+      "rows": 2702,
+      "fades": 173,
+      "participants": 70,
+      "base_rate": 0.064,
+      "selected": false
+    },
+    {
+      "model": "Logistic regression",
+      "auc": 0.7694,
+      "auc_low": 0.6796,
+      "auc_high": 0.846,
+      "avg_precision": 0.2585,
+      "top_decile_fade_rate": 0.2481,
+      "top_decile_share_of_fades": 0.3873,
+      "rows": 2702,
+      "fades": 173,
+      "participants": 70,
+      "base_rate": 0.064,
+      "selected": true
+    },
+    {
+      "model": "Gradient boosting",
+      "auc": 0.7208,
+      "auc_low": 0.6282,
+      "auc_high": 0.8003,
+      "avg_precision": 0.1658,
+      "top_decile_fade_rate": 0.2259,
+      "top_decile_share_of_fades": 0.3526,
+      "rows": 2702,
+      "fades": 173,
+      "participants": 70,
+      "base_rate": 0.064,
+      "selected": false
+    }
+  ],
+  "fading_model_coefficients": [
+    {
+      "feature": "hours_worn_last7",
+      "coef_per_sd": -0.5705
+    },
+    {
+      "feature": "ema_last7",
+      "coef_per_sd": -0.4461
+    },
+    {
+      "feature": "steps_vs_baseline missing",
+      "coef_per_sd": -0.4069
+    },
+    {
+      "feature": "hours_worn",
+      "coef_per_sd": -0.3561
+    },
+    {
+      "feature": "valid_last14",
+      "coef_per_sd": -0.2438
+    },
+    {
+      "feature": "valid_last7",
+      "coef_per_sd": -0.0837
+    },
+    {
+      "feature": "sleep_tracked_last7",
+      "coef_per_sd": -0.0218
+    },
+    {
+      "feature": "steps_vs_baseline",
+      "coef_per_sd": -0.0092
+    },
+    {
+      "feature": "weekend",
+      "coef_per_sd": 0.0454
+    },
+    {
+      "feature": "study_day",
+      "coef_per_sd": 0.0798
+    },
+    {
+      "feature": "steps_valid",
+      "coef_per_sd": 0.0955
+    }
+  ],
+  "fading_tier_validation": [
+    {
+      "fading_tier": "High",
+      "days": 271,
+      "fade_rate": 0.2472,
+      "avg_risk": 0.3268,
+      "cut_off": 0.1729
+    },
+    {
+      "fading_tier": "Medium",
+      "days": 540,
+      "fade_rate": 0.1019,
+      "avg_risk": 0.089,
+      "cut_off": 0.0471
+    },
+    {
+      "fading_tier": "Low",
+      "days": 1891,
+      "fade_rate": 0.027,
+      "avg_risk": 0.0222,
+      "cut_off": 0.0
+    }
+  ],
+  "adherence_vs_personality": {
+    "extraversion": {
+      "rho": -0.1009,
+      "p": 0.4903,
+      "n": 49
+    },
+    "agreeableness": {
+      "rho": 0.2445,
+      "p": 0.0905,
+      "n": 49
+    },
+    "conscientiousness": {
+      "rho": 0.2116,
+      "p": 0.1445,
+      "n": 49
+    },
+    "stability": {
+      "rho": 0.0521,
+      "p": 0.7223,
+      "n": 49
+    },
+    "intellect": {
+      "rho": 0.29,
+      "p": 0.0433,
+      "n": 49
+    }
+  },
+  "adherence_by_survey_response": [
+    {
+      "answered_surveys": false,
+      "mean": 0.6327,
+      "size": 14
+    },
+    {
+      "answered_surveys": true,
+      "mean": 0.8029,
+      "size": 57
+    }
+  ],
+  "adherence_by_age": [
+    {
+      "age": "<30",
+      "mean": 0.7093,
+      "size": 37
+    },
+    {
+      "age": ">=30",
+      "mean": 0.8197,
+      "size": 31
+    }
+  ],
+  "adherence_by_gender": [
+    {
+      "gender": "FEMALE",
+      "mean": 0.8062,
+      "size": 27
+    },
+    {
+      "gender": "MALE",
+      "mean": 0.7339,
+      "size": 42
+    }
+  ],
+  "activity_bands_valid_days": {
+    "Active (10k+)": 0.3392,
+    "Sedentary (<5k)": 0.2407,
+    "Low active (5-7.5k)": 0.2225,
+    "Somewhat active (7.5-10k)": 0.1962,
+    "Not a valid day": 0.0014
+  },
+  "share_valid_days_10k": 0.3392
+}

@@ -1,0 +1,1126 @@
+{
+  "headline": {
+    "cities": 26,
+    "city_days": 29531,
+    "valid_aqi_days": 23901,
+    "valid_share": 0.8094,
+    "date_min": "2015-01-01",
+    "date_max": "2020-07-01"
+  },
+  "method_check": {
+    "median_abs_diff_vs_published": 11.0,
+    "corr_vs_published": 0.9544
+  },
+  "dominant_pollutant_share": {
+    "PM2.5": 0.4056,
+    "PM10": 0.3221,
+    "CO": 0.1529,
+    "O3": 0.0994,
+    "NO2": 0.0161,
+    "SO2": 0.0034,
+    "NH3": 0.0005
+  },
+  "ahmedabad_fix": {
+    "poor_share_published": 0.8229,
+    "poor_share_corrected": 0.2343,
+    "poor_share_if_co_kept": 0.8014,
+    "rank_published": 1,
+    "rank_corrected": 9,
+    "cities_ranked": 19,
+    "median_aqi_published": 385.0,
+    "median_aqi_corrected": 132.0,
+    "dominant_after_fix": {
+      "PM2.5": 0.6029,
+      "O3": 0.1295,
+      "NO2": 0.1239,
+      "PM10": 0.0977,
+      "SO2": 0.0445,
+      "CO": 0.0016
+    },
+    "co_set_aqi_share_if_kept": 0.884
+  },
+  "poor_share_ranking": [
+    {
+      "City": "Delhi",
+      "published": 0.6546,
+      "corrected": 0.566,
+      "days": 1986,
+      "rank_published": 2,
+      "rank_corrected": 1
+    },
+    {
+      "City": "Patna",
+      "published": 0.5244,
+      "corrected": 0.5086,
+      "days": 1333,
+      "rank_published": 3,
+      "rank_corrected": 2
+    },
+    {
+      "City": "Gurugram",
+      "published": 0.5116,
+      "corrected": 0.5073,
+      "days": 1376,
+      "rank_published": 4,
+      "rank_corrected": 3
+    },
+    {
+      "City": "Lucknow",
+      "published": 0.4955,
+      "corrected": 0.4885,
+      "days": 1873,
+      "rank_published": 5,
+      "rank_corrected": 4
+    },
+    {
+      "City": "Talcher",
+      "published": 0.3098,
+      "corrected": 0.3115,
+      "days": 610,
+      "rank_published": 6,
+      "rank_corrected": 5
+    },
+    {
+      "City": "Guwahati",
+      "published": 0.2705,
+      "corrected": 0.2664,
+      "days": 488,
+      "rank_published": 7,
+      "rank_corrected": 6
+    },
+    {
+      "City": "Kolkata",
+      "published": 0.264,
+      "corrected": 0.248,
+      "days": 750,
+      "rank_published": 8,
+      "rank_corrected": 7
+    },
+    {
+      "City": "Brajrajnagar",
+      "published": 0.2407,
+      "corrected": 0.2357,
+      "days": 594,
+      "rank_published": 9,
+      "rank_corrected": 8
+    },
+    {
+      "City": "Ahmedabad",
+      "published": 0.8229,
+      "corrected": 0.2343,
+      "days": 1259,
+      "rank_published": 1,
+      "rank_corrected": 9
+    },
+    {
+      "City": "Jorapokhar",
+      "published": 0.2262,
+      "corrected": 0.211,
+      "days": 725,
+      "rank_published": 10,
+      "rank_corrected": 10
+    },
+    {
+      "City": "Amritsar",
+      "published": 0.1086,
+      "corrected": 0.1142,
+      "days": 1068,
+      "rank_published": 12,
+      "rank_corrected": 11
+    },
+    {
+      "City": "Jaipur",
+      "published": 0.1129,
+      "corrected": 0.0971,
+      "days": 1081,
+      "rank_published": 11,
+      "rank_corrected": 12
+    },
+    {
+      "City": "Visakhapatnam",
+      "published": 0.0807,
+      "corrected": 0.0852,
+      "days": 1091,
+      "rank_published": 13,
+      "rank_corrected": 13
+    },
+    {
+      "City": "Chennai",
+      "published": 0.0661,
+      "corrected": 0.0715,
+      "days": 1860,
+      "rank_published": 14,
+      "rank_corrected": 14
+    },
+    {
+      "City": "Amaravati",
+      "published": 0.0651,
+      "corrected": 0.0651,
+      "days": 783,
+      "rank_published": 15,
+      "rank_corrected": 15
+    },
+    {
+      "City": "Mumbai",
+      "published": 0.0474,
+      "corrected": 0.0487,
+      "days": 760,
+      "rank_published": 16,
+      "rank_corrected": 16
+    },
+    {
+      "City": "Hyderabad",
+      "published": 0.0378,
+      "corrected": 0.0368,
+      "days": 1850,
+      "rank_published": 17,
+      "rank_corrected": 17
+    },
+    {
+      "City": "Bengaluru",
+      "published": 0.0211,
+      "corrected": 0.0248,
+      "days": 1897,
+      "rank_published": 18,
+      "rank_corrected": 18
+    },
+    {
+      "City": "Thiruvananthapuram",
+      "published": 0.0039,
+      "corrected": 0.0029,
+      "days": 1026,
+      "rank_published": 19,
+      "rank_corrected": 19
+    }
+  ],
+  "monthly_pm25_2018_19": {
+    "Delhi": {
+      "1": 179.7,
+      "2": 129.4,
+      "3": 89.5,
+      "4": 86.1,
+      "5": 84.3,
+      "6": 65.3,
+      "7": 39.8,
+      "8": 35.6,
+      "9": 37.2,
+      "10": 119.0,
+      "11": 185.2,
+      "12": 222.2
+    },
+    "Lucknow": {
+      "1": 199.4,
+      "2": 134.5,
+      "3": 102.0,
+      "4": 85.3,
+      "5": 86.8,
+      "6": 78.0,
+      "7": 36.2,
+      "8": 33.7,
+      "9": 35.6,
+      "10": 109.4,
+      "11": 182.3,
+      "12": 165.7
+    },
+    "Ahmedabad": {
+      "1": 84.2,
+      "2": 64.6,
+      "3": 75.8,
+      "4": 84.5,
+      "5": 51.2,
+      "6": 47.3,
+      "7": 43.3,
+      "8": 43.5,
+      "9": 27.2,
+      "10": 87.9,
+      "11": 73.0,
+      "12": 73.6
+    },
+    "Mumbai": {
+      "1": 69.4,
+      "2": 51.4,
+      "3": 29.1,
+      "4": 20.7,
+      "5": 17.1,
+      "6": 16.5,
+      "7": 14.1,
+      "8": 13.7,
+      "9": 18.9,
+      "10": 42.9,
+      "11": 57.7,
+      "12": 71.5
+    },
+    "Bengaluru": {
+      "1": 46.8,
+      "2": 35.4,
+      "3": 43.1,
+      "4": 46.5,
+      "5": 40.4,
+      "6": 23.7,
+      "7": 19.9,
+      "8": 18.3,
+      "9": 23.1,
+      "10": 31.7,
+      "11": 38.7,
+      "12": 43.2
+    },
+    "Chennai": {
+      "1": 70.3,
+      "2": 48.5,
+      "3": 49.1,
+      "4": 32.2,
+      "5": 40.8,
+      "6": 51.6,
+      "7": 45.9,
+      "8": 29.7,
+      "9": 36.3,
+      "10": 34.8,
+      "11": 46.9,
+      "12": 52.4
+    }
+  },
+  "season_ratio_winter_monsoon": {
+    "Chennai": 1.32,
+    "Coimbatore": 1.45,
+    "Jaipur": 1.63,
+    "Amritsar": 1.65,
+    "Ahmedabad": 1.88,
+    "Bengaluru": 2.0,
+    "Visakhapatnam": 2.23,
+    "Chandigarh": 2.49,
+    "Gurugram": 2.64,
+    "Jorapokhar": 2.64,
+    "Brajrajnagar": 2.9,
+    "Hyderabad": 3.41,
+    "Thiruvananthapuram": 3.7,
+    "Delhi": 3.99,
+    "Amaravati": 4.03,
+    "Lucknow": 4.12,
+    "Talcher": 4.28,
+    "Mumbai": 4.41,
+    "Patna": 4.44,
+    "Guwahati": 4.72,
+    "Bhopal": 5.14,
+    "Kolkata": 6.52
+  },
+  "ahmedabad_month_year_median_aqi": {
+    "2015": {
+      "1": null,
+      "2": 251.0,
+      "3": 259.0,
+      "4": 235.0,
+      "5": 127.5,
+      "6": 75.0,
+      "7": 80.0,
+      "8": 69.0,
+      "9": 78.0,
+      "10": 224.5,
+      "11": null,
+      "12": null
+    },
+    "2016": {
+      "1": null,
+      "2": null,
+      "3": null,
+      "4": null,
+      "5": null,
+      "6": null,
+      "7": 61.0,
+      "8": 74.0,
+      "9": 61.0,
+      "10": 185.0,
+      "11": null,
+      "12": null
+    },
+    "2017": {
+      "1": null,
+      "2": null,
+      "3": null,
+      "4": null,
+      "5": null,
+      "6": null,
+      "7": null,
+      "8": null,
+      "9": null,
+      "10": null,
+      "11": 227.5,
+      "12": 158.0
+    },
+    "2018": {
+      "1": 193.0,
+      "2": 200.0,
+      "3": 237.0,
+      "4": 169.5,
+      "5": 102.0,
+      "6": 90.0,
+      "7": 80.0,
+      "8": 80.5,
+      "9": 102.5,
+      "10": 231.0,
+      "11": 204.5,
+      "12": 205.0
+    },
+    "2019": {
+      "1": 176.5,
+      "2": 106.5,
+      "3": 123.0,
+      "4": 209.0,
+      "5": 132.0,
+      "6": 175.0,
+      "7": 137.0,
+      "8": 127.0,
+      "9": 120.0,
+      "10": 207.0,
+      "11": 151.5,
+      "12": 111.0
+    },
+    "2020": {
+      "1": 107.0,
+      "2": 137.5,
+      "3": 108.0,
+      "4": 97.0,
+      "5": 138.0,
+      "6": 88.0,
+      "7": null,
+      "8": null,
+      "9": null,
+      "10": null,
+      "11": null,
+      "12": null
+    }
+  },
+  "ahmedabad_by_year": [
+    {
+      "year": 2015,
+      "median_aqi": 118.0,
+      "valid": 249,
+      "pm25": 76.97
+    },
+    {
+      "year": 2016,
+      "median_aqi": 71.0,
+      "valid": 111,
+      "pm25": 59.05
+    },
+    {
+      "year": 2017,
+      "median_aqi": 188.5,
+      "valid": 60,
+      "pm25": 91.07
+    },
+    {
+      "year": 2018,
+      "median_aqi": 152.0,
+      "valid": 333,
+      "pm25": 74.82
+    },
+    {
+      "year": 2019,
+      "median_aqi": 140.0,
+      "valid": 340,
+      "pm25": 61.43
+    },
+    {
+      "year": 2020,
+      "median_aqi": 113.0,
+      "valid": 166,
+      "pm25": 42.4
+    }
+  ],
+  "lockdown_summary": [
+    {
+      "pollutant": "NO2",
+      "cities": 12,
+      "median_effect": -0.4425,
+      "q25": -0.5044,
+      "q75": -0.119,
+      "share_cities_down": 0.75,
+      "wilcoxon_p": 0.0771
+    },
+    {
+      "pollutant": "CO",
+      "cities": 10,
+      "median_effect": -0.278,
+      "q25": -0.3044,
+      "q75": -0.2257,
+      "share_cities_down": 0.8,
+      "wilcoxon_p": 0.0098
+    },
+    {
+      "pollutant": "PM10",
+      "cities": 10,
+      "median_effect": -0.1977,
+      "q25": -0.386,
+      "q75": 0.025,
+      "share_cities_down": 0.7,
+      "wilcoxon_p": 0.1602
+    },
+    {
+      "pollutant": "PM2.5",
+      "cities": 14,
+      "median_effect": -0.2556,
+      "q25": -0.3933,
+      "q75": 0.0226,
+      "share_cities_down": 0.6429,
+      "wilcoxon_p": 0.0295
+    },
+    {
+      "pollutant": "SO2",
+      "cities": 10,
+      "median_effect": -0.0725,
+      "q25": -0.1139,
+      "q75": 0.1615,
+      "share_cities_down": 0.6,
+      "wilcoxon_p": 1.0
+    },
+    {
+      "pollutant": "O3",
+      "cities": 12,
+      "median_effect": 0.0631,
+      "q25": -0.0986,
+      "q75": 0.6191,
+      "share_cities_down": 0.4167,
+      "wilcoxon_p": 0.1763
+    }
+  ],
+  "lockdown_ahmedabad": [
+    {
+      "City": "Ahmedabad",
+      "pollutant": "PM2.5",
+      "lockdown_effect": -0.4398,
+      "raw_change": -0.5834,
+      "lockdown_2020": 28.2542,
+      "lockdown_baseline": 67.8235
+    },
+    {
+      "City": "Ahmedabad",
+      "pollutant": "O3",
+      "lockdown_effect": 0.6046,
+      "raw_change": 0.2369,
+      "lockdown_2020": 51.8076,
+      "lockdown_baseline": 41.8838
+    }
+  ],
+  "diwali": {
+    "city_years": 56,
+    "peak_offset_days": 1,
+    "peak_ratio": 2.0928,
+    "ratio_day0": 1.4817,
+    "ratio_day1": 2.0928,
+    "ratio_day7": 1.4923,
+    "share_city_years_up_day1": 0.8036
+  },
+  "sunday_no2_vs_weekday": {
+    "Thiruvananthapuram": -0.2046,
+    "Patna": -0.1975,
+    "Bengaluru": -0.1479,
+    "Lucknow": -0.1121,
+    "Delhi": -0.0996,
+    "Amaravati": -0.0978,
+    "Chennai": -0.0878,
+    "Kolkata": -0.08,
+    "Guwahati": -0.0669,
+    "Hyderabad": -0.0526,
+    "Amritsar": -0.0515,
+    "Visakhapatnam": -0.0405,
+    "Gurugram": -0.0365,
+    "Jaipur": -0.0361,
+    "Ahmedabad": -0.029,
+    "Jorapokhar": -0.0095,
+    "Talcher": 0.0336,
+    "Mumbai": 0.0642,
+    "Brajrajnagar": 0.1427
+  },
+  "sunday_no2_median_city": -0.0526,
+  "forecast_scores": [
+    {
+      "horizon_days": 1,
+      "model": "Persistence",
+      "mae": 15.2117,
+      "bias": 0.0339,
+      "alert_precision": 0.854,
+      "alert_recall": 0.8505,
+      "alert_days_actual": 495,
+      "test_rows": 2339,
+      "mae_lockdown": 7.7714,
+      "skill_vs_persistence": 0.0,
+      "selected": false
+    },
+    {
+      "horizon_days": 1,
+      "model": "Climatology",
+      "mae": 27.3162,
+      "bias": 13.2637,
+      "alert_precision": 0.6395,
+      "alert_recall": 0.9354,
+      "alert_days_actual": 495,
+      "test_rows": 2339,
+      "mae_lockdown": 26.5774,
+      "skill_vs_persistence": -0.7957,
+      "selected": false
+    },
+    {
+      "horizon_days": 1,
+      "model": "Ridge (log)",
+      "mae": 14.9315,
+      "bias": 1.9743,
+      "alert_precision": 0.8111,
+      "alert_recall": 0.8848,
+      "alert_days_actual": 495,
+      "test_rows": 2339,
+      "mae_lockdown": 9.055,
+      "skill_vs_persistence": 0.0184,
+      "selected": true
+    },
+    {
+      "horizon_days": 1,
+      "model": "Gradient boosting",
+      "mae": 15.1091,
+      "bias": 2.36,
+      "alert_precision": 0.8081,
+      "alert_recall": 0.8848,
+      "alert_days_actual": 495,
+      "test_rows": 2339,
+      "mae_lockdown": 10.4237,
+      "skill_vs_persistence": 0.0067,
+      "selected": false
+    },
+    {
+      "horizon_days": 3,
+      "model": "Persistence",
+      "mae": 25.0155,
+      "bias": 0.1216,
+      "alert_precision": 0.7571,
+      "alert_recall": 0.7648,
+      "alert_days_actual": 489,
+      "test_rows": 2310,
+      "mae_lockdown": 10.8972,
+      "skill_vs_persistence": 0.0,
+      "selected": false
+    },
+    {
+      "horizon_days": 3,
+      "model": "Climatology",
+      "mae": 27.3332,
+      "bias": 13.4282,
+      "alert_precision": 0.6384,
+      "alert_recall": 0.9387,
+      "alert_days_actual": 489,
+      "test_rows": 2310,
+      "mae_lockdown": 26.6256,
+      "skill_vs_persistence": -0.0926,
+      "selected": false
+    },
+    {
+      "horizon_days": 3,
+      "model": "Ridge (log)",
+      "mae": 22.3271,
+      "bias": 6.3783,
+      "alert_precision": 0.7339,
+      "alert_recall": 0.908,
+      "alert_days_actual": 489,
+      "test_rows": 2310,
+      "mae_lockdown": 16.7437,
+      "skill_vs_persistence": 0.1075,
+      "selected": true
+    },
+    {
+      "horizon_days": 3,
+      "model": "Gradient boosting",
+      "mae": 23.5549,
+      "bias": 8.5521,
+      "alert_precision": 0.6947,
+      "alert_recall": 0.9121,
+      "alert_days_actual": 489,
+      "test_rows": 2310,
+      "mae_lockdown": 23.3967,
+      "skill_vs_persistence": 0.0584,
+      "selected": false
+    },
+    {
+      "horizon_days": 7,
+      "model": "Persistence",
+      "mae": 29.032,
+      "bias": -0.2908,
+      "alert_precision": 0.7382,
+      "alert_recall": 0.7352,
+      "alert_days_actual": 491,
+      "test_rows": 2275,
+      "mae_lockdown": 12.197,
+      "skill_vs_persistence": 0.0,
+      "selected": false
+    },
+    {
+      "horizon_days": 7,
+      "model": "Climatology",
+      "mae": 27.3514,
+      "bias": 13.091,
+      "alert_precision": 0.6399,
+      "alert_recall": 0.9409,
+      "alert_days_actual": 491,
+      "test_rows": 2275,
+      "mae_lockdown": 26.5525,
+      "skill_vs_persistence": 0.0579,
+      "selected": false
+    },
+    {
+      "horizon_days": 7,
+      "model": "Ridge (log)",
+      "mae": 25.5517,
+      "bias": 10.0251,
+      "alert_precision": 0.7132,
+      "alert_recall": 0.9267,
+      "alert_days_actual": 491,
+      "test_rows": 2275,
+      "mae_lockdown": 23.4332,
+      "skill_vs_persistence": 0.1199,
+      "selected": true
+    },
+    {
+      "horizon_days": 7,
+      "model": "Gradient boosting",
+      "mae": 26.7534,
+      "bias": 12.1114,
+      "alert_precision": 0.6436,
+      "alert_recall": 0.9267,
+      "alert_days_actual": 491,
+      "test_rows": 2275,
+      "mae_lockdown": 28.8384,
+      "skill_vs_persistence": 0.0785,
+      "selected": false
+    }
+  ],
+  "forecast_by_city": [
+    {
+      "City": "Ahmedabad",
+      "horizon_days": 1,
+      "test_days": 226,
+      "mean_pm25": 56.7901,
+      "mae_persistence": 12.0752,
+      "mae_model": 12.0781,
+      "alert_days": 15,
+      "alerts_caught": 6,
+      "false_alerts": 12,
+      "skill_vs_persistence": -0.0002
+    },
+    {
+      "City": "Bengaluru",
+      "horizon_days": 1,
+      "test_days": 267,
+      "mean_pm25": 31.5117,
+      "mae_persistence": 6.3994,
+      "mae_model": 6.1975,
+      "alert_days": 2,
+      "alerts_caught": 0,
+      "false_alerts": 0,
+      "skill_vs_persistence": 0.0316
+    },
+    {
+      "City": "Chennai",
+      "horizon_days": 1,
+      "test_days": 267,
+      "mean_pm25": 38.7343,
+      "mae_persistence": 10.17,
+      "mae_model": 9.8541,
+      "alert_days": 12,
+      "alerts_caught": 1,
+      "false_alerts": 2,
+      "skill_vs_persistence": 0.0311
+    },
+    {
+      "City": "Delhi",
+      "horizon_days": 1,
+      "test_days": 267,
+      "mean_pm25": 112.1995,
+      "mae_persistence": 28.4803,
+      "mae_model": 27.6604,
+      "alert_days": 129,
+      "alerts_caught": 121,
+      "false_alerts": 16,
+      "skill_vs_persistence": 0.0288
+    },
+    {
+      "City": "Gurugram",
+      "horizon_days": 1,
+      "test_days": 263,
+      "mean_pm25": 93.3924,
+      "mae_persistence": 24.6968,
+      "mae_model": 24.1126,
+      "alert_days": 101,
+      "alerts_caught": 90,
+      "false_alerts": 24,
+      "skill_vs_persistence": 0.0237
+    },
+    {
+      "City": "Hyderabad",
+      "horizon_days": 1,
+      "test_days": 267,
+      "mean_pm25": 39.9378,
+      "mae_persistence": 6.0354,
+      "mae_model": 6.4086,
+      "alert_days": 0,
+      "alerts_caught": 0,
+      "false_alerts": 0,
+      "skill_vs_persistence": -0.0618
+    },
+    {
+      "City": "Jaipur",
+      "horizon_days": 1,
+      "test_days": 267,
+      "mean_pm25": 47.0259,
+      "mae_persistence": 9.1835,
+      "mae_model": 8.1901,
+      "alert_days": 8,
+      "alerts_caught": 2,
+      "false_alerts": 2,
+      "skill_vs_persistence": 0.1082
+    },
+    {
+      "City": "Lucknow",
+      "horizon_days": 1,
+      "test_days": 267,
+      "mean_pm25": 93.8681,
+      "mae_persistence": 20.2211,
+      "mae_model": 19.0369,
+      "alert_days": 121,
+      "alerts_caught": 117,
+      "false_alerts": 21,
+      "skill_vs_persistence": 0.0586
+    },
+    {
+      "City": "Patna",
+      "horizon_days": 1,
+      "test_days": 248,
+      "mean_pm25": 99.6736,
+      "mae_persistence": 19.6171,
+      "mae_model": 20.9746,
+      "alert_days": 107,
+      "alerts_caught": 101,
+      "false_alerts": 25,
+      "skill_vs_persistence": -0.0692
+    },
+    {
+      "City": "Ahmedabad",
+      "horizon_days": 3,
+      "test_days": 217,
+      "mean_pm25": 56.261,
+      "mae_persistence": 16.8909,
+      "mae_model": 16.6966,
+      "alert_days": 13,
+      "alerts_caught": 4,
+      "false_alerts": 15,
+      "skill_vs_persistence": 0.0115
+    },
+    {
+      "City": "Bengaluru",
+      "horizon_days": 3,
+      "test_days": 265,
+      "mean_pm25": 31.6022,
+      "mae_persistence": 10.305,
+      "mae_model": 8.8146,
+      "alert_days": 2,
+      "alerts_caught": 0,
+      "false_alerts": 0,
+      "skill_vs_persistence": 0.1446
+    },
+    {
+      "City": "Chennai",
+      "horizon_days": 3,
+      "test_days": 265,
+      "mean_pm25": 38.478,
+      "mae_persistence": 14.3804,
+      "mae_model": 14.281,
+      "alert_days": 11,
+      "alerts_caught": 0,
+      "false_alerts": 0,
+      "skill_vs_persistence": 0.0069
+    },
+    {
+      "City": "Delhi",
+      "horizon_days": 3,
+      "test_days": 265,
+      "mean_pm25": 112.6249,
+      "mae_persistence": 48.8021,
+      "mae_model": 39.7779,
+      "alert_days": 129,
+      "alerts_caught": 126,
+      "false_alerts": 22,
+      "skill_vs_persistence": 0.1849
+    },
+    {
+      "City": "Gurugram",
+      "horizon_days": 3,
+      "test_days": 261,
+      "mean_pm25": 93.6784,
+      "mae_persistence": 41.4436,
+      "mae_model": 35.596,
+      "alert_days": 100,
+      "alerts_caught": 94,
+      "false_alerts": 48,
+      "skill_vs_persistence": 0.1411
+    },
+    {
+      "City": "Hyderabad",
+      "horizon_days": 3,
+      "test_days": 265,
+      "mean_pm25": 40.0965,
+      "mae_persistence": 11.2113,
+      "mae_model": 10.6358,
+      "alert_days": 0,
+      "alerts_caught": 0,
+      "false_alerts": 0,
+      "skill_vs_persistence": 0.0513
+    },
+    {
+      "City": "Jaipur",
+      "horizon_days": 3,
+      "test_days": 265,
+      "mean_pm25": 47.0556,
+      "mae_persistence": 13.6827,
+      "mae_model": 11.941,
+      "alert_days": 8,
+      "alerts_caught": 0,
+      "false_alerts": 0,
+      "skill_vs_persistence": 0.1273
+    },
+    {
+      "City": "Lucknow",
+      "horizon_days": 3,
+      "test_days": 265,
+      "mean_pm25": 94.1691,
+      "mae_persistence": 33.0288,
+      "mae_model": 27.8917,
+      "alert_days": 121,
+      "alerts_caught": 119,
+      "false_alerts": 40,
+      "skill_vs_persistence": 0.1555
+    },
+    {
+      "City": "Patna",
+      "horizon_days": 3,
+      "test_days": 242,
+      "mean_pm25": 100.228,
+      "mae_persistence": 35.0413,
+      "mae_model": 35.6459,
+      "alert_days": 105,
+      "alerts_caught": 101,
+      "false_alerts": 36,
+      "skill_vs_persistence": -0.0173
+    },
+    {
+      "City": "Ahmedabad",
+      "horizon_days": 7,
+      "test_days": 213,
+      "mean_pm25": 56.5844,
+      "mae_persistence": 18.4957,
+      "mae_model": 19.7944,
+      "alert_days": 16,
+      "alerts_caught": 5,
+      "false_alerts": 12,
+      "skill_vs_persistence": -0.0702
+    },
+    {
+      "City": "Bengaluru",
+      "horizon_days": 7,
+      "test_days": 261,
+      "mean_pm25": 31.7959,
+      "mae_persistence": 12.252,
+      "mae_model": 10.0675,
+      "alert_days": 2,
+      "alerts_caught": 0,
+      "false_alerts": 0,
+      "skill_vs_persistence": 0.1783
+    },
+    {
+      "City": "Chennai",
+      "horizon_days": 7,
+      "test_days": 261,
+      "mean_pm25": 38.1711,
+      "mae_persistence": 17.5778,
+      "mae_model": 17.6778,
+      "alert_days": 10,
+      "alerts_caught": 0,
+      "false_alerts": 0,
+      "skill_vs_persistence": -0.0057
+    },
+    {
+      "City": "Delhi",
+      "horizon_days": 7,
+      "test_days": 261,
+      "mean_pm25": 113.7437,
+      "mae_persistence": 59.3939,
+      "mae_model": 41.927,
+      "alert_days": 129,
+      "alerts_caught": 127,
+      "false_alerts": 25,
+      "skill_vs_persistence": 0.2941
+    },
+    {
+      "City": "Gurugram",
+      "horizon_days": 7,
+      "test_days": 257,
+      "mean_pm25": 94.4222,
+      "mae_persistence": 51.885,
+      "mae_model": 39.2929,
+      "alert_days": 100,
+      "alerts_caught": 97,
+      "false_alerts": 48,
+      "skill_vs_persistence": 0.2427
+    },
+    {
+      "City": "Hyderabad",
+      "horizon_days": 7,
+      "test_days": 261,
+      "mean_pm25": 40.4613,
+      "mae_persistence": 13.2123,
+      "mae_model": 12.4068,
+      "alert_days": 0,
+      "alerts_caught": 0,
+      "false_alerts": 0,
+      "skill_vs_persistence": 0.061
+    },
+    {
+      "City": "Jaipur",
+      "horizon_days": 7,
+      "test_days": 261,
+      "mean_pm25": 47.3025,
+      "mae_persistence": 14.9797,
+      "mae_model": 13.2103,
+      "alert_days": 8,
+      "alerts_caught": 0,
+      "false_alerts": 0,
+      "skill_vs_persistence": 0.1181
+    },
+    {
+      "City": "Lucknow",
+      "horizon_days": 7,
+      "test_days": 261,
+      "mean_pm25": 95.0562,
+      "mae_persistence": 36.1168,
+      "mae_model": 32.7241,
+      "alert_days": 121,
+      "alerts_caught": 121,
+      "false_alerts": 48,
+      "skill_vs_persistence": 0.0939
+    },
+    {
+      "City": "Patna",
+      "horizon_days": 7,
+      "test_days": 239,
+      "mean_pm25": 101.5237,
+      "mae_persistence": 36.4093,
+      "mae_model": 43.5323,
+      "alert_days": 105,
+      "alerts_caught": 105,
+      "false_alerts": 50,
+      "skill_vs_persistence": -0.1956
+    }
+  ],
+  "pm25_2018_to_2019": [
+    {
+      "City": "Gurugram",
+      "y2018": 119.1469,
+      "y2019": 94.3822,
+      "change": -0.2079
+    },
+    {
+      "City": "Jaipur",
+      "y2018": 61.3469,
+      "y2019": 48.9314,
+      "change": -0.2024
+    },
+    {
+      "City": "Lucknow",
+      "y2018": 119.2346,
+      "y2019": 98.0888,
+      "change": -0.1773
+    },
+    {
+      "City": "Ahmedabad",
+      "y2018": 74.6401,
+      "y2019": 61.4283,
+      "change": -0.177
+    },
+    {
+      "City": "Thiruvananthapuram",
+      "y2018": 32.8733,
+      "y2019": 27.2016,
+      "change": -0.1725
+    },
+    {
+      "City": "Chennai",
+      "y2018": 52.1427,
+      "y2019": 43.938,
+      "change": -0.1574
+    },
+    {
+      "City": "Patna",
+      "y2018": 118.1711,
+      "y2019": 105.7223,
+      "change": -0.1053
+    },
+    {
+      "City": "Amritsar",
+      "y2018": 56.6061,
+      "y2019": 50.7412,
+      "change": -0.1036
+    },
+    {
+      "City": "Kolkata",
+      "y2018": 74.6901,
+      "y2019": 68.3194,
+      "change": -0.0853
+    },
+    {
+      "City": "Delhi",
+      "y2018": 115.0196,
+      "y2019": 108.5015,
+      "change": -0.0567
+    },
+    {
+      "City": "Visakhapatnam",
+      "y2018": 51.4018,
+      "y2019": 48.9694,
+      "change": -0.0473
+    },
+    {
+      "City": "Hyderabad",
+      "y2018": 43.1284,
+      "y2019": 41.5539,
+      "change": -0.0365
+    },
+    {
+      "City": "Amaravati",
+      "y2018": 39.7793,
+      "y2019": 39.9189,
+      "change": 0.0035
+    },
+    {
+      "City": "Bengaluru",
+      "y2018": 34.6742,
+      "y2019": 35.4248,
+      "change": 0.0216
+    }
+  ],
+  "cities_down_2018_2019": 12,
+  "cities_compared_2018_2019": 14,
+  "median_change_2018_2019": -0.1045,
+  "episodes": {
+    "count": 460,
+    "longest_days": 138,
+    "longest_city": "Lucknow",
+    "by_city_days": {
+      "Delhi": 1031,
+      "Lucknow": 837,
+      "Gurugram": 585,
+      "Patna": 585,
+      "Ahmedabad": 205,
+      "Talcher": 171,
+      "Kolkata": 170,
+      "Jorapokhar": 125
+    },
+    "ahmedabad_count": 39,
+    "ahmedabad_longest": 14,
+    "share_in_winter": 0.3848
+  }
+}

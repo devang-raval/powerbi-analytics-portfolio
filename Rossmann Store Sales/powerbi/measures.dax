@@ -1,0 +1,237 @@
+// Rossmann Store Sales - DAX
+// Measures sit in an empty table called _Measures.
+
+
+// Calculated table: Date  (mark as date table)
+Date =
+ADDCOLUMNS (
+    CALENDAR ( DATE ( 2013, 1, 1 ), DATE ( 2015, 12, 31 ) ),
+    "Year", YEAR ( [Date] ),
+    "Month Start", DATE ( YEAR ( [Date] ), MONTH ( [Date] ), 1 ),
+    "Month", FORMAT ( [Date], "mmm yy" ),
+    "Month Sort", YEAR ( [Date] ) * 100 + MONTH ( [Date] ),
+    "Month Name", FORMAT ( [Date], "mmm" ),
+    "Month Num", MONTH ( [Date] ),
+    "Week Start", [Date] - WEEKDAY ( [Date], 3 ),
+    "Weekday", FORMAT ( [Date], "ddd" ),
+    "Weekday Sort", WEEKDAY ( [Date], 2 ),
+    "Period", IF ( [Date] > DATE ( 2015, 7, 31 ), "Forecast", "Actual" )
+)
+
+
+// Parameter tables
+Top N = GENERATESERIES ( 5, 50, 5 )
+Top N Value = SELECTEDVALUE ( 'Top N'[Value], 10 )
+
+Extra Promo Days = GENERATESERIES ( 0, 10, 1 )
+Extra Promo Days Value = SELECTEDVALUE ( 'Extra Promo Days'[Value], 0 )
+
+Store Breakdown = {
+    ( "Store type",          NAMEOF ( dim_store[store_type] ),         0 ),
+    ( "Assortment",          NAMEOF ( dim_store[assortment] ),         1 ),
+    ( "Competitor distance", NAMEOF ( dim_store[distance_band] ),      2 ),
+    ( "Promo responder",     NAMEOF ( dim_store[promo_responder] ),    3 ),
+    ( "Growth tier",         NAMEOF ( dim_store[growth_tier] ),        4 ),
+    ( "Competitor impact",   NAMEOF ( dim_store[competitor_impact] ),  5 )
+}
+
+
+// Measures
+
+// Core
+Sales = SUM ( fact_daily_sales[sales] )
+
+Customers = SUM ( fact_daily_sales[customers] )
+
+Open Store-Days = SUM ( fact_daily_sales[is_valid_open_day] )
+
+Sales per Open Day =
+// Excludes closed days and the 54 "open but sold nothing" rows
+DIVIDE ( CALCULATE ( [Sales], fact_daily_sales[is_valid_open_day] = 1 ), [Open Store-Days] )
+
+Customers per Open Day =
+DIVIDE ( CALCULATE ( [Customers], fact_daily_sales[is_valid_open_day] = 1 ), [Open Store-Days] )
+
+Avg Basket = DIVIDE ( [Sales], [Customers] )
+
+Stores = DISTINCTCOUNT ( fact_daily_sales[store_id] )
+
+
+// Like-for-like
+LFL Sales =
+// Like-for-like: drops the 180 stores missing Jul-Dec 2014, so period comparisons are fair
+CALCULATE ( [Sales], dim_store[is_gap_store] = FALSE () )
+
+LFL Sales LY = CALCULATE ( [LFL Sales], SAMEPERIODLASTYEAR ( 'Date'[Date] ) )
+
+LFL Sales YoY % = DIVIDE ( [LFL Sales] - [LFL Sales LY], [LFL Sales LY] )
+
+Raw Sales YoY % =
+// Shown next to the LFL version on the Data Quality page to make the gap-store trap visible
+VAR _ly = CALCULATE ( [Sales], SAMEPERIODLASTYEAR ( 'Date'[Date] ) )
+RETURN DIVIDE ( [Sales] - _ly, _ly )
+
+
+// Promotions
+Promo Sales per Day = CALCULATE ( [Sales per Open Day], fact_daily_sales[is_promo] = 1 )
+
+Non-Promo Weekday Sales per Day =
+// Promos only run Mon-Fri, so compare against Mon-Fri non-promo days
+CALCULATE ( [Sales per Open Day], fact_daily_sales[is_promo] = 0, 'Date'[Weekday Sort] <= 5 )
+
+Promo Lift (Raw) = DIVIDE ( [Promo Sales per Day], [Non-Promo Weekday Sales per Day] ) - 1
+
+Promo Lift (Controlled, Median Store) =
+// From step 5: same store, Dec/holidays/closure days excluded. The number to plan with.
+MEDIANX ( VALUES ( dim_store[store_id] ), CALCULATE ( MAX ( dim_store[promo_sales_lift] ) ) )
+
+Promo Lift from Customers = MEDIANX ( VALUES ( dim_store[store_id] ), CALCULATE ( MAX ( dim_store[promo_customer_lift] ) ) )
+Promo Lift from Basket = MEDIANX ( VALUES ( dim_store[store_id] ), CALCULATE ( MAX ( dim_store[promo_basket_lift] ) ) )
+
+Promo Share of Sales = DIVIDE ( CALCULATE ( [Sales], fact_daily_sales[is_promo] = 1 ), [Sales] )
+
+Promo2 Active Day Share =
+DIVIDE ( CALCULATE ( [Open Store-Days], fact_daily_sales[promo2_active] = 1 ), [Open Store-Days] )
+
+
+// Promo planner (what-if)
+Promo Planner Extra Sales =
+// For each selected store: its recent non-promo weekday sales x its own promo lift x extra days.
+// Uses May-Jul 2015 as the base so the plan reflects current trading, whatever the date slicer says.
+VAR _n = [Extra Promo Days Value]
+RETURN
+    SUMX (
+        VALUES ( dim_store[store_id] ),
+        VAR _base =
+            CALCULATE (
+                [Non-Promo Weekday Sales per Day],
+                REMOVEFILTERS ( 'Date' ),
+                DATESBETWEEN ( 'Date'[Date], DATE ( 2015, 5, 1 ), DATE ( 2015, 7, 31 ) )
+            )
+        VAR _lift = CALCULATE ( MAX ( dim_store[promo_sales_lift] ) )
+        RETURN _base * _lift * _n
+    )
+
+Promo Planner Best Stores Share =
+// Share of the extra sales that would come from High responders
+DIVIDE ( CALCULATE ( [Promo Planner Extra Sales], dim_store[promo_responder] = "High" ), [Promo Planner Extra Sales] )
+
+
+// Competition
+Stores with Competitor Opening =
+CALCULATE ( COUNTROWS ( dim_store ), dim_store[competitor_impact] <> "No opening in window" )
+
+Stores Hurt by Competitor =
+CALCULATE ( COUNTROWS ( dim_store ), dim_store[competitor_impact] IN { "Lost >10%", "Lost (beyond normal noise)" } )
+
+Median Competitor Impact =
+CALCULATE ( MEDIAN ( dim_store[sales_change_vs_chain] ), dim_store[competitor_impact] <> "No opening in window" )
+
+Annual Sales at Risk from Competitors =
+// Stores that lost beyond noise: their current daily sales x their measured loss x ~300 trading days
+SUMX (
+    FILTER ( VALUES ( dim_store[store_id] ),
+             CALCULATE ( MAX ( dim_store[competitor_impact] ) ) IN { "Lost >10%", "Lost (beyond normal noise)" } ),
+    CALCULATE ( MAX ( dim_store[sales_per_day_h1_2015] ) ) * -CALCULATE ( MAX ( dim_store[sales_change_vs_chain] ) ) * 300
+)
+
+
+// Forecast
+Forecast Sales = SUM ( fact_forecast[forecast] )
+Forecast Low = SUM ( fact_forecast[forecast_low] )
+Forecast High = SUM ( fact_forecast[forecast_high] )
+
+Forecast vs Same Weeks LY (LFL) =
+// Forecast stores with complete history only, against the same calendar days of 2014
+VAR _fc = CALCULATE ( [Forecast Sales], dim_store[is_gap_store] = FALSE () )
+VAR _ly =
+    CALCULATE ( [Sales], dim_store[is_gap_store] = FALSE (), dim_store[in_forecast] = TRUE (),
+                SAMEPERIODLASTYEAR ( 'Date'[Date] ) )
+RETURN DIVIDE ( _fc - _ly, _ly )
+
+Actual or Forecast =
+// One line for the chart: actuals up to 31 Jul 2015, forecast after
+IF ( MAX ( 'Date'[Date] ) <= DATE ( 2015, 7, 31 ), [Sales], [Forecast Sales] )
+
+
+// Backtest
+Backtest Actual = SUM ( fact_backtest[actual] )
+Backtest Model = SUM ( fact_backtest[forecast] )
+Backtest Baseline = SUM ( fact_backtest[baseline] )
+
+Model WAPE = DIVIDE ( SUMX ( fact_backtest, ABS ( fact_backtest[actual] - fact_backtest[forecast] ) ), [Backtest Actual] )
+Baseline WAPE = DIVIDE ( SUMX ( fact_backtest, ABS ( fact_backtest[actual] - fact_backtest[baseline] ) ), [Backtest Actual] )
+
+Model RMSPE =
+SQRT ( AVERAGEX ( FILTER ( fact_backtest, fact_backtest[actual] > 0 ),
+                  ( ( fact_backtest[actual] - fact_backtest[forecast] ) / fact_backtest[actual] ) ^ 2 ) )
+
+Baseline RMSPE =
+SQRT ( AVERAGEX ( FILTER ( fact_backtest, fact_backtest[actual] > 0 ),
+                  ( ( fact_backtest[actual] - fact_backtest[baseline] ) / fact_backtest[actual] ) ^ 2 ) )
+
+Model Error Reduction vs Baseline = 1 - DIVIDE ( [Model WAPE], [Baseline WAPE] )
+
+Model Bias % = DIVIDE ( [Backtest Model] - [Backtest Actual], [Backtest Actual] )
+
+
+// Ranking: dynamic Top N and Pareto
+Store Sales Rank =
+IF ( HASONEVALUE ( dim_store[store_id] ),
+     RANKX ( ALLSELECTED ( dim_store[store_id] ), [Sales], , DESC, DENSE ) )
+
+Show in Top N =
+// Visual-level filter: "Show in Top N is 1"
+IF ( [Store Sales Rank] <= [Top N Value], 1, 0 )
+
+Cumulative Sales Share =
+// Pareto line: what share of sales the top-ranked stores up to this one produce
+VAR _rank = [Store Sales Rank]
+VAR _total = CALCULATE ( [Sales], ALLSELECTED ( dim_store[store_id] ) )
+RETURN
+    DIVIDE (
+        SUMX ( FILTER ( ALLSELECTED ( dim_store[store_id] ), [Store Sales Rank] <= _rank ), [Sales] ),
+        _total
+    )
+
+
+// Data quality
+DQ Rules Applied = COUNTROWS ( data_quality_log )
+Gap Stores = CALCULATE ( COUNTROWS ( dim_store ), dim_store[is_gap_store] = TRUE () )
+Suspect Zero-Sales Days =
+CALCULATE ( COUNTROWS ( fact_daily_sales ), fact_daily_sales[is_open] = 1, fact_daily_sales[sales] = 0 )
+
+
+// Dynamic titles
+Title Overview =
+FORMAT ( [Stores], "#,0" ) & " stores | " & FORMAT ( [Sales per Open Day], "€#,0" ) & " per open day | LFL "
+    & FORMAT ( [LFL Sales YoY %], "+0.0%;-0.0%" ) & " vs last year"
+
+Title Promo Planner =
+FORMAT ( [Extra Promo Days Value], "0" ) & " extra promo days across " & FORMAT ( DISTINCTCOUNT ( dim_store[store_id] ), "#,0" )
+    & " stores ≈ " & FORMAT ( [Promo Planner Extra Sales], "€#,0" ) & " extra sales ("
+    & FORMAT ( [Promo Planner Best Stores Share], "0%" ) & " from High responders)"
+
+Title Forecast =
+// Divide then format: FORMAT's "," scaling works, but a literal "m" would be read as a month code
+"Aug - mid Sep 2015: €" & FORMAT ( [Forecast Sales] / 1e6, "#,0.0" ) & "m forecast (€"
+    & FORMAT ( [Forecast Low] / 1e6, "#,0.0" ) & "m - €" & FORMAT ( [Forecast High] / 1e6, "#,0.0" ) & "m), "
+    & FORMAT ( [Forecast vs Same Weeks LY (LFL)], "+0.0%;-0.0%" ) & " vs same days last year"
+
+
+// Calculation group: Time Comparison  (column: Comparison)
+// "Current"           SELECTEDMEASURE ()
+// "Same Period LY"    CALCULATE ( SELECTEDMEASURE (), SAMEPERIODLASTYEAR ( 'Date'[Date] ) )
+// "YoY %"             VAR _c = SELECTEDMEASURE ()
+//                     VAR _p = CALCULATE ( SELECTEDMEASURE (), SAMEPERIODLASTYEAR ( 'Date'[Date] ) )
+//                     RETURN DIVIDE ( _c - _p, _p )
+//                     (format string expression: "0.0%")
+// "Month to Date"     CALCULATE ( SELECTEDMEASURE (), DATESMTD ( 'Date'[Date] ) )
+// "Year to Date"      CALCULATE ( SELECTEDMEASURE (), DATESYTD ( 'Date'[Date] ) )
+
+
+// Row-level security - Modeling > Manage roles
+// Role "Area Manager" on dim_store:
+[manager_email] = USERPRINCIPALNAME ()
+// Role "Head Office": no filter.
+// Test: View as > Other user > type-b.manager@rossmann-demo.com  (17 stores)

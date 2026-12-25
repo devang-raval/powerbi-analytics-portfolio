@@ -1,0 +1,28 @@
+state,state_name,region,map_label,lat,lng
+AC,Acre,North,"Acre, Brazil",-9.968815683567623,-67.828796737997
+AL,Alagoas,Northeast,"Alagoas, Brazil",-9.632971026920206,-35.75477750805007
+AM,Amazonas,North,"Amazonas, Brazil",-3.090370143632046,-60.01167071155438
+AP,Amapá,North,"Amapá, Brazil",0.034217048754791854,-51.07000546471101
+BA,Bahia,Northeast,"Bahia, Brazil",-12.948901448034867,-38.76717595696288
+CE,Ceará,Northeast,"Ceará, Brazil",-3.794837698088561,-38.57984544240867
+DF,Distrito Federal,Center-West,"Distrito Federal, Brazil",-15.817454799245828,-47.95684306896165
+ES,Espírito Santo,Southeast,"Espírito Santo, Brazil",-20.29948099526813,-40.31346088666388
+GO,Goiás,Center-West,"Goiás, Brazil",-16.68739578825728,-49.26021568014096
+MA,Maranhão,Northeast,"Maranhão, Brazil",-2.5615055964934945,-44.270437725229385
+MG,Minas Gerais,Southeast,"Minas Gerais, Brazil",-19.925262771196195,-43.97860027330528
+MS,Mato Grosso do Sul,Center-West,"Mato Grosso do Sul, Brazil",-20.48331455343638,-54.609696916873446
+MT,Mato Grosso,Center-West,"Mato Grosso, Brazil",-15.556810920088854,-56.059281
+PA,Pará,North,"Pará, Brazil",-1.4478332105285268,-48.473887637919226
+PB,Paraíba,Northeast,"Paraíba, Brazil",-7.122284717923415,-34.91120847481502
+PE,Pernambuco,Northeast,"Pernambuco, Brazil",-8.081777808742558,-34.94972100325105
+PI,Piauí,Northeast,"Piauí, Brazil",-5.089456073053631,-42.77293115853031
+PR,Paraná,South,"Paraná, Brazil",-25.38812164072654,-50.31106842970416
+RJ,Rio de Janeiro,Southeast,"Rio de Janeiro, Brazil",-22.88751675166894,-43.24398668180498
+RN,Rio Grande do Norte,Northeast,"Rio Grande do Norte, Brazil",-5.84076151578525,-35.258448887039066
+RO,Rondônia,North,"Rondônia, Brazil",-9.891414311925862,-63.792127595969184
+RR,Roraima,North,"Roraima, Brazil",2.821374037729382,-60.6803409946078
+RS,Rio Grande do Sul,South,"Rio Grande do Sul, Brazil",-29.88619897807146,-51.22766868774895
+SC,Santa Catarina,South,"Santa Catarina, Brazil",-27.11638950764605,-48.9895094759831
+SE,Sergipe,Northeast,"Sergipe, Brazil",-10.930554081164722,-37.07104333389113
+SP,São Paulo,Southeast,"São Paulo, Brazil",-23.510969344381,-46.69441048557327
+TO,Tocantins,North,"Tocantins, Brazil",-10.19090465915063,-48.3227514387811

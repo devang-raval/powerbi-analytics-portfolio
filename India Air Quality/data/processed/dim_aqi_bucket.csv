@@ -1,0 +1,7 @@
+aqi_bucket,aqi_low,aqi_high,color,bucket_sort
+Good,0,50,#1baf7a,1
+Satisfactory,51,100,#9fd36b,2
+Moderate,101,200,#f2d04b,3
+Poor,201,300,#eb6834,4
+Very Poor,301,400,#c0392b,5
+Severe,401,500,#6d1b1b,6

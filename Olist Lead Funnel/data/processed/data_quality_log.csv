@@ -1,0 +1,19 @@
+rule_id,table,check,rows_affected,action,impact
+DQ-01,mql,origin is blank,60,Set to 'unknown' and grouped with existing 'unknown' as Unattributed,High
+DQ-02,mql,origin already 'unknown',1099,"Kept as Unattributed. Not dropped: this group converts above average, so removing it would bias every channel rate",High
+DQ-03,mql,landing_page_id is a 32-char hash,8000,Mapped to 495 readable codes (LP-001 = highest volume),Low
+DQ-04,mql,landing pages with a single lead,247,"Kept, but their conversion is smoothed toward the average in step 5 so one lucky lead can't make a page look perfect",Low
+DQ-05,mql,lead arrived before deal tracking began (Dec 2017),2002,"Flagged is_valid_cohort = False. Kept for volume trends, excluded from conversion, scoring and forecasts",High
+DQ-06,deals,won_date earlier than first_contact_date,1,Kept the deal; days_to_close floored at 0 and row flagged has_date_anomaly,Low
+DQ-07,deals,SDR and SR ids are hashes,842,Mapped to SDR-xx / SR-xx codes ranked by deals won,Low
+DQ-08,deals,business_segment typo 'jewerly',8,Corrected to 'jewelry',Low
+DQ-09,deals,business_segment blank,1,Set to 'Unknown',Low
+DQ-10,deals,lead_type blank,6,Set to 'Unknown',Low
+DQ-11,deals,business_type blank,10,Set to 'Unknown',Low
+DQ-12,deals,"lead_behaviour_profile holds two values (e.g. 'cat, wolf')",16,"Split: first value kept as behaviour_primary, behaviour_is_mixed flag added",Low
+DQ-13,deals,lead_behaviour_profile blank,177,Set to 'Not Profiled',Low
+DQ-14,deals,declared_monthly_revenue = 0,797,"Treated as 'not declared' (NULL), not as zero revenue. Field excluded from modelling (95% empty)",Medium
+DQ-15,deals,"has_company, has_gtin, average_stock, declared_product_catalog_size mostly empty",756,"Kept for reference only, at least 92% blank in every column so not used in any metric",Low
+DQ-16,items,order items from sellers outside the funnel,107606,Kept only items sold by the 842 won sellers; the rest of Olist is out of scope,Low
+DQ-17,items,orders after 2018-08-31 (incomplete months),0,Removed; Sep-Oct 2018 hold only a handful of orders and would show as a fake collapse,Low
+DQ-18,items,canceled / unavailable orders,8,Kept with is_revenue = False so they count as orders but not as GMV,Medium

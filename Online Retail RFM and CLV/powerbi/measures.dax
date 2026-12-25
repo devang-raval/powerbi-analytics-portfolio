@@ -1,0 +1,223 @@
+// Online Retail RFM & CLV - DAX
+// Measures sit in an empty table called _Measures.
+
+
+// Calculated table: Date  (mark as date table)
+Date =
+ADDCOLUMNS (
+    CALENDAR ( DATE ( 2009, 12, 1 ), DATE ( 2012, 6, 30 ) ),
+    "Year", YEAR ( [Date] ),
+    "Month Start", DATE ( YEAR ( [Date] ), MONTH ( [Date] ), 1 ),
+    "Month", FORMAT ( [Date], "mmm yy" ),
+    "Month Sort", YEAR ( [Date] ) * 100 + MONTH ( [Date] ),
+    "Weekday", FORMAT ( [Date], "ddd" ),
+    "Weekday Sort", WEEKDAY ( [Date], 2 ),
+    "Is Full Month", [Date] < DATE ( 2011, 12, 1 ),
+    // Trading year Dec-Nov, so each "year" contains one complete Christmas season
+    "Trading Year", IF ( MONTH ( [Date] ) = 12, "TY" & YEAR ( [Date] ) + 1, "TY" & YEAR ( [Date] ) )
+)
+
+
+// Parameter tables
+Win-back Rate = GENERATESERIES ( 0, 0.5, 0.05 )
+Win-back Rate Value = SELECTEDVALUE ( 'Win-back Rate'[Value], 0.2 )
+
+Top N Customers = GENERATESERIES ( 10, 100, 10 )
+Top N Value = SELECTEDVALUE ( 'Top N Customers'[Value], 20 )
+
+Customer Lens = {
+    ( "RFM segment",       NAMEOF ( dim_customer[rfm_segment] ),     0 ),
+    ( "Activity status",   NAMEOF ( dim_customer[activity_status] ), 1 ),
+    ( "CLV tier",          NAMEOF ( dim_customer[clv_tier] ),        2 ),
+    ( "Market",            NAMEOF ( dim_country[market] ),           3 ),
+    ( "First-purchase cohort", NAMEOF ( dim_customer[cohort_month] ), 4 )
+}
+
+
+// Measures
+
+// Sales (line grain)
+Gross Sales = CALCULATE ( SUM ( fact_invoice_line[line_value] ), fact_invoice_line[line_type] = "Sale" )
+
+Returns = - CALCULATE ( SUM ( fact_invoice_line[line_value] ), fact_invoice_line[line_type] = "Cancellation" )
+
+Net Sales = [Gross Sales] - [Returns]
+
+Return Rate = DIVIDE ( [Returns], [Gross Sales] )
+
+Fees & Postage = CALCULATE ( SUM ( fact_invoice_line[line_value] ), fact_invoice_line[line_type] = "Service / fee" )
+
+Units Sold = CALCULATE ( SUM ( fact_invoice_line[quantity] ), fact_invoice_line[line_type] = "Sale" )
+
+
+// Orders and customers (invoice grain)
+Orders =
+CALCULATE ( COUNTROWS ( fact_invoice ), fact_invoice[is_cancellation] = 0, fact_invoice[merchandise_value] > 0 )
+
+Avg Order Value =
+DIVIDE ( CALCULATE ( SUM ( fact_invoice[merchandise_value] ), fact_invoice[is_cancellation] = 0,
+                     fact_invoice[merchandise_value] > 0 ), [Orders] )
+
+Buying Customers =
+CALCULATE ( DISTINCTCOUNT ( fact_invoice[customer_key] ), fact_invoice[customer_key] <> 0,
+            fact_invoice[is_cancellation] = 0, fact_invoice[merchandise_value] > 0 )
+
+New Customers =
+// First purchase falls inside the selected dates (dim_customer isn't date-related, so filter by value)
+VAR _from = MIN ( 'Date'[Date] )
+VAR _to   = MAX ( 'Date'[Date] )
+RETURN
+    CALCULATE ( COUNTROWS ( dim_customer ), dim_customer[customer_key] <> 0,
+                KEEPFILTERS ( dim_customer[first_purchase] >= _from && dim_customer[first_purchase] <= _to ) )
+
+Returning Customers = [Buying Customers] - [New Customers]
+
+Repeat Purchase Rate =
+// Share of buying customers with 2+ orders inside the selected period
+VAR _c =
+    CALCULATETABLE (
+        ADDCOLUMNS ( VALUES ( fact_invoice[customer_key] ), "@orders", [Orders] ),
+        fact_invoice[customer_key] <> 0
+    )
+RETURN DIVIDE ( COUNTROWS ( FILTER ( _c, [@orders] >= 2 ) ), COUNTROWS ( FILTER ( _c, [@orders] >= 1 ) ) )
+
+Guest Share of Sales =
+DIVIDE ( CALCULATE ( [Gross Sales], dim_customer[customer_key] = 0 ), [Gross Sales] )
+
+
+// Product (works with product filters via the line table)
+Orders Containing Product =
+CALCULATE ( DISTINCTCOUNT ( fact_invoice_line[invoice_key] ), fact_invoice_line[line_type] = "Sale" )
+
+Customers Buying Product =
+// Filtering by the line table expands to its invoice header: classic header/line pattern
+CALCULATE ( DISTINCTCOUNT ( fact_invoice[customer_key] ),
+            CALCULATETABLE ( fact_invoice_line, fact_invoice_line[line_type] = "Sale" ),
+            fact_invoice[customer_key] <> 0 )
+
+ABC Share of Sales =
+DIVIDE ( [Gross Sales], CALCULATE ( [Gross Sales], REMOVEFILTERS ( dim_product[abc_class] ) ) )
+
+
+// Customer value (dimension grain: "as of 10 Dec 2011")
+Customers =
+CALCULATE ( COUNTROWS ( dim_customer ), dim_customer[customer_key] <> 0,
+            dim_customer[rfm_segment] <> "No purchases in window" )
+
+Customer Net Sales (Lifetime) = SUM ( dim_customer[net_sales] )
+
+Predicted CLV 6m = SUM ( dim_customer[clv_6m] )
+Predicted CLV 12m = SUM ( dim_customer[clv_12m] )
+
+Avg Predicted CLV 12m = DIVIDE ( [Predicted CLV 12m], [Customers] )
+
+Avg P(Alive) - Repeat Buyers =
+CALCULATE ( AVERAGE ( dim_customer[p_alive] ), dim_customer[orders] >= 2 )
+
+Expected Orders Next 26 Weeks = SUM ( dim_customer[exp_purchases_26w] )
+
+Segment Share of Customers =
+DIVIDE ( [Customers], CALCULATE ( [Customers], REMOVEFILTERS ( dim_customer[rfm_segment] ) ) )
+
+Segment Share of Sales =
+DIVIDE ( [Customer Net Sales (Lifetime)],
+         CALCULATE ( [Customer Net Sales (Lifetime)], REMOVEFILTERS ( dim_customer[rfm_segment] ) ) )
+
+Top 10% CLV Share =
+DIVIDE ( CALCULATE ( [Predicted CLV 12m], dim_customer[clv_tier] = "Top 10%" ),
+         CALCULATE ( [Predicted CLV 12m], REMOVEFILTERS ( dim_customer[clv_tier] ) ) )
+
+
+// Win-back what-if
+At-Risk Customers =
+CALCULATE ( [Customers], dim_customer[rfm_segment] IN { "At Risk", "Can't Lose Them" } )
+
+At-Risk Annual Run-Rate =
+// What these customers used to spend per year while active
+SUMX (
+    FILTER ( dim_customer, dim_customer[rfm_segment] IN { "At Risk", "Can't Lose Them" } ),
+    DIVIDE ( dim_customer[net_sales] * 365, MAX ( dim_customer[tenure_days] - dim_customer[recency_days], 30 ) )
+)
+
+Win-back Value (12m) = [At-Risk Annual Run-Rate] * [Win-back Rate Value]
+
+
+// Ranking / Pareto
+Customer Rank =
+IF ( HASONEVALUE ( dim_customer[customer_key] ),
+     RANKX ( ALLSELECTED ( dim_customer[customer_key] ), [Customer Net Sales (Lifetime)], , DESC, DENSE ) )
+
+Show in Top N = IF ( [Customer Rank] <= [Top N Value], 1, 0 )
+
+Top 20% Customers Share of Sales =
+VAR _n = ROUNDUP ( [Customers] * 0.2, 0 )
+VAR _top = TOPN ( _n, FILTER ( VALUES ( dim_customer[customer_key] ), dim_customer[customer_key] <> 0 ),
+                  CALCULATE ( [Customer Net Sales (Lifetime)] ), DESC )
+RETURN DIVIDE ( CALCULATE ( [Customer Net Sales (Lifetime)], _top ), [Customer Net Sales (Lifetime)] )
+
+
+// Cohorts
+Cohort Retention =
+// Weighted across whatever cohorts are selected; one cell in the matrix = one cohort
+DIVIDE ( SUM ( fact_cohort[active_customers] ), SUM ( fact_cohort[cohort_size] ) )
+
+Month-1 Retention (New Cohorts) =
+CALCULATE ( [Cohort Retention], fact_cohort[months_since_first] = 1,
+            fact_cohort[cohort_month] <> DATE ( 2009, 12, 1 ) )
+
+
+// Revenue forecast
+Monthly Revenue (Actual) = SUM ( fact_monthly_revenue[actual] )
+Monthly Revenue (Forecast) = SUM ( fact_monthly_revenue[forecast] )
+Forecast Low = SUM ( fact_monthly_revenue[forecast_low] )
+Forecast High = SUM ( fact_monthly_revenue[forecast_high] )
+
+Next 6 Months Forecast = CALCULATE ( [Monthly Revenue (Forecast)], REMOVEFILTERS ( 'Date' ) )
+
+Forecast Backtest MAPE =
+CALCULATE ( MAX ( revenue_backtest_scores[mape] ), revenue_backtest_scores[selected] = TRUE () )
+
+
+// Model validation cards
+CLV Purchases Error % =
+VAR _r = FILTER ( clv_validation, LEFT ( clv_validation[model], 6 ) = "BG/NBD" )
+RETURN DIVIDE ( SUMX ( _r, clv_validation[pred_purchases_total] ), SUMX ( _r, clv_validation[actual_purchases_total] ) ) - 1
+
+Naive Purchases Error % =
+VAR _r = FILTER ( clv_validation, LEFT ( clv_validation[model], 5 ) = "Naive" )
+RETURN DIVIDE ( SUMX ( _r, clv_validation[pred_purchases_total] ), SUMX ( _r, clv_validation[actual_purchases_total] ) ) - 1
+
+
+// Data quality
+DQ Rules Applied = COUNTROWS ( data_quality_log )
+GBP Removed by Cleaning =
+CALCULATE ( SUM ( data_quality_log[revenue_affected_gbp] ), data_quality_log[rule_id] IN { "DQ-01", "DQ-02" } )
+
+
+// Dynamic titles
+Title Customers =
+FORMAT ( [Customers], "#,0" ) & " customers | predicted 12-month value £" & FORMAT ( [Predicted CLV 12m] / 1e6, "0.0" )
+    & "m | top 10% hold " & FORMAT ( [Top 10% CLV Share], "0%" )
+
+Title Win-back =
+"Winning back " & FORMAT ( [Win-back Rate Value], "0%" ) & " of " & FORMAT ( [At-Risk Customers], "#,0" )
+    & " at-risk customers ≈ £" & FORMAT ( [Win-back Value (12m)], "#,0" ) & " a year"
+
+
+// Calculation group: Time Comparison  (column: Comparison)
+// "Current"            SELECTEDMEASURE ()
+// "Same Period LY"     CALCULATE ( SELECTEDMEASURE (), SAMEPERIODLASTYEAR ( 'Date'[Date] ) )
+// "YoY %"              VAR _c = SELECTEDMEASURE ()
+//                      VAR _p = CALCULATE ( SELECTEDMEASURE (), SAMEPERIODLASTYEAR ( 'Date'[Date] ) )
+//                      RETURN DIVIDE ( _c - _p, _p )          -- format string "0.0%"
+// "Rolling 3 Months"   CALCULATE ( SELECTEDMEASURE (), DATESINPERIOD ( 'Date'[Date], MAX ( 'Date'[Date] ), -3, MONTH ) )
+
+
+// Row-level security - Modeling > Manage roles. Role "Sales Team":
+// on dim_sales_team:
+[team_email] = USERPRINCIPALNAME ()
+// on dim_customer (customer measures read the dimension directly, so secure it too):
+[country] IN CALCULATETABLE ( VALUES ( dim_country[country] ),
+                              dim_sales_team[team_email] = USERPRINCIPALNAME () )
+// Role "Head Office": no filter.
+// Test: View as > international.team@retail-demo.com  (517 customers, ~15% of sales)

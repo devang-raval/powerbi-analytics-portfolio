@@ -1,0 +1,202 @@
+// India Air Quality (Ahmedabad focus) - DAX
+// Measures sit in an empty table called _Measures.
+
+
+// Calculated table: Date  (mark as date table)
+Date =
+ADDCOLUMNS (
+    CALENDAR ( DATE ( 2015, 1, 1 ), DATE ( 2020, 12, 31 ) ),
+    "Year", YEAR ( [Date] ),
+    "Month No", MONTH ( [Date] ),
+    "Month", FORMAT ( [Date], "mmm" ),
+    "Year Month", FORMAT ( [Date], "mmm yy" ),
+    "Year Month Sort", YEAR ( [Date] ) * 100 + MONTH ( [Date] ),
+    "Weekday", FORMAT ( [Date], "ddd" ),
+    "Weekday Sort", WEEKDAY ( [Date], 2 ),
+    "Season",
+        SWITCH (
+            TRUE (),
+            MONTH ( [Date] ) IN { 12, 1, 2 }, "Winter",
+            MONTH ( [Date] ) IN { 3, 4, 5 }, "Summer",
+            MONTH ( [Date] ) IN { 6, 7, 8, 9 }, "Monsoon",
+            "Post-monsoon"
+        )
+)
+
+
+// Parameter tables
+PM25 Threshold = GENERATESERIES ( 30, 150, 10 )
+PM25 Threshold Value = SELECTEDVALUE ( 'PM25 Threshold'[Value], 60 )
+
+PM25 Cut = GENERATESERIES ( 0, 0.5, 0.05 )
+PM25 Cut Value = SELECTEDVALUE ( 'PM25 Cut'[Value], 0.2 )
+
+// Field parameter: one chart, any pollutant (measure-based)
+Pollutant = {
+    ( "PM2.5",           NAMEOF ( [Avg PM2.5] ),     0 ),
+    ( "PM10",            NAMEOF ( [Avg PM10] ),      1 ),
+    ( "NO2",             NAMEOF ( [Avg NO2] ),       2 ),
+    ( "SO2",             NAMEOF ( [Avg SO2] ),       3 ),
+    ( "O3 (8-hour max)", NAMEOF ( [Avg O3 8h Max] ), 4 ),
+    ( "CO (8-hour max)", NAMEOF ( [Avg CO 8h Max] ), 5 ),
+    ( "AQI",             NAMEOF ( [Avg AQI] ),       6 )
+}
+
+
+// Measures
+
+// Coverage
+City Days = COUNTROWS ( fact_air_daily )
+
+Valid AQI Days = COUNT ( fact_air_daily[aqi] )
+
+Data Coverage % = DIVIDE ( [Valid AQI Days], [City Days] )
+
+// Levels
+Avg AQI = AVERAGE ( fact_air_daily[aqi] )
+Median AQI = MEDIAN ( fact_air_daily[aqi] )
+Avg PM2.5 = AVERAGE ( fact_air_daily[PM2.5] )
+Median PM2.5 = MEDIAN ( fact_air_daily[PM2.5] )
+Avg PM10 = AVERAGE ( fact_air_daily[PM10] )
+Avg NO2 = AVERAGE ( fact_air_daily[NO2] )
+Avg SO2 = AVERAGE ( fact_air_daily[SO2] )
+Avg O3 8h Max = AVERAGE ( fact_air_daily[O3_8h_max] )
+Avg CO 8h Max = AVERAGE ( fact_air_daily[CO_8h_max] )
+
+// 7-day rolling average, robust to missing days
+PM2.5 7-Day Avg =
+CALCULATE ( [Avg PM2.5], DATESINPERIOD ( 'Date'[Date], MAX ( 'Date'[Date] ), -7, DAY ) )
+
+PM2.5 Same Period Last Year = CALCULATE ( [Avg PM2.5], SAMEPERIODLASTYEAR ( 'Date'[Date] ) )
+
+PM2.5 YoY % = DIVIDE ( [Avg PM2.5] - [PM2.5 Same Period Last Year], [PM2.5 Same Period Last Year] )
+
+// Health days
+Poor or Worse Days = CALCULATE ( [Valid AQI Days], fact_air_daily[aqi] > 200 )
+
+Poor or Worse % = DIVIDE ( [Poor or Worse Days], [Valid AQI Days] )
+
+Good or Satisfactory % = DIVIDE ( CALCULATE ( [Valid AQI Days], fact_air_daily[aqi] <= 100 ), [Valid AQI Days] )
+
+Days Above PM2.5 Threshold % =
+DIVIDE (
+    CALCULATE ( COUNT ( fact_air_daily[PM2.5] ), fact_air_daily[PM2.5] > [PM25 Threshold Value] ),
+    COUNT ( fact_air_daily[PM2.5] )
+)
+
+// What-if: cut every day's PM2.5 by a share; how many 'Poor' PM2.5 days (above 90) remain?
+PM2.5 Poor Days Now = CALCULATE ( COUNT ( fact_air_daily[PM2.5] ), fact_air_daily[PM2.5] > 90 )
+
+PM2.5 Poor Days After Cut =
+COUNTROWS ( FILTER ( fact_air_daily, fact_air_daily[PM2.5] * ( 1 - [PM25 Cut Value] ) > 90 ) )
+
+PM2.5 Poor Days Avoided = [PM2.5 Poor Days Now] - [PM2.5 Poor Days After Cut]
+
+// Most common dominant pollutant in context
+Main Pollutant =
+VAR t =
+    ADDCOLUMNS (
+        VALUES ( fact_air_daily[dominant_pollutant] ),
+        "n", CALCULATE ( COUNTROWS ( fact_air_daily ) )
+    )
+RETURN
+    MAXX ( TOPN ( 1, FILTER ( t, NOT ISBLANK ( fact_air_daily[dominant_pollutant] ) ), [n], DESC ),
+           fact_air_daily[dominant_pollutant] )
+
+// The Ahmedabad correction
+Poor or Worse % (Published) =
+DIVIDE (
+    CALCULATE ( COUNT ( fact_air_daily[aqi_published] ), fact_air_daily[aqi_published] > 200 ),
+    COUNT ( fact_air_daily[aqi_published] )
+)
+
+Median AQI (Published) = MEDIAN ( fact_air_daily[aqi_published] )
+
+AQI Overstatement = [Median AQI (Published)] - [Median AQI]
+
+City Rank (Poor %) =
+IF (
+    HASONEVALUE ( dim_city[City] ),
+    RANKX ( FILTER ( ALL ( dim_city[City] ), [Valid AQI Days] >= 365 ), [Poor or Worse %], , DESC )
+)
+
+City Rank (Poor %, Published) =
+IF (
+    HASONEVALUE ( dim_city[City] ),
+    RANKX ( FILTER ( ALL ( dim_city[City] ), [Valid AQI Days] >= 365 ), [Poor or Worse % (Published)], , DESC )
+)
+
+// Episodes
+Episode Days = SUM ( fact_air_daily[in_episode] )
+Episodes = DISTINCTCOUNT ( fact_air_daily[episode_id] )
+Longest Episode (days) = MAX ( pollution_episodes[days] )
+
+// Lockdown
+Lockdown Effect (Median City) = MEDIAN ( lockdown_effects[lockdown_effect] )
+Lockdown Raw Change (Median City) = MEDIAN ( lockdown_effects[raw_change] )
+
+// Forecast
+// Use a slicer on fact_forecast[horizon_days] (single select, default 1) and on fact_forecast[period]
+Forecast PM2.5 = AVERAGE ( fact_forecast[forecast] )
+Actual PM2.5 (Forecast Table) = AVERAGE ( fact_forecast[actual] )
+
+Forecast MAE =
+AVERAGEX ( FILTER ( fact_forecast, NOT ISBLANK ( fact_forecast[actual] ) ),
+           ABS ( fact_forecast[forecast] - fact_forecast[actual] ) )
+
+Persistence MAE =
+AVERAGEX ( FILTER ( fact_forecast, NOT ISBLANK ( fact_forecast[actual] ) ),
+           ABS ( fact_forecast[Persistence] - fact_forecast[actual] ) )
+
+Skill vs Persistence = 1 - DIVIDE ( [Forecast MAE], [Persistence MAE] )
+
+Alerts Issued = SUM ( fact_forecast[alert_forecast] )
+
+Alert Precision =
+DIVIDE (
+    CALCULATE ( COUNTROWS ( fact_forecast ), fact_forecast[alert_forecast] = 1, fact_forecast[alert_actual] = 1 ),
+    CALCULATE ( COUNTROWS ( fact_forecast ), fact_forecast[alert_forecast] = 1, NOT ISBLANK ( fact_forecast[alert_actual] ) )
+)
+
+Alert Recall =
+DIVIDE (
+    CALCULATE ( COUNTROWS ( fact_forecast ), fact_forecast[alert_forecast] = 1, fact_forecast[alert_actual] = 1 ),
+    CALCULATE ( COUNTROWS ( fact_forecast ), fact_forecast[alert_actual] = 1 )
+)
+
+Normal PM2.5 (Outlook) = AVERAGE ( fact_outlook_2020h2[normal_pm25] )
+Outlook Low = AVERAGE ( fact_outlook_2020h2[low] )
+Outlook High = AVERAGE ( fact_outlook_2020h2[high] )
+
+// Dynamic titles
+Title City =
+VAR c = SELECTEDVALUE ( dim_city[City], "All cities" )
+RETURN
+    c & ": " & FORMAT ( [Poor or Worse %], "0%" ) & " of days 'Poor' or worse, main pollutant "
+        & COALESCE ( [Main Pollutant], "n/a" )
+
+Title Correction =
+VAR c = SELECTEDVALUE ( dim_city[City], "All cities" )
+RETURN
+    c & ": " & FORMAT ( [Poor or Worse % (Published)], "0%" ) & " 'Poor' days as published, "
+        & FORMAT ( [Poor or Worse %], "0%" ) & " recomputed"
+
+Title What-If =
+"Cutting PM2.5 by " & FORMAT ( [PM25 Cut Value], "0%" ) & " removes " & FORMAT ( [PM2.5 Poor Days Avoided], "#,0" )
+    & " of " & FORMAT ( [PM2.5 Poor Days Now], "#,0" ) & " 'Poor' PM2.5 days"
+
+
+// Calculation group: Compare  (column: View)
+// "Value"               SELECTEDMEASURE ()
+// "vs All Cities"       SELECTEDMEASURE () - CALCULATE ( SELECTEDMEASURE (), REMOVEFILTERS ( dim_city ) )
+// "Index (all = 100)"   DIVIDE ( SELECTEDMEASURE (), CALCULATE ( SELECTEDMEASURE (), REMOVEFILTERS ( dim_city ) ) ) * 100
+// "Same Period LY"      CALCULATE ( SELECTEDMEASURE (), SAMEPERIODLASTYEAR ( 'Date'[Date] ) )
+// Format string: SELECTEDMEASUREFORMATSTRING () (use "0" for the Index item)
+
+
+// Row-level security
+// Role "Region" on dim_region_team:
+[team_email] = USERPRINCIPALNAME ()
+// dim_region_team filters dim_city (region), which filters every city-level table.
+// Role "National": no filter. Under RLS, "vs All Cities" compares against the cities you can see.
+// Test: View as > west-central@aq-demo.in  (Ahmedabad, Bhopal, Mumbai: 4,307 city-days, 2,293 with a valid AQI)
